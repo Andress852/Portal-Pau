@@ -177,8 +177,13 @@ export const COMUNIDADES = [
   },
   {
     id: 'murcia', nombre: 'Región de Murcia', distrito: 'Universidad de Murcia y Universidad Politécnica de Cartagena', lenguaCooficial: null,
-    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
-    fechas2027: { ordinaria: '1 al 4 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'prensa', fuente: { url: 'https://www.elespanol.com/observatorio-educacion/20261010/publican-fechas-pau-comunidades-modelos-examen-selectividad-curso/1003744415416_0.html', texto: 'El Español, 10 oct. 2026' } },
+    enlaces: {
+      pau: { url: 'https://www.um.es/web/estudios/acceso/estudiantes-bachillerato-y-ciclos-formativos', texto: 'PAU desde Bachillerato y Ciclos Formativos (Universidad de Murcia)' },
+      examenes: { url: 'https://examenesacceso.um.es/examenesacceso/indexacceso.seam', texto: 'Exámenes de años anteriores (Universidad de Murcia)' },
+      ponderaciones: { url: 'https://www.um.es/web/estudios/utilidades/ponderaciones', texto: 'Ponderaciones PAU 2027 (Universidad de Murcia); las de la UPCT, en la ficha de cada grado' },
+      notasCorte: { url: 'https://www.um.es/web/estudios/admision/notas-de-corte', texto: 'Notas de corte 2026-27 (Universidad de Murcia)' },
+    },
+    fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'oficial', fuente: { url: 'https://www.um.es/web/estudios/acceso/estudiantes-bachillerato-y-ciclos-formativos', texto: 'Calendario de las pruebas PAU 2027 (Universidad de Murcia)' } },
     revisado: '2026-12-05',
   },
   {

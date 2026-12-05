@@ -1,0 +1,3071 @@
+{
+ "comunidad": "murcia",
+ "ponderaciones": {
+  "curso": "2027-28",
+  "orientativas": false,
+  "fuente": {
+   "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+   "texto": "Ponderaciones 2027-28 de la Universidad de Murcia y de la UPCT (ver la fuente de cada grado)"
+  },
+  "revisado": "2026-12-05"
+ },
+ "notasCorte": {
+  "anio": 2026,
+  "convocatoria": "cupo general: definitivas en la Universidad de Murcia y 1.ª lista en la UPCT",
+  "fuente": {
+   "url": "https://www.um.es/web/estudios/admision/notas-de-corte",
+   "texto": "Notas de corte 2026-27 (Universidad de Murcia y UPCT)"
+  },
+  "revisado": "2026-12-05"
+ },
+ "fuentesExtra": [
+  {
+   "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+   "texto": "Notas de corte definitivas 2026-27 (Universidad de Murcia, PDF)"
+  },
+  {
+   "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+   "texto": "Notas de corte (UPCT)"
+  },
+  {
+   "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+   "texto": "Ponderaciones 2027-28 (UPCT)"
+  },
+  {
+   "url": "https://www.um.es/documents/d/estudios/est-modif-tabla-ponderac-pau-2027-pdf",
+   "texto": "Modificación de la tabla de ponderaciones PAU 2027 (Universidad de Murcia, 25 sept. 2026)"
+  }
+ ],
+ "grados": [
+  {
+   "id": "umu-administracion-y-direccion-de-empresas",
+   "grado": "Administración y Dirección de Empresas",
+   "universidad": "Universidad de Murcia",
+   "codigo": "231",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.47,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-bellas-artes",
+   "grado": "Bellas Artes",
+   "universidad": "Universidad de Murcia",
+   "codigo": "209",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.5,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-biologia",
+   "grado": "Biología",
+   "universidad": "Universidad de Murcia",
+   "codigo": "220",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.097,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-bioquimica",
+   "grado": "Bioquímica",
+   "universidad": "Universidad de Murcia",
+   "codigo": "218",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.339,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-biotecnologia",
+   "grado": "Biotecnología",
+   "universidad": "Universidad de Murcia",
+   "codigo": "200",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.079,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-ciencias-de-la-actividad-fisica-y-del-deporte",
+   "grado": "Ciencias de la Actividad Física y del Deporte",
+   "universidad": "Universidad de Murcia",
+   "codigo": "239",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.133,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-ciencia-politica-gobierno-y-administracion-publica",
+   "grado": "Ciencia Política, Gobierno y Administración Pública",
+   "universidad": "Universidad de Murcia",
+   "codigo": "265",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.466,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Ciencias Generales": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Historia del Arte": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-ciencia-e-ingenieria-de-datos-umu-y-upct",
+   "grado": "Ciencia e Ingeniería de Datos (UMU y UPCT)",
+   "universidad": "Universidad de Murcia",
+   "codigo": "278",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.613,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-ciencia-y-tecnologia-de-los-alimentos",
+   "grado": "Ciencia y Tecnología de los Alimentos",
+   "universidad": "Universidad de Murcia",
+   "codigo": "217",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.11,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-ciencia-y-tecnologia-geograficas",
+   "grado": "Ciencia y Tecnología Geográficas",
+   "universidad": "Universidad de Murcia",
+   "codigo": "272",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.533,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-ciencias-ambientales",
+   "grado": "Ciencias Ambientales",
+   "universidad": "Universidad de Murcia",
+   "codigo": "219",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.966,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-comunicacion-audiovisual",
+   "grado": "Comunicación Audiovisual",
+   "universidad": "Universidad de Murcia",
+   "codigo": "201",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.81,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-criminologia",
+   "grado": "Criminología",
+   "universidad": "Universidad de Murcia",
+   "codigo": "222",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.224,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Ciencias Generales": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Historia del Arte": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-derecho",
+   "grado": "Derecho",
+   "universidad": "Universidad de Murcia",
+   "codigo": "230",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.98,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Ciencias Generales": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Historia del Arte": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-economia",
+   "grado": "Economía",
+   "universidad": "Universidad de Murcia",
+   "codigo": "229",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.278,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-educacion-infantil",
+   "grado": "Educación Infantil",
+   "universidad": "Universidad de Murcia",
+   "codigo": "223",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.808,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-educacion-infantil-isen-cartagena",
+   "grado": "Educación Infantil (ISEN, Cartagena)",
+   "universidad": "Universidad de Murcia",
+   "codigo": "242",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.13,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "ponderacionesNota": "Centro adscrito ISEN (Cartagena): usa la misma tabla de ponderaciones que el grado de la Universidad de Murcia",
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-educacion-primaria",
+   "grado": "Educación Primaria",
+   "universidad": "Universidad de Murcia",
+   "codigo": "206",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.13,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-educacion-primaria-isen-cartagena",
+   "grado": "Educación Primaria (ISEN, Cartagena)",
+   "universidad": "Universidad de Murcia",
+   "codigo": "255",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.678,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "ponderacionesNota": "Centro adscrito ISEN (Cartagena): usa la misma tabla de ponderaciones que el grado de la Universidad de Murcia",
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-educacion-social",
+   "grado": "Educación Social",
+   "universidad": "Universidad de Murcia",
+   "codigo": "225",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.633,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-enfermeria-cartagena",
+   "grado": "Enfermería (Cartagena)",
+   "universidad": "Universidad de Murcia",
+   "codigo": "238",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.554,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-enfermeria-lorca",
+   "grado": "Enfermería (Lorca)",
+   "universidad": "Universidad de Murcia",
+   "codigo": "253",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.169,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-enfermeria-murcia",
+   "grado": "Enfermería (Murcia)",
+   "universidad": "Universidad de Murcia",
+   "codigo": "237",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.869,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-estudios-de-comunicacion-y-medios-en-ingles",
+   "grado": "Estudios de Comunicación y Medios (en inglés)",
+   "universidad": "Universidad de Murcia",
+   "codigo": "277",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.899,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-estudios-franceses",
+   "grado": "Estudios Franceses",
+   "universidad": "Universidad de Murcia",
+   "codigo": "243",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.625,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-estudios-ingleses",
+   "grado": "Estudios Ingleses",
+   "universidad": "Universidad de Murcia",
+   "codigo": "213",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.422,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-farmacia",
+   "grado": "Farmacia",
+   "universidad": "Universidad de Murcia",
+   "codigo": "245",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.611,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-filologia-clasica",
+   "grado": "Filología Clásica",
+   "universidad": "Universidad de Murcia",
+   "codigo": "216",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.107,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-filosofia",
+   "grado": "Filosofía",
+   "universidad": "Universidad de Murcia",
+   "codigo": "212",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-fisica",
+   "grado": "Física",
+   "universidad": "Universidad de Murcia",
+   "codigo": "233",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.621,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-fisioterapia",
+   "grado": "Fisioterapia",
+   "universidad": "Universidad de Murcia",
+   "codigo": "240",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.676,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-gestion-de-informacion-y-contenidos-digitales",
+   "grado": "Gestión de Información y Contenidos Digitales",
+   "universidad": "Universidad de Murcia",
+   "codigo": "271",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.972,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-historia",
+   "grado": "Historia",
+   "universidad": "Universidad de Murcia",
+   "codigo": "211",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.908,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-historia-del-arte",
+   "grado": "Historia del Arte",
+   "universidad": "Universidad de Murcia",
+   "codigo": "208",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.305,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-ingenieria-informatica",
+   "grado": "Ingeniería Informática",
+   "universidad": "Universidad de Murcia",
+   "codigo": "221",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.867,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-ingenieria-quimica",
+   "grado": "Ingeniería Química",
+   "universidad": "Universidad de Murcia",
+   "codigo": "246",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.684,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-lengua-y-literatura-espanolas",
+   "grado": "Lengua y Literatura Españolas",
+   "universidad": "Universidad de Murcia",
+   "codigo": "207",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.67,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-logopedia",
+   "grado": "Logopedia",
+   "universidad": "Universidad de Murcia",
+   "codigo": "204",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.975,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-marketing",
+   "grado": "Marketing",
+   "universidad": "Universidad de Murcia",
+   "codigo": "252",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.14,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-matematicas",
+   "grado": "Matemáticas",
+   "universidad": "Universidad de Murcia",
+   "codigo": "214",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.011,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-medicina",
+   "grado": "Medicina",
+   "universidad": "Universidad de Murcia",
+   "codigo": "250",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 12.998,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-nutricion-humana-y-dietetica-lorca",
+   "grado": "Nutrición Humana y Dietética (Lorca)",
+   "universidad": "Universidad de Murcia",
+   "codigo": "256",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.503,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-odontologia",
+   "grado": "Odontología",
+   "universidad": "Universidad de Murcia",
+   "codigo": "202",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 12.553,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-optica-y-optometria",
+   "grado": "Óptica y Optometría",
+   "universidad": "Universidad de Murcia",
+   "codigo": "205",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.235,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-pedagogia",
+   "grado": "Pedagogía",
+   "universidad": "Universidad de Murcia",
+   "codigo": "232",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.915,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-periodismo",
+   "grado": "Periodismo",
+   "universidad": "Universidad de Murcia",
+   "codigo": "236",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.214,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-psicologia",
+   "grado": "Psicología",
+   "universidad": "Universidad de Murcia",
+   "codigo": "203",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.531,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-publicidad-y-relaciones-publicas",
+   "grado": "Publicidad y Relaciones Públicas",
+   "universidad": "Universidad de Murcia",
+   "codigo": "227",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.755,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-quimica",
+   "grado": "Química",
+   "universidad": "Universidad de Murcia",
+   "codigo": "215",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.38,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-relaciones-internacionales",
+   "grado": "Relaciones Internacionales",
+   "universidad": "Universidad de Murcia",
+   "codigo": "261",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.47,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-relaciones-laborales-y-recursos-humanos",
+   "grado": "Relaciones Laborales y Recursos Humanos",
+   "universidad": "Universidad de Murcia",
+   "codigo": "234",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.59,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-seguridad",
+   "grado": "Seguridad",
+   "universidad": "Universidad de Murcia",
+   "codigo": "260",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.07,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-sociologia",
+   "grado": "Sociología",
+   "universidad": "Universidad de Murcia",
+   "codigo": "259",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.762,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-terapia-ocupacional",
+   "grado": "Terapia Ocupacional",
+   "universidad": "Universidad de Murcia",
+   "codigo": "276",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.93,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-trabajo-social",
+   "grado": "Trabajo Social",
+   "universidad": "Universidad de Murcia",
+   "codigo": "226",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.29,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-turismo-murcia",
+   "grado": "Turismo (Murcia)",
+   "universidad": "Universidad de Murcia",
+   "codigo": "247",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.787,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-veterinaria",
+   "grado": "Veterinaria",
+   "universidad": "Universidad de Murcia",
+   "codigo": "241",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.28,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-doble-grado-administracion-y-direccion-de-empresas-y-derecho",
+   "grado": "Doble grado: Administración y Dirección de Empresas y Derecho",
+   "universidad": "Universidad de Murcia",
+   "codigo": "249",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.749,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Ciencias Generales": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Historia del Arte": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-doble-grado-ciencias-de-la-actividad-fisica-y-del-deporte-y-nutricion-humana-y-d",
+   "grado": "Doble grado: Ciencias de la Actividad Física y del Deporte y Nutrición Humana y Dietética",
+   "universidad": "Universidad de Murcia",
+   "codigo": "279",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.641,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-doble-grado-criminologia-y-seguridad",
+   "grado": "Doble grado: Criminología y Seguridad",
+   "universidad": "Universidad de Murcia",
+   "codigo": "286",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.338,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Ciencias Generales": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Historia del Arte": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-doble-grado-educacion-infantil-y-educacion-primaria",
+   "grado": "Doble grado: Educación Infantil y Educación Primaria",
+   "universidad": "Universidad de Murcia",
+   "codigo": "280",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.565,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-doble-grado-educacion-infantil-y-educacion-primaria-isen-cartagena",
+   "grado": "Doble grado: Educación Infantil y Educación Primaria (ISEN, Cartagena)",
+   "universidad": "Universidad de Murcia",
+   "codigo": "281",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.177,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "ponderacionesNota": "Centro adscrito ISEN (Cartagena): usa la misma tabla de ponderaciones que el grado de la Universidad de Murcia",
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-doble-grado-educacion-primaria-y-ciencias-de-la-actividad-fisica-y-del-deporte",
+   "grado": "Doble grado: Educación Primaria y Ciencias de la Actividad Física y del Deporte",
+   "universidad": "Universidad de Murcia",
+   "codigo": "282",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.841,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-doble-grado-matematicas-e-ingenieria-informatica",
+   "grado": "Doble grado: Matemáticas e Ingeniería Informática",
+   "universidad": "Universidad de Murcia",
+   "codigo": "284",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.629,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-doble-grado-matematicas-y-fisica",
+   "grado": "Doble grado: Matemáticas y Física",
+   "universidad": "Universidad de Murcia",
+   "codigo": "283",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 12.755,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-doble-grado-quimica-e-ingenieria-quimica",
+   "grado": "Doble grado: Química e Ingeniería Química",
+   "universidad": "Universidad de Murcia",
+   "codigo": "267",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.608,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-traduccion-e-interpretacion-lengua-b-ingles",
+   "grado": "Traducción e Interpretación (lengua B: inglés)",
+   "universidad": "Universidad de Murcia",
+   "codigo": "262",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.614,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "umu-traduccion-e-interpretacion-lengua-b-frances",
+   "grado": "Traducción e Interpretación (lengua B: francés)",
+   "universidad": "Universidad de Murcia",
+   "codigo": "262",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.865,
+   "notaCorteNota": "Nota del último admitido tras el segundo plazo de preinscripción (julio)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-1-pdf",
+    "texto": "Notas de corte definitivas 2026-27, Universidad de Murcia"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+    "texto": "Ponderaciones PAU 2027 (admisión 2027-28), Universidad de Murcia"
+   }
+  },
+  {
+   "id": "upct-ingenieria-de-edificacion",
+   "grado": "Ingeniería de Edificación",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "502",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.777,
+   "ponderaciones": {
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia del Arte": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-fundamentos-de-arquitectura",
+   "grado": "Fundamentos de Arquitectura",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "519",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.404,
+   "ponderaciones": {
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia del Arte": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-ingenieria-agroalimentaria-y-de-sistemas-biologicos",
+   "grado": "Ingeniería Agroalimentaria y de Sistemas Biológicos",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "518",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.139,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-ingenieria-civil",
+   "grado": "Ingeniería Civil",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "516",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.41,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-ingenieria-de-recursos-minerales-y-energia",
+   "grado": "Ingeniería de Recursos Minerales y Energía",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "517",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.93,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-programa-de-ingeniero-a-de-caminos-grado-en-ingenieria-civil-master",
+   "grado": "Programa de Ingeniero/a de Caminos (grado en Ingeniería Civil + máster)",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "570",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.06,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "ponderacionesNota": "Programa académico de recorrido sucesivo (grado + máster): usa las ponderaciones de su grado de referencia",
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-ingenieria-electrica",
+   "grado": "Ingeniería Eléctrica",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "506",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.389,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-ingenieria-electronica-industrial-y-automatica",
+   "grado": "Ingeniería Electrónica Industrial y Automática",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "507",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.683,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-ingenieria-mecanica",
+   "grado": "Ingeniería Mecánica",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "508",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.736,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-ingenieria-quimica-industrial",
+   "grado": "Ingeniería Química Industrial",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "509",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.013,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-ingenieria-en-tecnologias-industriales",
+   "grado": "Ingeniería en Tecnologías Industriales",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "512",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.797,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-diseno-industrial-y-desarrollo-de-producto",
+   "grado": "Diseño Industrial y Desarrollo de Producto",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "521",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.172,
+   "ponderaciones": {
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-ingenieria-biomedica",
+   "grado": "Ingeniería Biomédica",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "524",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 12.549,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-doble-grado-ingenieria-biomedica-e-ingenieria-electronica-industrial-y-automatic",
+   "grado": "Doble grado: Ingeniería Biomédica e Ingeniería Electrónica Industrial y Automática",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "591",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 12.581,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-doble-grado-ingenieria-mecanica-y-diseno-industrial-y-desarrollo-de-producto",
+   "grado": "Doble grado: Ingeniería Mecánica y Diseño Industrial y Desarrollo de Producto",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "590",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 12.853,
+   "ponderaciones": {
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-programa-de-ingeniero-a-industrial-grado-en-tecnologias-industriales-master",
+   "grado": "Programa de Ingeniero/a Industrial (grado en Tecnologías Industriales + máster)",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "571",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.264,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "ponderacionesNota": "Programa académico de recorrido sucesivo (grado + máster): usa las ponderaciones de su grado de referencia",
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-arquitectura-naval-e-ingenieria-de-sistemas-marinos",
+   "grado": "Arquitectura Naval e Ingeniería de Sistemas Marinos",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "513",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.325,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-ingenieria-en-sistemas-de-telecomunicacion",
+   "grado": "Ingeniería en Sistemas de Telecomunicación",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "504",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.763,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-ingenieria-telematica",
+   "grado": "Ingeniería Telemática",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "505",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.673,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-ciencia-e-ingenieria-de-datos-umu-y-upct",
+   "grado": "Ciencia e Ingeniería de Datos (UMU y UPCT)",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "525",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.455,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-administracion-y-direccion-de-empresas",
+   "grado": "Administración y Dirección de Empresas",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "510",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.65,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Análisis Musical II": 0.1,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Coro y Técnica Vocal II": 0.1,
+    "Dibujo Artístico II": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Literatura Dramática": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-turismo-cartagena",
+   "grado": "Turismo (Cartagena)",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "520",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.45,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Coro y Técnica Vocal II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  },
+  {
+   "id": "upct-doble-grado-administracion-y-direccion-de-empresas-y-turismo",
+   "grado": "Doble grado: Administración y Dirección de Empresas y Turismo",
+   "universidad": "Universidad Politécnica de Cartagena",
+   "codigo": "592",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.57,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Análisis Musical II": 0.1,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Coro y Técnica Vocal II": 0.1,
+    "Dibujo Artístico II": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Literatura Dramática": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://admision.upct.es/pruebas-de-acceso/notas-de-corte",
+    "texto": "Notas de corte 2026, 1.ª lista del primer plazo, UPCT"
+   },
+   "notaCorteNota": "Nota de la 1.ª lista del primer plazo, la única que publica la UPCT",
+   "fuentePonderaciones": {
+    "url": "https://tablon.upct.es/anuncio/RvOEg11jn9",
+    "texto": "Parámetros de ponderación para el curso 2027-28 (Consejo de Gobierno UPCT, 30 abr. 2026)"
+   }
+  }
+ ]
+}
