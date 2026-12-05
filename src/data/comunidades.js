@@ -177,7 +177,12 @@ export const COMUNIDADES = [
   },
   {
     id: 'navarra', nombre: 'Navarra', distrito: 'Universidad Pública de Navarra', lenguaCooficial: 'Euskera y Literatura II (solo modelo D)',
-    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    enlaces: {
+      pau: { url: 'https://www.unavarra.es/sites/estudios/acceso-y-admision/evau-para-estudiantes/desde-bachillerato.html', texto: 'PAU desde Bachillerato (Universidad Pública de Navarra)' },
+      examenes: { url: 'https://www.unavarra.es/sites/estudios/acceso-y-admision/evau-para-estudiantes/desde-bachillerato.html', texto: 'Guía de cada materia de la PAU, con su estructura de examen (UPNA)' },
+      ponderaciones: { url: 'https://www2.unavarra.es/gesadj/Estudios/acceso_matricula/Anexoponderacion_2027_2028_cas.pdf', texto: 'Parámetros de ponderación a partir de 2027-28 (UPNA)' },
+      notasCorte: { url: 'https://www.unavarra.es/sites/estudios/acceso-y-admision/admision-en-estudios-de-grado/notas-de-corte-y-simulador.html', texto: 'Notas de corte 2026-27 por listas de admisión (UPNA)' },
+    },
     fechas2027: { ordinaria: 'empieza el 1 de junio', extraordinaria: 'empieza el 23 de junio', estado: 'prensa', fuente: { url: 'https://redbachiller.com/blog/fechas-pau-2027/', texto: 'redbachiller, 11 nov. 2026' } },
     revisado: '2026-12-05',
   },
