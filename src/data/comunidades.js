@@ -23,8 +23,13 @@ export const COMUNIDADES = [
   },
   {
     id: 'aragon', nombre: 'Aragón', distrito: 'Universidad de Zaragoza', lenguaCooficial: null,
-    enlaces: { pau: { url: 'https://academico.unizar.es/sites/academico/files/archivos/acceso/accescomis/reuni/20251128convo.pdf', texto: 'Comisión de la PAU, Universidad de Zaragoza (28 nov. 2025)' }, examenes: null, ponderaciones: null, notasCorte: null },
-    fechas2027: { ordinaria: '2 al 4 de junio', extraordinaria: '30 de junio al 2 de julio', estado: 'prensa', fuente: { url: 'https://www.elespanol.com/observatorio-educacion/20261010/publican-fechas-pau-comunidades-modelos-examen-selectividad-curso/1003744415416_0.html', texto: 'El Español, 10 oct. 2026 (otras webs dicen 1 al 3 de junio: pendiente de confirmar)' } },
+    enlaces: {
+      pau: { url: 'https://academico.unizar.es/acceso-admision-grado/pau/pau', texto: 'PAU en Aragón (Universidad de Zaragoza)' },
+      examenes: { url: 'https://academico.unizar.es/acceso-admision-grado/pau/exame', texto: 'Modelos orientativos y exámenes anteriores (Universidad de Zaragoza)' },
+      ponderaciones: { url: 'https://academico.unizar.es/sites/academico/files/archivos/acceso/norma/anexo1ponder2627.pdf', texto: 'Parámetros de ponderación 2026-27 y siguientes (Universidad de Zaragoza)' },
+      notasCorte: { url: 'https://academico.unizar.es/sites/academico/files/archivos/acceso/admisgrado/corte/grados2627s.pdf', texto: 'Notas mínimas de ingreso 2026-27 (Universidad de Zaragoza)' },
+    },
+    fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'oficial', fuente: { url: 'https://academico.unizar.es/sites/academico/files/archivos/acceso/accescomis/reuni/20260513fecha.pdf', texto: 'Acuerdo de 13 de mayo de 2026 de la Comisión Organizadora de la PAU de Aragón' } },
     revisado: '2026-12-05',
   },
   {
