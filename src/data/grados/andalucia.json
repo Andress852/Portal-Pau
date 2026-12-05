@@ -2399,7 +2399,19 @@
    "centro": "Escuela de Ingenierías Marina, Naútica y Radioeléctrica",
    "rama": "Ingeniería y Arquitectura",
    "notaCorte": 5.0,
-   "notaCorteNota": "Entró todo el que lo pidió"
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   }
   },
   {
    "id": "marketing-e-investigacion-de-mercados-cadiz",
