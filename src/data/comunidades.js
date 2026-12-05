@@ -163,8 +163,11 @@ export const COMUNIDADES = [
     id: 'pais-vasco', nombre: 'País Vasco', distrito: 'Universidad del País Vasco (UPV/EHU)', lenguaCooficial: 'Euskera y Literatura II',
     enlaces: {
       pau: { url: 'https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/vias-de-acceso/bachillerato-y-ciclos-formativos-de-grado-superior/pau/nuevos-modelos-examenes', texto: 'PAU y modelos de examen (UPV/EHU)' },
-      examenes: null, ponderaciones: null, notasCorte: null,
+      examenes: { url: 'https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/vias-de-acceso/bachillerato-y-ciclos-formativos-de-grado-superior-pau/examenes-anos-anteriores', texto: 'Exámenes de años anteriores (UPV/EHU)' },
+      ponderaciones: { url: 'https://www.ehu.eus/documents/d/unibertsitaterako-sarbidea/parametros2026_cast', texto: 'Parámetros de ponderación 2026-27 y siguientes (UPV/EHU)' },
+      notasCorte: { url: 'https://www.ehu.eus/documents/d/unibertsitaterako-sarbidea/notas-de-corte-2026-2027', texto: 'Notas de corte 2026-27 (UPV/EHU)' },
     },
+    reglas: { nota: 'En la UPV/EHU también ponderan algunos exámenes obligatorios (Historia, Lengua, Euskera o Inglés), según el grado. En los dobles grados cuenta la ponderación más alta de los dos.' },
     fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'prensa', fuente: { url: 'https://redbachiller.com/blog/fechas-pau-2027/', texto: 'redbachiller, 11 nov. 2026' } },
     revisado: '2026-12-05',
   },

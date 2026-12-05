@@ -1,0 +1,2016 @@
+{
+ "comunidad": "pais-vasco",
+ "ponderaciones": {
+  "curso": "2026-27 y siguientes (vigentes para 2027-28)",
+  "orientativas": false,
+  "fuente": {
+   "url": "https://www.ehu.eus/documents/d/unibertsitaterako-sarbidea/parametros2026_cast",
+   "texto": "Parámetros de ponderación curso 2026-2027 y siguientes (UPV/EHU)"
+  },
+  "revisado": "2026-12-05"
+ },
+ "notasCorte": {
+  "anio": 2026,
+  "convocatoria": "cupo genérico (Bachiller/CFGS), curso 2026-27",
+  "fuente": {
+   "url": "https://www.ehu.eus/documents/d/unibertsitaterako-sarbidea/notas-de-corte-2026-2027",
+   "texto": "Límite de plazas y notas de corte de admisión, curso 2026/27 (UPV/EHU)"
+  },
+  "revisado": "2026-12-05"
+ },
+ "grados": [
+  {
+   "id": "ade-ingenieria-informatica-de-gestion-y-sistemas-de-inf-alava",
+   "grado": "ADE + Ingeniería Informática de Gestión y Sistemas de Información",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 7.864,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "farmacia-nutricion-humana-y-dietetica-alava",
+   "grado": "Farmacia + Nutrición Humana y Dietética",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 11.236,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-mecanica-ade-alava",
+   "grado": "Ingeniería Mecánica + ADE",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 7.499,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-mecanica-ingenieria-electronica-industrial-y-alava",
+   "grado": "Ingeniería Mecánica + Ingeniería Eléctronica Industrial y Automática",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 10.316,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "administracion-y-direccion-de-empresas-alava",
+   "grado": "Administración y Dirección de Empresas",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 8.0,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "ciencia-y-tecnologia-de-los-alimentos-alava",
+   "grado": "Ciencia y Tecnología de los Alimentos",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 7.764,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "ciencias-ambientales-alava",
+   "grado": "Ciencias Ambientales",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 8.227,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "ciencias-de-la-actividad-fisica-y-del-deporte-alava",
+   "grado": "Ciencias de la Actividad Física y del Deporte",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 10.656,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "educacion-infantil-euskera-alava",
+   "grado": "Educación Infantil (Euskera)",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 9.13,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   }
+  },
+  {
+   "id": "educacion-primaria-euskera-alava",
+   "grado": "Educación Primaria (Euskera)",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 9.976,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   }
+  },
+  {
+   "id": "educacion-primaria-trilingue-alava",
+   "grado": "Educación Primaria (Trilingüe)",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 9.304,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   }
+  },
+  {
+   "id": "enfermeria-c-adscrito-alava",
+   "grado": "Enfermería (C. Adscrito)",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 11.516,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   }
+  },
+  {
+   "id": "estudios-ingleses-alava",
+   "grado": "Estudios Ingleses",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 7.08,
+   "ponderaciones": {
+    "Latín II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Lengua Castellana y Literatura II": 0.1
+   }
+  },
+  {
+   "id": "estudios-vascos-alava",
+   "grado": "Estudios Vascos",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 9.936,
+   "ponderaciones": {
+    "Euskera y Literatura II": 0.2,
+    "Latín II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Lengua Castellana y Literatura II": 0.1
+   }
+  },
+  {
+   "id": "farmacia-alava",
+   "grado": "Farmacia",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 10.643,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "filologia-alava",
+   "grado": "Filología",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 9.064,
+   "ponderaciones": {
+    "Griego II": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "geografia-y-ordenacion-del-territorio-alava",
+   "grado": "Geografía y Ordenación del Territorio",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia del Arte": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Euskera y Literatura II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Historia de España": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "historia-alava",
+   "grado": "Historia",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 8.797,
+   "ponderaciones": {
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Griego II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "historia-del-arte-alava",
+   "grado": "Historia del Arte",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 6.27,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia del Arte": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Griego II": 0.1,
+    "Latín II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-informatica-de-gestion-y-sistemas-de-informa-alava",
+   "grado": "Ingeniería Informática de Gestión y Sistemas de Informació4n",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 6.94,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-electronica-industrial-y-automatica-alava",
+   "grado": "Ingeniería Eléctronica Industrial y Automática",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 7.258,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-en-automocion-alava",
+   "grado": "Ingeniería en Automoción",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 10.322,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-mecanica-alava",
+   "grado": "Ingeniería Mecánica",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 8.238,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-quimica-industrial-alava",
+   "grado": "Ingeniería Química Industrial",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 7.006,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "nutricion-humana-y-dietetica-alava",
+   "grado": "Nutrición Humana y Dietética",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 10.037,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "trabajo-social-alava",
+   "grado": "Trabajo Social",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 8.072,
+   "ponderaciones": {
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1
+   }
+  },
+  {
+   "id": "traduccion-e-interpretacion-alava",
+   "grado": "Traducción e Interpretación",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Alava",
+   "rama": null,
+   "notaCorte": 9.345,
+   "ponderaciones": {
+    "Euskera y Literatura II": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1
+   }
+  },
+  {
+   "id": "ade-derecho-gipuzkoa",
+   "grado": "ADE + Derecho",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 10.834,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-mecanica-ingenieria-electronica-industrial-y-gipuzkoa",
+   "grado": "Ingeniería Mecánica + Ingeniería Eléctronica Industrial y Automática",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 11.488,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-civil-arquitectura-tecnica-gipuzkoa",
+   "grado": "Ingeniería Civil + Arquitectura Técnica",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 10.35,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "educacion-primaria-educacion-infantil-gipuzkoa",
+   "grado": "Educación Primaria + Educación Infantil",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 11.084,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   }
+  },
+  {
+   "id": "administracion-y-direccion-de-empresas-gipuzkoa",
+   "grado": "Administración y Dirección de Empresas",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 7.711,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "antropologia-social-gipuzkoa",
+   "grado": "Antropología Social",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 6.75,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "arquitectura-tecnica-gipuzkoa",
+   "grado": "Arquitectura Técnica",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 8.344,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "criminologia-gipuzkoa",
+   "grado": "Criminología",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 10.021,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "derecho-gipuzkoa",
+   "grado": "Derecho",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 9.82,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "educacion-infantil-euskera-gipuzkoa",
+   "grado": "Educación Infantil (Euskera)",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 9.524,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   }
+  },
+  {
+   "id": "educacion-primaria-euskera-gipuzkoa",
+   "grado": "Educación Primaria (Euskera)",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 9.654,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   }
+  },
+  {
+   "id": "educacion-social-gipuzkoa",
+   "grado": "Educación Social",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 9.658,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "enfermeria-gipuzkoa",
+   "grado": "Enfermería",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 11.33,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   }
+  },
+  {
+   "id": "filosofia-gipuzkoa",
+   "grado": "Filosofía",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 6.026,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "fundamentos-de-arquitectura-gipuzkoa",
+   "grado": "Fundamentos de Arquitectura",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 9.0,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Física": 0.2,
+    "Historia del Arte": 0.2,
+    "Fundamentos Artísticos": 0.1,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-civil-gipuzkoa",
+   "grado": "Ingeniería Civil",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 8.482,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-de-energias-renovables-gipuzkoa",
+   "grado": "Ingeniería de Energías Renovables",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 6.46,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-electrica-gipuzkoa",
+   "grado": "Ingeniería Eléctrica",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 6.59,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-electronica-industrial-y-automatica-gipuzkoa",
+   "grado": "Ingeniería Eléctronica Industrial y Automática",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 6.758,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-informatica-gipuzkoa",
+   "grado": "Ingeniería Informática",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 7.529,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-mecanica-gipuzkoa",
+   "grado": "Ingeniería Mecánica",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 8.624,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "inteligencia-artificial-gipuzkoa",
+   "grado": "Inteligencia Artificial",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 8.36,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "logopedia-gipuzkoa",
+   "grado": "Logopedia",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 10.656,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2
+   }
+  },
+  {
+   "id": "pedagogia-gipuzkoa",
+   "grado": "Pedagogía",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 10.152,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2
+   }
+  },
+  {
+   "id": "psicologia-gipuzkoa",
+   "grado": "Psicología",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 10.534,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2
+   }
+  },
+  {
+   "id": "quimica-gipuzkoa",
+   "grado": "Química",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Gipuzkoa",
+   "rama": null,
+   "notaCorte": 8.692,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "periodismo-publicidad-y-relaciones-publicas-bizkaia",
+   "grado": "Periodismo + Publicidad y Relaciones Públicas",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 11.428,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "ade-derecho-bizkaia",
+   "grado": "ADE + Derecho",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 10.948,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "ciencia-politica-y-gestion-publica-sociologia-bizkaia",
+   "grado": "Ciencia Política y Gestión Pública + Sociología",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 11.334,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "comunicacion-audiovisual-periodismo-bizkaia",
+   "grado": "Comunicación Audiovisual + Periodismo",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 12.028,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "gestion-de-negocios-relaciones-laborales-y-recursos-hum-bizkaia",
+   "grado": "Gestión de Negocios + Relaciones Laborales y Recursos Humanos",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 7.709,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-fisica-ingenieria-electronica-bizkaia",
+   "grado": "Doble Grado Física + Ingeniería Electrónica",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 12.25,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   }
+  },
+  {
+   "id": "double-bachelor-s-degree-in-business-and-economics-bizkaia",
+   "grado": "Double Bachelor's Degree in Business and Economics",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 11.99,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "administracion-y-direccion-de-empresas-bizkaia",
+   "grado": "Administración y Dirección de Empresas",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 8.218,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "arte-bizkaia",
+   "grado": "Arte",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 8.511,
+   "ponderaciones": {
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Historia del Arte": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   }
+  },
+  {
+   "id": "biologia-bizkaia",
+   "grado": "Biología",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 10.858,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "biomedical-engineering-bizkaia",
+   "grado": "Biomedical Engineering",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 12.112,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "bioquimica-y-biologia-molecular-bizkaia",
+   "grado": "Bioquímica y Biología Molecular",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 12.33,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "biotecnologia-bizkaia",
+   "grado": "Biotecnología",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 12.015,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ciencia-politica-y-gestion-publica-bizkaia",
+   "grado": "Ciencia Política y Gestión Pública",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 9.208,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "comunicacion-audiovisual-bizkaia",
+   "grado": "Comunicación Audiovisual",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 9.584,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "conservacion-y-restauracion-de-bienes-culturales-bizkaia",
+   "grado": "Conservación y Restauración de Bienes Culturales",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Historia del Arte": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   }
+  },
+  {
+   "id": "creacion-y-diseno-bizkaia",
+   "grado": "Creación y Diseño",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 8.511,
+   "ponderaciones": {
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Historia del Arte": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   }
+  },
+  {
+   "id": "derecho-bizkaia",
+   "grado": "Derecho",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 10.208,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "economia-bizkaia",
+   "grado": "Economía",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 8.127,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "educacion-infantil-euskera-bizkaia",
+   "grado": "Educación Infantil (Euskera)",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 9.53,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   }
+  },
+  {
+   "id": "educacion-infantil-trilingue-bizkaia",
+   "grado": "Educación Infantil (Trilingüe)",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 9.304,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   }
+  },
+  {
+   "id": "educacion-primaria-euskera-bizkaia",
+   "grado": "Educación Primaria (Euskera)",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 10.284,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   }
+  },
+  {
+   "id": "educacion-primaria-trilingue-bizkaia",
+   "grado": "Educación Primaria (Trilingüe)",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 9.708,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Diseño": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   }
+  },
+  {
+   "id": "educacion-social-bizkaia",
+   "grado": "Educación Social",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 9.808,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "enfermeria-bizkaia",
+   "grado": "Enfermería",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 11.712,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   }
+  },
+  {
+   "id": "fisica-bizkaia",
+   "grado": "Física",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 11.216,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   }
+  },
+  {
+   "id": "fisioterapia-bizkaia",
+   "grado": "Fisioterapia",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 11.763,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   }
+  },
+  {
+   "id": "geologia-bizkaia",
+   "grado": "Geología",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 5.55,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "gestion-de-negocios-bizkaia",
+   "grado": "Gestión de Negocios",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 7.364,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-ambiental-bizkaia",
+   "grado": "Ingeniería Ambiental",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 7.25,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-informatica-de-gestion-y-sist-de-informacion-bizkaia",
+   "grado": "Ingeniería Informática de Gestión y Sist. de Información",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 8.298,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-civil-bizkaia",
+   "grado": "Ingeniería Civil",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 8.354,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-electrica-bizkaia",
+   "grado": "Ingeniería Eléctrica",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 7.403,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-electronica-bizkaia",
+   "grado": "Ingeniería Electrónica",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 9.8,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-electronica-industrial-y-automatica-bizkaia",
+   "grado": "Ingeniería Electrónica Industrial y Automática",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 6.686,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-en-ciberseguridad-aplicada-a-la-industria-bizkaia",
+   "grado": "Ingeniería en Ciberseguridad Aplicada a la Industria",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 7.66,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2
+   },
+   "ponderacionesNota": "En la tabla oficial de ponderaciones aparece como Ingeniería en Digitalización Industrial y Ciberseguridad."
+  },
+  {
+   "id": "ingenieria-en-organizacion-industrial-bizkaia",
+   "grado": "Ingeniería en Organización Industrial",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 10.93,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-en-tecnologia-de-telecomunicacion-bizkaia",
+   "grado": "Ingeniería en Tecnologia de Telecomunicación",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 6.928,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-en-tecnologia-industrial-bizkaia",
+   "grado": "Ingeniería en Tecnología Industrial",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 7.914,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-mecanica-bizkaia",
+   "grado": "Ingeniería Mecánica",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 9.756,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-quimica-bizkaia",
+   "grado": "Ingeniería Química",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 9.181,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "maquinas-y-mantenimiento-naval-bizkaia",
+   "grado": "Máquinas y Mantenimiento Naval",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 5.66,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "marketing-bizkaia",
+   "grado": "Marketing",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 7.948,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Euskera y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "matematicas-bizkaia",
+   "grado": "Matemáticas",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 10.94,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "medicina-bizkaia",
+   "grado": "Medicina",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 12.415,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   }
+  },
+  {
+   "id": "medicina-euskera-bizkaia",
+   "grado": "Medicina (Euskera)",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 12.048,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   }
+  },
+  {
+   "id": "nautica-y-transporte-maritimo-bizkaia",
+   "grado": "Náutica y Transporte Marítimo",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 6.759,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "odontologia-bizkaia",
+   "grado": "Odontología",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 12.48,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   }
+  },
+  {
+   "id": "periodismo-bizkaia",
+   "grado": "Periodismo",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 7.448,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "publicidad-y-relaciones-publicas-bizkaia",
+   "grado": "Publicidad y Relaciones Públicas",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 8.976,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "quimica-bizkaia",
+   "grado": "Química",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 9.778,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "relaciones-laborales-y-recursos-humanos-bizkaia",
+   "grado": "Relaciones Laborales y Recursos Humanos",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 5.507,
+   "ponderaciones": {
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2
+   }
+  },
+  {
+   "id": "sociologia-bizkaia",
+   "grado": "Sociología",
+   "universidad": "Universidad del País Vasco (UPV/EHU)",
+   "centro": "Campus de Bizkaia",
+   "rama": null,
+   "notaCorte": 6.898,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Euskera y Literatura II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  }
+ ]
+}
