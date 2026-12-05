@@ -60,9 +60,10 @@ export const COMUNIDADES = [
     enlaces: {
       pau: { url: 'https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/', texto: 'PAU (Gobierno de Canarias)' },
       examenes: { url: 'https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/biologia/', texto: 'Exámenes y recursos por materia (Gobierno de Canarias)' },
-      ponderaciones: null, notasCorte: null,
+      ponderaciones: [{ url: 'https://www.ull.es/admision-becas/ebau/ponderaciones-las-titulaciones-la-ull/', texto: 'Ponderaciones de la Universidad de La Laguna' }, { url: 'https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf', texto: 'Materias ponderables PAU 2027 (ULPGC)' }],
+      notasCorte: { url: 'https://www.ull.es/admision-becas/pau/notas-de-corte/', texto: 'Notas de corte 2026-27 (ULL); las de la ULPGC están en su web de acceso' },
     },
-    fechas2027: { ordinaria: '1 al 4 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'prensa', fuente: { url: 'https://www.elespanol.com/observatorio-educacion/20261010/publican-fechas-pau-comunidades-modelos-examen-selectividad-curso/1003744415416_0.html', texto: 'El Español, 10 oct. 2026' } },
+    fechas2027: { ordinaria: '1 al 4 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'oficial', fuente: { url: 'https://www.ulpgc.es/sites/default/files/ArchivosULPGC/direccion-acceso/EBAU/calendario-horario_pau_2027_junio_ordinaria_v2_m-x-j-v_reforma_7_v2.pdf', texto: 'Calendario-horario de la PAU 2027 (aprobado por la COPAU el 10 sept. 2026)' } },
     revisado: '2026-12-05',
   },
   {

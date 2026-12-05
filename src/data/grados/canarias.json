@@ -1,0 +1,3412 @@
+{
+ "comunidad": "canarias",
+ "ponderaciones": {
+  "curso": "2027-28 en la ULPGC; en la ULL, tabla vigente desde 2025-26",
+  "orientativas": false,
+  "fuente": {
+   "url": "https://www.ulpgc.es/gestion-academica/materiasdeponderacion",
+   "texto": "Ponderaciones de la ULPGC y de la ULL (ver la fuente de cada grado)"
+  },
+  "revisado": "2026-12-05"
+ },
+ "notasCorte": {
+  "anio": 2026,
+  "convocatoria": "cupo general, notas definitivas 2026-27 de cada universidad",
+  "fuente": {
+   "url": "https://www.ull.es/admision-becas/pau/notas-de-corte/",
+   "texto": "Notas de corte 2026-27 (ULL y ULPGC)"
+  },
+  "revisado": "2026-12-05"
+ },
+ "fuentesExtra": [
+  {
+   "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+   "texto": "Notas de corte definitivas 2026-27 (ULPGC)"
+  },
+  {
+   "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+   "texto": "Materias ponderables PAU 2027 (ULPGC)"
+  },
+  {
+   "url": "https://www.ull.es/admision-becas/ebau/ponderaciones-las-titulaciones-la-ull/",
+   "texto": "Ponderaciones de las titulaciones de la ULL"
+  }
+ ],
+ "grados": [
+  {
+   "id": "ulpgc-doble-grado-administracion-y-direccion-de-empresas-y-derecho",
+   "grado": "Doble grado: Administración y Dirección de Empresas y Derecho",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Física": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   },
+   "ponderacionesNota": "La universidad no publica una tabla propia para este doble grado: mostramos, para cada materia, el valor más alto de los dos grados",
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-doble-grado-administracion-y-direccion-de-empresas-y-turismo",
+   "grado": "Doble grado: Administración y Dirección de Empresas y Turismo",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1
+   },
+   "ponderacionesNota": "La universidad no publica una tabla propia para este doble grado: mostramos, para cada materia, el valor más alto de los dos grados",
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-doble-grado-educacion-infantil-y-educacion-primaria",
+   "grado": "Doble grado: Educación Infantil y Educación Primaria",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.603,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "ponderacionesNota": "La universidad no publica una tabla propia para este doble grado: mostramos, para cada materia, el valor más alto de los dos grados",
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-doble-grado-ingenieria-en-organizacion-industrial-administracion-y-direccion-de",
+   "grado": "Doble grado: Ingeniería en Organización Industrial + Administración y Dirección de Empresas",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Diseño": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1
+   },
+   "ponderacionesNota": "La universidad no publica una tabla propia para este doble grado: mostramos, para cada materia, el valor más alto de los dos grados",
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-doble-grado-traduccion-e-interpretacion-ingles-aleman-turismo",
+   "grado": "Doble grado: Traducción e Interpretación (Inglés-Alemán) + Turismo",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1
+   },
+   "ponderacionesNota": "La universidad no publica una tabla propia para este doble grado: mostramos, para cada materia, el valor más alto de los dos grados",
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-doble-grado-traduccion-e-interpretacion-ingles-aleman-ingles-frances",
+   "grado": "Doble grado: Traducción e Interpretación Inglés-Alemán + Inglés-Francés",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.34,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Literatura Dramática": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "ponderacionesNota": "La universidad no publica una tabla propia para este doble grado: mostramos, para cada materia, el valor más alto de los dos grados",
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-administracion-y-direccion-de-empresas",
+   "grado": "Administración y Dirección de Empresas",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Física": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-arquitectura",
+   "grado": "Arquitectura",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-biotecnologia",
+   "grado": "Biotecnología",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.88,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ciencia-e-ingenieria-de-datos",
+   "grado": "Ciencia e Ingeniería de Datos",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ciencias-de-la-actividad-fisica-y-del-deporte",
+   "grado": "Ciencias de la Actividad Física y del Deporte",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.878,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Análisis Musical II": 0.1,
+    "Artes Escénicas II": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ciencias-del-mar",
+   "grado": "Ciencias del Mar",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.052,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-derecho",
+   "grado": "Derecho",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-economia",
+   "grado": "Economía",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Física": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-educacion-infantil",
+   "grado": "Educación Infantil",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.504,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-educacion-primaria",
+   "grado": "Educación Primaria",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.914,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-educacion-primaria-no-presencial",
+   "grado": "Educación Primaria (No Presencial)",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.156,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-educacion-social",
+   "grado": "Educación Social",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-enfermeria",
+   "grado": "Enfermería",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.39,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-enfermeria-fuerteventura",
+   "grado": "Enfermería (Fuerteventura)",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.53,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-enfermeria-lanzarote",
+   "grado": "Enfermería (Lanzarote)",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.63,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-filologia-hispanica",
+   "grado": "Filología Hispánica",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Diseño": 0.1,
+    "Historia de España": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-fisioterapia",
+   "grado": "Fisioterapia",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.921,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-geografia-ciencias-territoriales-y-medio-ambiente",
+   "grado": "Geografía, Ciencias Territoriales y Medio Ambiente",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-historia",
+   "grado": "Historia",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-biomedica",
+   "grado": "Ingeniería Biomédica",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.93,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-civil",
+   "grado": "Ingeniería Civil",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-de-tecnologias-de-telecomunicacion",
+   "grado": "Ingeniería de Tecnologías de Telecomunicación",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-electrica",
+   "grado": "Ingeniería Eléctrica",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-electronica-industrial-y-automatica",
+   "grado": "Ingeniería Electrónica Industrial y Automática",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-en-diseno-industrial-y-desarrollo-de-productos",
+   "grado": "Ingeniería en Diseño Industrial y Desarrollo de Productos",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-en-organizacion-industrial",
+   "grado": "Ingeniería en Organización Industrial",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-en-tecnologia-naval",
+   "grado": "Ingeniería en Tecnología Naval",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-fisica-y-matematica",
+   "grado": "Ingeniería Física y Matemática",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.843,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-geomatica",
+   "grado": "Ingeniería Geomática",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-informatica",
+   "grado": "Ingeniería Informática",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-mecanica",
+   "grado": "Ingeniería Mecánica",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.93,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-quimica",
+   "grado": "Ingeniería Química",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-ingenieria-quimica-industrial",
+   "grado": "Ingeniería Química Industrial",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-lenguas-modernas",
+   "grado": "Lenguas Modernas",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Geografía": 0.1,
+    "Historia de España": 0.1,
+    "Literatura Dramática": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-medicina",
+   "grado": "Medicina",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 12.495,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-psicologia-no-presencial",
+   "grado": "Psicología (No Presencial)",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.491,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Historia de la Filosofía": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-relaciones-laborales-y-recursos-humanos",
+   "grado": "Relaciones Laborales y Recursos Humanos",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-relaciones-laborales-y-recursos-humanos-no-presencial",
+   "grado": "Relaciones Laborales y Recursos Humanos (No Presencial)",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-seguridad-y-control-de-riesgos-no-presencial",
+   "grado": "Seguridad y Control de Riesgos (No Presencial)",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Física": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-trabajo-social",
+   "grado": "Trabajo Social",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Geografía": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-trabajo-social-no-presencial",
+   "grado": "Trabajo Social (No Presencial)",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Geografía": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-traduccion-e-interpretacion-ingles-aleman",
+   "grado": "Traducción e Interpretación: Inglés-Alemán",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Literatura Dramática": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-traduccion-e-interpretacion-ingles-frances",
+   "grado": "Traducción e Interpretación: Inglés-Francés",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Literatura Dramática": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-turismo",
+   "grado": "Turismo",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-turismo-lanzarote",
+   "grado": "Turismo (Lanzarote)",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en plazo ordinario",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ulpgc-veterinaria",
+   "grado": "Veterinaria",
+   "universidad": "Universidad de Las Palmas de Gran Canaria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.04,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/notas_de_notas_de_corte_definitivas_2026-2027.pdf",
+    "texto": "Notas de corte definitivas 2026-27, ULPGC"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/ponderaciones_2027_tabla_unica.pdf",
+    "texto": "Materias ponderables PAU 2027, ULPGC"
+   }
+  },
+  {
+   "id": "ull-bellas-artes",
+   "grado": "Bellas Artes",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.528,
+   "notaCorteNota": "El último admitido entró con la nota de la convocatoria extraordinaria",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-conservacion-y-restauracion-de-bienes-culturales",
+   "grado": "Conservación y Restauración de Bienes Culturales",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-diseno",
+   "grado": "Diseño",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.054,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-espanol-lengua-y-literatura",
+   "grado": "Español: Lengua y Literatura",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Diseño": 0.1,
+    "Historia de España": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-estudios-clasicos",
+   "grado": "Estudios Clásicos",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Historia de España": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-estudios-francofonos-aplicados",
+   "grado": "Estudios Francófonos Aplicados",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Historia de España": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-estudios-ingleses",
+   "grado": "Estudios Ingleses",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Historia de España": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-filosofia",
+   "grado": "Filosofía",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Historia de España": 0.1,
+    "Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-historia",
+   "grado": "Historia",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-historia-del-arte",
+   "grado": "Historia del Arte",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-administracion-y-direccion-de-empresas",
+   "grado": "Administración y Dirección de Empresas",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.527,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Física": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-antropologia-social-y-cultural",
+   "grado": "Antropología Social y Cultural",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-ciencias-de-la-actividad-fisica-y-del-deporte",
+   "grado": "Ciencias de la Actividad Física y del Deporte",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.794,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Análisis Musical II": 0.1,
+    "Artes Escénicas II": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-contabilidad-y-finanzas",
+   "grado": "Contabilidad y Finanzas",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-derecho",
+   "grado": "Derecho",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.813,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-economia",
+   "grado": "Economía",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Física": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-geografia-y-ordenacion-del-territorio",
+   "grado": "Geografía y Ordenación del Territorio",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-maestro-en-educacion-infantil",
+   "grado": "Maestro en Educación Infantil",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.335,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-maestro-en-educacion-primaria",
+   "grado": "Maestro en Educación Primaria",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.825,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-pedagogia",
+   "grado": "Pedagogía",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.46,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Literatura Dramática": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-periodismo",
+   "grado": "Periodismo",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.538,
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-relaciones-laborales",
+   "grado": "Relaciones Laborales",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-sociologia",
+   "grado": "Sociología",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Física": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-trabajo-social",
+   "grado": "Trabajo Social",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.48,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Geografía": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-turismo",
+   "grado": "Turismo",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Artístico II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-turismo-adeje",
+   "grado": "Turismo (Adeje)",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Artístico II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-biologia",
+   "grado": "Biología",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.795,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-ciencias-ambientales",
+   "grado": "Ciencias Ambientales",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.508,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Dibujo Técnico II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-fisica",
+   "grado": "Física",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.059,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-matematicas",
+   "grado": "Matemáticas",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.026,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-quimica",
+   "grado": "Química",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.121,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-enfermeria",
+   "grado": "Enfermería",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.77,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-enfermeria-centro-adscrito-n-sra-de-candelaria",
+   "grado": "Enfermería (Centro adscrito Nª Sra. de Candelaria)",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.788,
+   "notaCorteNota": "Centro adscrito",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-enfermeria-la-palma",
+   "grado": "Enfermería (La Palma)",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.76,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-farmacia",
+   "grado": "Farmacia",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.54,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-fisioterapia",
+   "grado": "Fisioterapia",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.77,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-logopedia",
+   "grado": "Logopedia",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.639,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-medicina",
+   "grado": "Medicina",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 12.318,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-nutricion-humana-y-dietetica",
+   "grado": "Nutrición Humana y Dietética",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.605,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-psicologia",
+   "grado": "Psicología",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.21,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Historia de la Filosofía": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-arquitectura-tecnica",
+   "grado": "Arquitectura Técnica",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-ingenieria-agricola-y-del-medio-rural",
+   "grado": "Ingeniería Agrícola y del Medio Rural",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-ingenieria-civil",
+   "grado": "Ingeniería Civil",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.67,
+   "notaCorteNota": "El último admitido entró con la nota de la convocatoria extraordinaria",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-ingenieria-electronica-industrial-y-automatica",
+   "grado": "Ingeniería Electrónica Industrial y Automática",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.77,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-ingenieria-informatica",
+   "grado": "Ingeniería Informática",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.082,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-ingenieria-mecanica",
+   "grado": "Ingeniería Mecánica",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.593,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-ingenieria-quimica-industrial",
+   "grado": "Ingeniería Química Industrial",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.871,
+   "notaCorteNota": "El último admitido entró con la nota de la convocatoria extraordinaria",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-nautica-y-transporte-maritimo",
+   "grado": "Náutica y Transporte Marítimo",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-tecnologias-marinas",
+   "grado": "Tecnologías Marinas",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria extraordinaria: entró todo el que lo pidió",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1a6j8l9OWNXMqJA3gXEr7Vtv-PrYx6kDh/view",
+    "texto": "Notas de corte cupo general 2026-27, ULL (a 30 sept. 2026)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1esmAubK5LlKmlAZMzsQQxx_KM6FVpu8K/view",
+    "texto": "Ponderaciones ULL, curso 2025-26 y siguientes (aprobadas el 31 de mayo de 2023)"
+   }
+  },
+  {
+   "id": "ull-doble-grado-sociologia-y-antropologia-social-y-cultural",
+   "grado": "Doble grado: Sociología y Antropología Social y Cultural",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.896,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria ordinaria",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Física": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1z3DXMa7zfRtDWx31QSAL76ykH2oDqj2T/view",
+    "texto": "Notas de corte dobles grados 2026-27, ULL"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1Trb5wyaLdv3vC2ITdCTvwX-ITX1gReob/view",
+    "texto": "Ponderaciones dobles grados ULL, curso 2026-27 y siguientes"
+   }
+  },
+  {
+   "id": "ull-doble-grado-historia-y-geografia-y-ordenacion-del-territorio",
+   "grado": "Doble grado: Historia y Geografía y Ordenación del Territorio",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.828,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria ordinaria",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1z3DXMa7zfRtDWx31QSAL76ykH2oDqj2T/view",
+    "texto": "Notas de corte dobles grados 2026-27, ULL"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1Trb5wyaLdv3vC2ITdCTvwX-ITX1gReob/view",
+    "texto": "Ponderaciones dobles grados ULL, curso 2026-27 y siguientes"
+   }
+  },
+  {
+   "id": "ull-doble-grado-bellas-artes-y-diseno-mencion-dibujo-ilustracion-y-animacion",
+   "grado": "Doble grado: Bellas Artes y Diseño (mención Dibujo, ilustración y animación)",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.807,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1z3DXMa7zfRtDWx31QSAL76ykH2oDqj2T/view",
+    "texto": "Notas de corte dobles grados 2026-27, ULL"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1Trb5wyaLdv3vC2ITdCTvwX-ITX1gReob/view",
+    "texto": "Ponderaciones dobles grados ULL, curso 2026-27 y siguientes"
+   }
+  },
+  {
+   "id": "ull-doble-grado-historia-e-historia-del-arte",
+   "grado": "Doble grado: Historia e Historia del Arte",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.528,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria ordinaria",
+   "ponderaciones": {
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1z3DXMa7zfRtDWx31QSAL76ykH2oDqj2T/view",
+    "texto": "Notas de corte dobles grados 2026-27, ULL"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1Trb5wyaLdv3vC2ITdCTvwX-ITX1gReob/view",
+    "texto": "Ponderaciones dobles grados ULL, curso 2026-27 y siguientes"
+   }
+  },
+  {
+   "id": "ull-doble-grado-espanol-lengua-y-literatura-y-estudios-clasicos",
+   "grado": "Doble grado: Español: Lengua y Literatura y Estudios Clásicos",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.013,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Historia de España": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1z3DXMa7zfRtDWx31QSAL76ykH2oDqj2T/view",
+    "texto": "Notas de corte dobles grados 2026-27, ULL"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1Trb5wyaLdv3vC2ITdCTvwX-ITX1gReob/view",
+    "texto": "Ponderaciones dobles grados ULL, curso 2026-27 y siguientes"
+   }
+  },
+  {
+   "id": "ull-doble-grado-estudios-ingleses-y-estudios-francofonos-aplicados",
+   "grado": "Doble grado: Estudios Ingleses y Estudios Francófonos Aplicados",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.231,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria ordinaria",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Historia de España": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1z3DXMa7zfRtDWx31QSAL76ykH2oDqj2T/view",
+    "texto": "Notas de corte dobles grados 2026-27, ULL"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1Trb5wyaLdv3vC2ITdCTvwX-ITX1gReob/view",
+    "texto": "Ponderaciones dobles grados ULL, curso 2026-27 y siguientes"
+   }
+  },
+  {
+   "id": "ull-doble-grado-derecho-y-relaciones-laborales",
+   "grado": "Doble grado: Derecho y Relaciones Laborales",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.078,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1z3DXMa7zfRtDWx31QSAL76ykH2oDqj2T/view",
+    "texto": "Notas de corte dobles grados 2026-27, ULL"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1Trb5wyaLdv3vC2ITdCTvwX-ITX1gReob/view",
+    "texto": "Ponderaciones dobles grados ULL, curso 2026-27 y siguientes"
+   }
+  },
+  {
+   "id": "ull-doble-grado-nautica-y-transporte-maritimo-y-tecnologias-marinas",
+   "grado": "Doble grado: Náutica y Transporte Marítimo y Tecnologías Marinas",
+   "universidad": "Universidad de La Laguna",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.335,
+   "notaCorteNota": "Quedaron plazas libres tras la convocatoria ordinaria",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://drive.google.com/file/d/1z3DXMa7zfRtDWx31QSAL76ykH2oDqj2T/view",
+    "texto": "Notas de corte dobles grados 2026-27, ULL"
+   },
+   "fuentePonderaciones": {
+    "url": "https://drive.google.com/file/d/1Trb5wyaLdv3vC2ITdCTvwX-ITX1gReob/view",
+    "texto": "Ponderaciones dobles grados ULL, curso 2026-27 y siguientes"
+   }
+  }
+ ]
+}
