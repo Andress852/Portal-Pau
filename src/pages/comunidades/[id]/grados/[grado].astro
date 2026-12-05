@@ -33,7 +33,7 @@ const coma = (x) => String(x).replace('.', ',');
     <p>{a02.length ? <>Las que más suben (0,2: hasta 2 puntos cada una) son <strong>{a02.join(', ')}</strong>.</> : 'Ninguna asignatura pondera a 0,2 en este grado.'} Cuentan las dos que más te sumen, siempre que estén aprobadas.</p>
     <table><thead><tr><th>Asignatura</th><th class="num">Ponderación</th><th class="num">Puntos con un 10</th></tr></thead>
       <tbody>{pond.map(([m, p]) => <tr><td>{m}</td><td class="num">{coma(p)}</td><td class="num">{coma(p * 10)}</td></tr>)}</tbody></table>
-    <p class="nota-fuente">Ponderaciones del curso {d.ponderaciones?.curso}{d.ponderaciones?.orientativas && <> <span class="etiqueta orientativa">orientativas</span> (todavía no se han publicado las nuevas; las actualizaremos en cuanto salgan)</>}. Fuente: <Enlace e={d.ponderaciones?.fuente} />. {c.reglas?.nota}</p>
+    <p class="nota-fuente">Ponderaciones del curso {d.ponderaciones?.curso}{d.ponderaciones?.orientativas && <> <span class="etiqueta orientativa">orientativas</span> (todavía no se han publicado las nuevas; las actualizaremos en cuanto salgan)</>}. Fuente: <Enlace e={g.fuentePonderaciones ?? d.ponderaciones?.fuente} />. {c.reglas?.nota}</p>
   </>}
 
   {ejemplo && <>

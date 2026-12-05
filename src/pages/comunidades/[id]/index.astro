@@ -35,7 +35,9 @@ const fecha = (s) => new Date(s).toLocaleDateString('es-ES', { day: 'numeric', m
     <li>Información de la PAU: <Enlace e={c.enlaces.pau} /></li>
     <li>Exámenes de otros años: <Enlace e={c.enlaces.examenes} /></li>
     {c.enlaces.modelos?.map((m) => <li>Modelos: <Enlace e={m} /></li>)}
-    <li>Ponderaciones: <Enlace e={c.enlaces.ponderaciones} /></li>
+    {Array.isArray(c.enlaces.ponderaciones)
+      ? c.enlaces.ponderaciones.map((e) => <li>Ponderaciones: <Enlace e={e} /></li>)
+      : <li>Ponderaciones: <Enlace e={c.enlaces.ponderaciones} /></li>}
     <li>Notas de corte: <Enlace e={c.enlaces.notasCorte} /></li>
   </ul>
   <p class="nota-fuente">Revisado el {fecha(c.revisado)}.</p>

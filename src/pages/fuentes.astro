@@ -12,7 +12,7 @@ import { datosComunidad } from '../lib/datos.js';
     <tbody>
       {COMUNIDADES.map((c) => { const d = datosComunidad(c.id); return <tr>
         <td><a href={`/comunidades/${c.id}/`}>{c.nombre}</a></td>
-        <td><Enlace e={d?.ponderaciones?.fuente ?? c.enlaces.ponderaciones} />{d?.ponderaciones && <> · curso {d.ponderaciones.curso}{d.ponderaciones.orientativas && ' (orientativas)'}</>}</td>
+        <td><Enlace e={d?.ponderaciones?.fuente ?? (Array.isArray(c.enlaces.ponderaciones) ? c.enlaces.ponderaciones[0] : c.enlaces.ponderaciones)} />{d?.fuentesExtra?.map((e) => <><br /><Enlace e={e} /></>)}{d?.ponderaciones && <> · curso {d.ponderaciones.curso}{d.ponderaciones.orientativas && ' (orientativas)'}</>}</td>
         <td><Enlace e={d?.notasCorte?.fuente ?? c.enlaces.notasCorte} />{d?.notasCorte && <> · {d.notasCorte.anio}</>}</td>
         <td>{d?.ponderaciones?.revisado ?? c.revisado}</td>
       </tr>; })}
