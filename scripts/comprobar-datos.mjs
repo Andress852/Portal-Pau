@@ -4,7 +4,7 @@
 //                                                   (la web solo se publica con las 17 completas)
 import { readFileSync, existsSync } from 'node:fs';
 import { COMUNIDADES } from '../src/data/comunidades.js';
-import { MATERIAS_ADMISION } from '../src/data/asignaturas.js';
+import { MATERIAS_ADMISION, MATERIAS_COMUNES } from '../src/data/asignaturas.js';
 
 const estricto = process.argv.includes('--estricto');
 const errores = [];
@@ -24,7 +24,7 @@ for (const c of COMUNIDADES) {
       ids.add(g.id);
       if (g.notaCorte != null && (typeof g.notaCorte !== 'number' || g.notaCorte < 5 || g.notaCorte > 14)) errores.push(`${c.id}/${g.id}: nota de corte rara (${g.notaCorte})`);
       for (const [m, p] of Object.entries(g.ponderaciones ?? {})) {
-        if (!MATERIAS_ADMISION.includes(m)) errores.push(`${c.id}/${g.id}: materia desconocida "${m}"`);
+        if (!MATERIAS_ADMISION.includes(m) && !MATERIAS_COMUNES.includes(m) && m !== c.lenguaCooficial) errores.push(`${c.id}/${g.id}: materia desconocida "${m}"`);
         if (p !== 0.1 && p !== 0.2) errores.push(`${c.id}/${g.id}: ponderación rara ${m}=${p}`);
       }
     }

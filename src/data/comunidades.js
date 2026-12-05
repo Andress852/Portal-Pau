@@ -80,7 +80,13 @@ export const COMUNIDADES = [
   },
   {
     id: 'comunidad-valenciana', nombre: 'Comunitat Valenciana', distrito: '5 universidades públicas', lenguaCooficial: 'Valenciano: Lengua y Literatura II',
-    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    enlaces: {
+      pau: { url: 'https://universitats.gva.es/es/examenes-criterios-correccion-pau-2026', texto: 'Exámenes y criterios de corrección PAU 2026 (Generalitat Valenciana)' },
+      examenes: { url: 'https://universitats.gva.es/es/informacio-guies-i-examens-proves-acces-cursos-anteriors', texto: 'Guías y exámenes de cursos anteriores (Generalitat Valenciana)' },
+      ponderaciones: { url: 'https://universitats.gva.es/documents/389338055/389340585/PONDERACIONES+2027-+cas+-+Acord+GESTORA+05+mayo+2026.pdf/4010dd93-75b0-655a-0b23-e8f28241eb75', texto: 'Ponderaciones preinscripción 2027 (Generalitat Valenciana)' },
+      notasCorte: { url: 'https://www.uv.es/graus/admissio/1_NOTAS%20CORTE%202026-2027_Adjudicaci%c3%b3n%2010%20julio.pdf', texto: 'Notas de corte 2026-2027 (Dirección General de Universidades)' },
+    },
+    reglas: { nota: 'En la Comunitat Valenciana también ponderan algunos exámenes obligatorios (por ejemplo, Historia o Lengua), según el grado. En los dobles grados cuenta la ponderación más alta de los dos.' },
     fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '30 de junio al 2 de julio', estado: 'prensa', fuente: { url: 'https://www.elespanol.com/observatorio-educacion/20261010/publican-fechas-pau-comunidades-modelos-examen-selectividad-curso/1003744415416_0.html', texto: 'El Español, 10 oct. 2026' } },
     revisado: '2026-12-05',
   },

@@ -53,7 +53,7 @@ const { comunidad = '' } = Astro.props;
       <legend>¿Qué nota esperas sacar en los exámenes obligatorios?</legend>
       <p class="ayuda">No hace falta acertar: pon lo que te parezca razonable. Abajo verás qué pasa si sale peor o mejor.</p>
       <div data-examen="Lengua Castellana y Literatura II"><label>Lengua Castellana y Literatura II</label><div class="campo-nota"><input type="range" min="0" max="10" step="0.1" value="6.5" /><output>6,5</output></div></div>
-      <div data-examen="historia"><label>Historia de España o Historia de la Filosofía <span class="ayuda">(la que elijas)</span></label><div class="campo-nota"><input type="range" min="0" max="10" step="0.1" value="6.5" /><output>6,5</output></div></div>
+      <div data-examen="historia"><label for="historia-sel">Historia de España o Historia de la Filosofía <span class="ayuda">(la que elijas)</span></label><select id="historia-sel"><option>Historia de España</option><option>Historia de la Filosofía</option></select><div class="campo-nota"><input type="range" min="0" max="10" step="0.1" value="6.5" /><output>6,5</output></div></div>
       <div data-examen="Lengua Extranjera II"><label>Lengua Extranjera II</label><div class="campo-nota"><input type="range" min="0" max="10" step="0.1" value="7" /><output>7,0</output></div></div>
       <div data-examen="cooficial" class="oculto"><label class="nombre-cooficial">Lengua cooficial</label><div class="campo-nota"><input type="range" min="0" max="10" step="0.1" value="6.5" /><output>6,5</output></div></div>
       <div data-examen="troncal">
@@ -139,6 +139,7 @@ const { comunidad = '' } = Astro.props;
   enlazarSlider($('#bloque-notas fieldset'), 2);
   raiz.querySelectorAll('#examenes-acceso [data-examen]').forEach((d) => enlazarSlider(d));
   $('#troncal-sel').addEventListener('change', recalcular);
+  $('#historia-sel').addEventListener('change', recalcular);
 
   function anadirMateria(nombre) {
     const lista = $('#lista-materias');
@@ -164,6 +165,13 @@ const { comunidad = '' } = Astro.props;
     const troncalNombre = $('#troncal-sel').value;
     const troncalNota = Number($('[data-examen=troncal] input[type=range]').value);
     const materias = [{ asignatura: troncalNombre, nota: troncalNota }];
+    // En algunas comunidades (p. ej. la Comunitat Valenciana) también ponderan los exámenes obligatorios.
+    const notaDe = (sel) => Number(raiz.querySelector(`[data-examen="${sel}"] input[type=range]`).value);
+    materias.push({ asignatura: 'Lengua Castellana y Literatura II', nota: notaDe('Lengua Castellana y Literatura II') });
+    materias.push({ asignatura: 'Lengua Extranjera II', nota: notaDe('Lengua Extranjera II') });
+    materias.push({ asignatura: $('#historia-sel').value, nota: notaDe('historia') });
+    const coofDiv = raiz.querySelector('[data-examen=cooficial]');
+    if (!coofDiv.classList.contains('oculto') && datos?.comunidad?.lenguaCooficial) materias.push({ asignatura: datos.comunidad.lenguaCooficial, nota: notaDe('cooficial') });
     raiz.querySelectorAll('#lista-materias .materia').forEach((m) => {
       materias.push({ asignatura: m.querySelector('select').value, nota: Number(m.querySelector('input[type=range]').value) });
     });
