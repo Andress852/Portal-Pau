@@ -63,7 +63,18 @@ export const COMUNIDADES = [
   },
   {
     id: 'castilla-y-leon', nombre: 'Castilla y León', distrito: '4 universidades públicas (Burgos, León, Salamanca, Valladolid)', lenguaCooficial: null,
-    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    enlaces: {
+      pau: { url: 'https://www.educa.jcyl.es/universidad/es/servicio-ensenanza-universitaria/acceso-universidades-publicas-castilla-leon/pau-2027/guias-calificacion-pau-2027', texto: 'PAU 2027 en Castilla y León (Junta de Castilla y León)' },
+      examenes: { url: 'https://usal.es/convocatoria-2026-2', texto: 'Exámenes de la PAU 2026 en Castilla y León (Universidad de Salamanca)' },
+      ponderaciones: [
+        { url: 'https://bocyl.jcyl.es/boletines/2026/06/24/pdf/BOCYL-D-24062026-120-13.pdf', texto: 'Ponderaciones 2027-28 (Universidad de Burgos)' },
+        { url: 'https://bocyl.jcyl.es/boletines/2026/07/16/pdf/BOCYL-D-16072026-136-24.pdf', texto: 'Ponderaciones 2027-28 (Universidad de León)' },
+        { url: 'https://www.usal.es/files/acceso/ponderaciones_usal_2025_26_y_2026_27.pdf', texto: 'Ponderaciones 2025-27 (Universidad de Salamanca; las de 2027-28 aún no se han publicado)' },
+        { url: 'https://bocyl.jcyl.es/boletines/2026/09/04/pdf/BOCYL-D-04092026-172-25.pdf', texto: 'Ponderaciones 2027-28 (Universidad de Valladolid)' },
+      ],
+      notasCorte: { url: 'https://comunicacion.uva.es/_documentos/1-listado-Datos-admision-a-Grado-curso-2026_2027.pdf', texto: 'Notas de corte 2026-27 (cada universidad publica las suyas)' },
+    },
+    reglas: { nota: 'En Castilla y León también ponderan algunos exámenes obligatorios (Historia, Lengua o Lengua Extranjera), según el grado.' },
     fechas2027: { ordinaria: null, extraordinaria: null, estado: 'pendiente', fuente: null },
     revisado: '2026-12-05',
   },

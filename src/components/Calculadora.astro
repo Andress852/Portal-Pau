@@ -217,7 +217,7 @@ const { comunidad = '' } = Astro.props;
     const v = e.target.value;
     gradoSel = datos?.grados.find((g) => etiqueta(g) === v) ?? null;
     $('#grado-elegido').textContent = gradoSel
-      ? `Nota de corte ${datos.notasCorte?.anio ?? ''}: ${gradoSel.notaCorte != null ? f(gradoSel.notaCorte, 3) : 'sin dato'}${gradoSel.notaCorteNota ? ` (${gradoSel.notaCorteNota})` : ''} · Valora: ${Object.entries(gradoSel.ponderaciones).map(([m, p]) => `${corto(m)} (${String(p).replace('.', ',')})`).join(', ') || '—'}`
+      ? `Nota de corte ${datos.notasCorte?.anio ?? ''}: ${gradoSel.notaCorte != null ? f(gradoSel.notaCorte, 3) : 'sin dato'}${gradoSel.notaCorteNota ? ` (${gradoSel.notaCorteNota})` : ''} · Valora: ${Object.entries(gradoSel.ponderaciones).map(([m, p]) => `${corto(m)} (${String(p).replace('.', ',')})`).join(', ') || '—'}${gradoSel.ponderacionesOrientativas ? ' (ponderaciones orientativas: aún no se han publicado las nuevas)' : ''}${gradoSel.ponderacionesNota ? ` (${gradoSel.ponderacionesNota})` : ''}`
       : '';
     recalcular();
   });
