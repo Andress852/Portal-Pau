@@ -1,4 +1,4 @@
-# Descarga documentos oficiales (para cargar datos) y los guarda como artefacto durante 3 días.
+# Descarga documentos oficiales (para cargar datos) y los guarda en la rama 'fuentes' (se sobrescribe cada vez).
 # Entrada: URLs separadas por espacios o saltos de línea.
 name: Descargar documentos
 on:
@@ -7,6 +7,8 @@ on:
       urls:
         description: 'URLs a descargar'
         required: true
+permissions:
+  contents: write
 jobs:
   descargar:
     runs-on: ubuntu-latest
@@ -20,5 +22,11 @@ jobs:
             curl -sSL --max-time 120 -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36" -o "docs/$n" -w "$n %{http_code} %{content_type} %{size_download} $u\n" "$u" >> docs/indice.txt || echo "$n ERROR $u" >> docs/indice.txt
           done
           cat docs/indice.txt
-      - uses: actions/upload-artifact@v4
-        with: { name: docs, path: docs, retention-days: 3 }
+      - name: Guardar en la rama 'fuentes' (no se publica; solo para cargar datos)
+        run: |
+          cd docs
+          git init -q -b fuentes
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Documentos descargados ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" fuentes
