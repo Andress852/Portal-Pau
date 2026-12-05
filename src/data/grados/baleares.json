@@ -1,0 +1,1246 @@
+{
+ "comunidad": "baleares",
+ "ponderaciones": {
+  "curso": "2027-28",
+  "orientativas": false,
+  "fuente": {
+   "url": "https://seu.uib.cat/digitalAssets/808/808128_1a_annex16489.pdf",
+   "texto": "Paràmetres de ponderació per a l’any acadèmic 2027-28 (UIB, acord normatiu de 10 de juliol de 2026)"
+  },
+  "revisado": "2026-12-05"
+ },
+ "notasCorte": {
+  "anio": 2026,
+  "convocatoria": "PAU y ciclos formativos, notas de tall publicadas el 10/09/2026",
+  "fuente": {
+   "url": "https://estudis.uib.cat/estudis-de-grau/com-hi-pots-accedir/admissio/notes-de-tall",
+   "texto": "Notes i grups de tall 2026-27 (Universitat de les Illes Balears)"
+  },
+  "revisado": "2026-12-05"
+ },
+ "grados": [
+  {
+   "id": "doble-grado-matematiques-enginyeria-informatica",
+   "grado": "Doble grado: Matemàtiques + Enginyeria Informàtica",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.594,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "doble-grado-matematiques-enginyeria-telematica",
+   "grado": "Doble grado: Matemàtiques + Enginyeria Telemàtica",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "edificacio-edificacion",
+   "grado": "Edificació (Edificación)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.326,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "enginyeria-electronica-industrial-i-automatica-ingenieria-electronica-industrial",
+   "grado": "Enginyeria Electrònica Industrial i Automàtica (Ingeniería Electrónica Industrial y Automática)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.814,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "enginyeria-en-ciencies-agroalimentaries-ingenieria-agroalimentaria",
+   "grado": "Enginyeria en Ciències Agroalimentàries (Ingeniería Agroalimentaria)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "enginyeria-informatica-ingenieria-informatica",
+   "grado": "Enginyeria Informàtica (Ingeniería Informática)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.174,
+   "notaCorteNota": "El último admitido entró con la nota de la convocatoria extraordinaria",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "enginyeria-informatica-a-eivissa-ingenieria-informatica",
+   "grado": "Enginyeria Informàtica a Eivissa (Ingeniería Informática)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "enginyeria-informatica-a-menorca-ingenieria-informatica",
+   "grado": "Enginyeria Informàtica a Menorca (Ingeniería Informática)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "enginyeria-telematica-ingenieria-telematica",
+   "grado": "Enginyeria Telemàtica (Ingeniería Telemática)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.106,
+   "notaCorteNota": "El último admitido entró con la nota de la convocatoria extraordinaria",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "matematiques-matematicas",
+   "grado": "Matemàtiques (Matemáticas)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "doble-grado-economia-turisme",
+   "grado": "Doble grado: Economia + Turisme",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Cultura Audiovisual": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "administracio-d-empreses-administracion-de-empresas",
+   "grado": "Administració d'Empreses (Administración de Empresas)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Geografía": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "administracio-d-empreses-a-eivissa-administracion-de-empresas",
+   "grado": "Administració d'Empreses a Eivissa (Administración de Empresas)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Geografía": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "administracio-d-empreses-a-menorca-administracion-de-empresas",
+   "grado": "Administració d'Empreses a Menorca (Administración de Empresas)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Geografía": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "economia-economia",
+   "grado": "Economia (Economía)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Geografía": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-educacio-infantil-educacio-primaria",
+   "grado": "Doble grado: Educació Infantil + Educació Primària",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.242,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Catalana y Literatura II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Cultura Audiovisual": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-educacio-infantil-educacio-primaria-a-eivissa",
+   "grado": "Doble grado: Educació Infantil + Educació Primària a Eivissa",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Catalana y Literatura II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Cultura Audiovisual": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-educacio-infantil-educacio-primaria-a-menorca",
+   "grado": "Doble grado: Educació Infantil + Educació Primària a Menorca",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.75,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Catalana y Literatura II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Cultura Audiovisual": 0.1
+   }
+  },
+  {
+   "id": "educacio-infantil-educacion-infantil",
+   "grado": "Educació Infantil (Educación Infantil)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.76,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Catalana y Literatura II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Biología": 0.1,
+    "Cultura Audiovisual": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   }
+  },
+  {
+   "id": "educacio-primaria-educacion-primaria",
+   "grado": "Educació Primària (Educación Primaria)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.56,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Catalana y Literatura II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Cultura Audiovisual": 0.1
+   }
+  },
+  {
+   "id": "educacio-social-educacion-social",
+   "grado": "Educació Social (Educación Social)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.92,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Ciencias Generales": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Catalana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "educacio-social-en-linia-educacion-social",
+   "grado": "Educació Social en línia (Educación Social)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Ciencias Generales": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Catalana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "ciencies-de-l-activitat-fisica-i-de-l-esport-ciencias-de-la-actividad-fisica-y-d",
+   "grado": "Ciències de l'Activitat Física i de l'Esport (Ciencias de la Actividad Física y del Deporte)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.8,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Catalana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "pedagogia-pedagogia",
+   "grado": "Pedagogia (Pedagogía)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.75,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Ciencias Generales": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Catalana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "infermeria-enfermeria",
+   "grado": "Infermeria (Enfermería)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.206,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "infermeria-a-eivissa-enfermeria",
+   "grado": "Infermeria a Eivissa (Enfermería)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.82,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "infermeria-a-menorca-enfermeria",
+   "grado": "Infermeria a Menorca (Enfermería)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.98,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "fisioterapia-fisioterapia",
+   "grado": "Fisioteràpia (Fisioterapia)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.89,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2
+   }
+  },
+  {
+   "id": "doble-grado-matematiques-fisica",
+   "grado": "Doble grado: Matemàtiques + Física",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.5,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2
+   }
+  },
+  {
+   "id": "biologia-biologia",
+   "grado": "Biologia (Biología)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1
+   }
+  },
+  {
+   "id": "bioquimica",
+   "grado": "Bioquímica",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.29,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1
+   }
+  },
+  {
+   "id": "ciencies-de-la-mar-ciencias-del-mar",
+   "grado": "Ciències de la Mar (Ciencias del Mar)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1
+   }
+  },
+  {
+   "id": "farmacia-farmacia",
+   "grado": "Farmàcia (Farmacia)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.62,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "fisica",
+   "grado": "Física",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.068,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "quimica",
+   "grado": "Química",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-administracio-d-empreses-dret",
+   "grado": "Doble grado: Administració d'Empreses + Dret",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.394,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Latín II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "dret-derecho",
+   "grado": "Dret (Derecho)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.53,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "dret-a-eivissa-derecho",
+   "grado": "Dret a Eivissa (Derecho)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "dret-a-menorca-derecho",
+   "grado": "Dret a Menorca (Derecho)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "relacions-laborals-relaciones-laborales",
+   "grado": "Relacions Laborals (Relaciones Laborales)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1
+   }
+  },
+  {
+   "id": "estudis-anglesos-estudios-ingleses",
+   "grado": "Estudis Anglesos (Estudios Ingleses)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Griego II": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Cultura Audiovisual": 0.1,
+    "Historia del Arte": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "historia-historia",
+   "grado": "Història (Historia)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Cultura Audiovisual": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "historia-de-l-art-historia-del-arte",
+   "grado": "Història de l'Art (Historia del Arte)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Cultura Audiovisual": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Historia de España": 0.2,
+    "Historia del Arte": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Diseño": 0.1,
+    "Geografía": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Latín II": 0.1
+   }
+  },
+  {
+   "id": "filosofia-filosofia",
+   "grado": "Filosofia (Filosofía)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia del Arte": 0.1
+   }
+  },
+  {
+   "id": "geografia-geografia",
+   "grado": "Geografia (Geografía)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Historia de España": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "llengua-i-literatura-catalanes-lengua-y-literatura-catalanas",
+   "grado": "Llengua i Literatura Catalanes (Lengua y Literatura Catalanas)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Griego II": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Cultura Audiovisual": 0.1,
+    "Historia de España": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia del Arte": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "llengua-i-literatura-espanyoles-lengua-y-literatura-espanolas",
+   "grado": "Llengua i Literatura Espanyoles (Lengua y Literatura Españolas)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Griego II": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Cultura Audiovisual": 0.1,
+    "Historia de España": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia del Arte": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "treball-social-trabajo-social",
+   "grado": "Treball Social (Trabajo Social)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Historia de la Filosofía": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "medicina",
+   "grado": "Medicina",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 12.242,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "psicologia-psicologia",
+   "grado": "Psicologia (Psicología)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.248,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "doble-grado-administracio-d-empreses-turisme",
+   "grado": "Doble grado: Administració d'Empreses + Turisme",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Cultura Audiovisual": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "turisme-turismo",
+   "grado": "Turisme (Turismo)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia del Arte": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Cultura Audiovisual": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "turisme-a-menorca-turismo",
+   "grado": "Turisme a Menorca (Turismo)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia del Arte": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Cultura Audiovisual": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "odontologia-centre-adscrit-adema-odontologia",
+   "grado": "Odontologia (Centre adscrit ADEMA) (Odontología)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.59,
+   "notaCorteNota": "Centro adscrito: consulta el precio, puede ser distinto",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "odontologia-centre-adscrit-adema-en-angles-odontologia",
+   "grado": "Odontologia (Centre adscrit ADEMA) en anglès (Odontología)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.107,
+   "notaCorteNota": "Centro adscrito: consulta el precio, puede ser distinto",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "belles-arts-centre-adscrit-adema-bellas-artes",
+   "grado": "Belles Arts (Centre adscrit ADEMA) (Bellas Artes)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió. Centro adscrito: consulta el precio, puede ser distinto",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Cultura Audiovisual": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "belles-arts-centre-adscrit-adema-en-angles-bellas-artes",
+   "grado": "Belles Arts (Centre adscrit ADEMA) en anglès (Bellas Artes)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió. Centro adscrito: consulta el precio, puede ser distinto",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Cultura Audiovisual": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "nutricio-humana-i-dietetica-centre-adscrit-adema-nutricion-humana-y-dietetica",
+   "grado": "Nutrició Humana i Dietètica (Centre adscrit ADEMA) (Nutrición Humana y Dietética)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió. Centro adscrito: consulta el precio, puede ser distinto",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "direccio-hotelera-centre-ads-hoteleria-de-les-illes-balears-direccion-hotelera",
+   "grado": "Direcció Hotelera (Centre ads. Hoteleria de les Illes Balears) (Dirección Hotelera)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.074,
+   "notaCorteNota": "Centro adscrito: consulta el precio, puede ser distinto",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Física": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "turisme-centre-adscrit-del-consell-insular-d-eivissa-a-eivissa-turismo",
+   "grado": "Turisme (Centre adscrit del Consell Insular d'Eivissa) a Eivissa (Turismo)",
+   "universidad": "Universitat de les Illes Balears",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió. Centro adscrito: consulta el precio, puede ser distinto",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia del Arte": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Cultura Audiovisual": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  }
+ ]
+}

@@ -46,8 +46,13 @@ export const COMUNIDADES = [
   },
   {
     id: 'baleares', nombre: 'Illes Balears', distrito: 'Universitat de les Illes Balears', lenguaCooficial: 'Lengua Catalana y Literatura II',
-    enlaces: { pau: { url: 'https://www.caib.es/sites/matriculapbau/ca/informacio_general/', texto: 'Matrícula de la PAU (Govern de les Illes Balears)' }, examenes: null, ponderaciones: null, notasCorte: null },
-    fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'prensa', fuente: { url: 'https://redbachiller.com/blog/fechas-pau-2027/', texto: 'redbachiller, 11 nov. 2026' } },
+    enlaces: {
+      pau: { url: 'https://www.caib.es/sites/matriculapbau/ca/informacio_general/', texto: 'Informació general de la PAU (Govern de les Illes Balears)' },
+      examenes: { url: 'https://seras.uib.cat/orientacio/materials/pau/', texto: 'Materials i models d’examen de la PAU (UIB)' },
+      ponderaciones: { url: 'https://seu.uib.cat/digitalAssets/808/808128_1a_annex16489.pdf', texto: 'Paràmetres de ponderació 2027-28 (UIB)' },
+      notasCorte: { url: 'https://estudis.uib.cat/estudis-de-grau/com-hi-pots-accedir/admissio/notes-de-tall', texto: 'Notes de tall 2026-27 (UIB)' },
+    },
+    fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'oficial', fuente: { url: 'https://www.caib.es/sites/matriculapbau/ca/informacio_general/', texto: 'Matrícula de la PAU 2027 (Govern de les Illes Balears)' } },
     revisado: '2026-12-05',
   },
   {
