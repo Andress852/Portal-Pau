@@ -70,9 +70,10 @@ export const COMUNIDADES = [
   {
     id: 'cataluna', nombre: 'Cataluña', distrito: 'Preinscripción universitaria única (Generalitat)', lenguaCooficial: 'Lengua Catalana y Literatura II',
     enlaces: {
-      pau: null, examenes: null,
-      ponderaciones: { url: 'https://www.upc.edu/ca/graus/acces-i-admissio/ponderacions/@@download/file/Ponderacions-2026_v7.pdf', texto: 'Ponderaciones 2026 (tabla publicada por la UPC)' },
-      notasCorte: null,
+      pau: { url: 'https://universitats.gencat.cat/ca/pau/', texto: 'PAU (Generalitat de Catalunya, Canal Universitats)' },
+      examenes: { url: 'https://universitats.gencat.cat/ca/pau/models-examen-anys-anteriors/', texto: "Models d'examen i exàmens d'anys anteriors (Generalitat de Catalunya)" },
+      ponderaciones: { url: 'https://universitats.gencat.cat/ca/preinscripcions/sobre-preinscripcio/ponderacions/', texto: 'Ponderacions 2026, 2027 i 2028 (Generalitat de Catalunya)' },
+      notasCorte: { url: 'https://universitats.gencat.cat/ca/preinscripcions/sobre-preinscripcio/notes-tall/', texto: 'Notes de tall (Generalitat de Catalunya)' },
     },
     fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '6 al 8 de julio', estado: 'prensa', fuente: { url: 'https://es.ara.cat/sociedad/educacion/adios-selectividad-septiembre-partir-2027-repesca-realizara-julio_1_5597453.html', texto: 'Ara' } },
     revisado: '2026-12-05',

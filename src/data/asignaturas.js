@@ -41,6 +41,8 @@ export const ESPECIFICAS = [
   'Historia de la Música y de la Danza',
   'Movimientos Culturales y Artísticos',
   'Segunda Lengua Extranjera II',
+  'Literatura Castellana', // solo Cataluña
+  'Literatura Catalana', // solo Cataluña
 ];
 
 export const MATERIAS_ADMISION = [...TRONCALES, ...ESPECIFICAS];
