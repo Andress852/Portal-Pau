@@ -1,0 +1,13 @@
+{
+  "comunidad": "_demo",
+  "ponderaciones": { "curso": "2026-27", "orientativas": true, "fuente": { "url": "https://example.com", "texto": "DATOS DE EJEMPLO, no reales" }, "revisado": "2026-12-05" },
+  "notasCorte": { "anio": 2026, "convocatoria": "ordinaria, cupo general", "fuente": { "url": "https://example.com", "texto": "DATOS DE EJEMPLO, no reales" }, "revisado": "2026-12-05" },
+  "grados": [
+    { "id": "ejemplo-medicina-uni-a", "grado": "Medicina (ejemplo)", "universidad": "Universidad de Ejemplo A", "rama": "Ciencias de la Salud", "notaCorte": 12.9, "ponderaciones": { "Biología": 0.2, "Química": 0.2, "Física": 0.2, "Matemáticas II": 0.2 } },
+    { "id": "ejemplo-medicina-uni-b", "grado": "Medicina (ejemplo)", "universidad": "Universidad de Ejemplo B", "rama": "Ciencias de la Salud", "notaCorte": 12.6, "ponderaciones": { "Biología": 0.2, "Química": 0.2, "Física": 0.1, "Matemáticas II": 0.1 } },
+    { "id": "ejemplo-enfermeria-uni-a", "grado": "Enfermería (ejemplo)", "universidad": "Universidad de Ejemplo A", "rama": "Ciencias de la Salud", "notaCorte": 11.4, "ponderaciones": { "Biología": 0.2, "Química": 0.2, "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1 } },
+    { "id": "ejemplo-psicologia-uni-b", "grado": "Psicología (ejemplo)", "universidad": "Universidad de Ejemplo B", "rama": "Ciencias de la Salud", "notaCorte": 10.2, "ponderaciones": { "Biología": 0.2, "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2, "Matemáticas II": 0.2, "Geografía": 0.1 } },
+    { "id": "ejemplo-ade-uni-a", "grado": "Administración y Dirección de Empresas (ejemplo)", "universidad": "Universidad de Ejemplo A", "rama": "Ciencias Sociales y Jurídicas", "notaCorte": 8.1, "ponderaciones": { "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2, "Matemáticas II": 0.2, "Empresa y Diseño de Modelos de Negocio": 0.2, "Geografía": 0.1 } },
+    { "id": "ejemplo-informatica-uni-b", "grado": "Ingeniería Informática (ejemplo)", "universidad": "Universidad de Ejemplo B", "rama": "Ingeniería y Arquitectura", "notaCorte": 9.3, "ponderaciones": { "Matemáticas II": 0.2, "Física": 0.2, "Tecnología e Ingeniería II": 0.2, "Química": 0.1, "Dibujo Técnico II": 0.1 } }
+  ]
+}

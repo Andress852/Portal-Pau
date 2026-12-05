@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITIO } from '../config.js';
+---
+<Base titulo="Quién hace esto" estrecho>
+  <h1>Quién hace esto</h1>
+  <p>Soy {SITIO.responsable}. Hice la PAU hace nada y lo pasé peor de lo necesario, entrando una y otra vez en calculadoras de nota que solo me decían un número. Esta es la web que me habría gustado tener: que explique, que dé opciones y que no agobie.</p>
+  <h2>De dónde salen los datos</h2>
+  <p>Todo sale de fuentes oficiales (boletines, universidades y consejerías), y cada dato lleva su enlace y la fecha en que lo revisamos. Puedes verlas todas en <a href="/fuentes/">Fuentes de los datos</a>.</p>
+  <h2 id="errores">¿Has visto un error?</h2>
+  <p>Escríbenos a <a href={`mailto:${SITIO.contacto}`}>{SITIO.contacto}</a> con el enlace de la página y lo que está mal. Lo revisamos con la fuente oficial y lo corregimos.</p>
+</Base>

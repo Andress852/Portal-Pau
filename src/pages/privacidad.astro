@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITIO } from '../config.js';
+---
+<Base titulo="Privacidad" estrecho>
+  <h1>Privacidad</h1>
+  <p class="lead">Versión corta: no recogemos tus datos.</p>
+  <ul>
+    <li>No hay registro, cuentas ni formularios.</li>
+    <li>La calculadora funciona entera en tu navegador. Tus notas no se envían a ningún servidor ni se guardan.</li>
+    <li>No usamos cookies.</li>
+    <li>Para saber cuánta gente visita la web usamos estadísticas agregadas sin cookies (Cloudflare Web Analytics), que no identifican a nadie.</li>
+  </ul>
+  <p>Si tienes cualquier duda, escribe a <a href={`mailto:${SITIO.contacto}`}>{SITIO.contacto}</a>.</p>
+</Base>

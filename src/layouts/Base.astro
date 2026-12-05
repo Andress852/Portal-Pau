@@ -1,0 +1,61 @@
+---
+import '../styles/global.css';
+import { SITIO } from '../config.js';
+interface Props { titulo: string; descripcion?: string; estrecho?: boolean }
+const { titulo, descripcion = 'Calculadora de la nota de admisión, notas de corte, exámenes de otros años y dudas de la PAU en las 17 comunidades. Gratis, sin registro y sin agobios.', estrecho = false } = Astro.props;
+const ruta = Astro.url.pathname;
+const menu = [
+  ['/calculadora/', 'Calculadora'],
+  ['/como-funciona/', 'Cómo funciona la nota'],
+  ['/comunidades/', 'Tu comunidad'],
+  ['/examenes/', 'Exámenes'],
+  ['/preguntas-frecuentes/', 'Dudas'],
+  ['/calendario/', 'Fechas'],
+];
+const canonical = new URL(ruta, Astro.site);
+---
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{titulo === SITIO.nombre ? titulo : `${titulo} · ${SITIO.nombre}`}</title>
+  <meta name="description" content={descripcion} />
+  <link rel="canonical" href={canonical} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:title" content={titulo} />
+  <meta property="og:description" content={descripcion} />
+  <meta property="og:locale" content="es_ES" />
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="/">PAU <span>con calma</span></a>
+      <nav class="menu" aria-label="Principal">
+        {menu.map(([href, texto]) => <a href={href} aria-current={ruta.startsWith(href) ? 'page' : undefined}>{texto}</a>)}
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class:list={['contenedor', { estrecho }]}>
+      <slot />
+    </div>
+  </main>
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="columnas">
+        <div>
+          <strong>{SITIO.nombre}</strong><br />
+          Gratis, sin registro. No guardamos tus notas: todo se calcula en tu navegador.<br />
+          Las notas de corte cambian cada año: comprueba siempre la información oficial antes de la preinscripción.
+        </div>
+        <div>
+          <a href="/bienestar/">Bienestar</a> · <a href="/plan-b/">Plan B</a> · <a href="/sobre/">Quién hace esto</a><br />
+          <a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/fuentes/">Fuentes de los datos</a>
+        </div>
+      </div>
+      <p style="margin-top:18px">Si lo estás pasando mal de verdad, no estás solo/a: llama o escribe al <a href="tel:024">024</a> (gratis, 24 horas).</p>
+    </div>
+  </footer>
+</body>
+</html>

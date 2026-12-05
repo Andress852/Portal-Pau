@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import Enlace from '../components/Enlace.astro';
+import { COMUNIDADES } from '../data/comunidades.js';
+---
+<Base titulo="Fechas de la PAU 2027 por comunidad" descripcion="Calendario de la PAU 2027 en las 17 comunidades: convocatoria ordinaria y extraordinaria, con su fuente.">
+  <h1>Fechas de la PAU 2027</h1>
+  <p>Cada comunidad pone sus fechas. Las que aún no han salido, las añadimos en cuanto se publiquen.</p>
+  <div class="tabla-scroll"><table>
+    <thead><tr><th>Comunidad</th><th>Ordinaria</th><th>Extraordinaria</th><th>Fuente</th></tr></thead>
+    <tbody>
+      {COMUNIDADES.map((c) => <tr>
+        <td><a href={`/comunidades/${c.id}/`}>{c.nombre}</a></td>
+        <td>{c.fechas2027.ordinaria ?? 'Sin publicar'}</td>
+        <td>{c.fechas2027.extraordinaria ?? 'Sin publicar'}</td>
+        <td class="nota-fuente"><Enlace e={c.fechas2027.fuente} pendiente="—" />{c.fechas2027.estado === 'prensa' && ' (pendiente de confirmar en la fuente oficial)'}</td>
+      </tr>)}
+    </tbody>
+  </table></div>
+</Base>

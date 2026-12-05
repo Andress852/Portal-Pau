@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import { COMUNIDADES } from '../data/comunidades.js';
+import { SITIO } from '../config.js';
+---
+<Base titulo={SITIO.nombre}>
+  <section class="portada">
+    <h1>La PAU, con calma.</h1>
+    <p class="lead">Calcula tu nota sin agobios, mira qué necesitas para la carrera que te gusta, practica con exámenes de otros años y resuelve las dudas típicas. Gratis y sin registrarte.</p>
+    <p><a class="boton" href="/calculadora/">¿Qué nota esperas sacar?</a> &nbsp; <a class="boton secundario" href="/como-funciona/">Cómo funciona la nota</a></p>
+  </section>
+
+  <div class="rejilla">
+    <a class="tarjeta" href="/calculadora/"><h3>Calculadora</h3><p>Con tres escenarios (si sale regular, como esperas o muy bien) y el cálculo al revés: qué necesitas para entrar.</p></a>
+    <a class="tarjeta" href="/como-funciona/"><h3>Las ponderaciones, explicadas</h3><p>Qué es eso del 0,1 y el 0,2, por qué hay notas de corte de 13 y qué asignaturas te suben más.</p></a>
+    <a class="tarjeta" href="/examenes/"><h3>Exámenes de otros años</h3><p>Los oficiales de tu comunidad, ordenados, con los modelos de 2027.</p></a>
+    <a class="tarjeta" href="/preguntas-frecuentes/"><h3>Dudas típicas</h3><p>¿Filosofía o Historia? ¿Cuántas asignaturas me presento? ¿Qué pasa si suspendo una?</p></a>
+  </div>
+
+  <h2>Elige tu comunidad</h2>
+  <p>Cada comunidad tiene sus ponderaciones, sus fechas y sus exámenes. Si quieres estudiar fuera, elige la comunidad de la universidad.</p>
+  <div class="rejilla">
+    {COMUNIDADES.map((c) => <a class="tarjeta" href={`/comunidades/${c.id}/`}><strong>{c.nombre}</strong><br /><span class="ayuda">{c.distrito}</span></a>)}
+  </div>
+
+  <div class="tarjeta" style="margin-top:28px">
+    <h2>Una cosa antes de empezar</h2>
+    <p>Calcular la nota una y otra vez no cambia el examen. Haz la cuenta una vez, mira qué opciones tienes (siempre hay más de una) y dedica el resto de la energía a estudiar y a descansar. <a href="/bienestar/">Algunas ideas para estas semanas</a>.</p>
+  </div>
+</Base>

@@ -1,0 +1,14 @@
+{
+  "name": "portal-pau",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "astro": "^7.4.14"
+  }
+}

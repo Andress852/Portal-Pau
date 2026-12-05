@@ -1,0 +1,142 @@
+// Datos generales de las 17 comunidades autónomas.
+// Cada enlace y cada fecha lleva su fuente y el día en que se revisó.
+// estado: 'oficial' (fuente oficial revisada), 'prensa' (publicado en prensa, falta confirmar
+// en la fuente oficial) o 'pendiente' (todavía no publicado).
+//
+// lenguaCooficial: en estas comunidades la fase de acceso tiene un examen más (5 en vez de 4).
+
+export const COMUNIDADES = [
+  {
+    id: 'andalucia',
+    nombre: 'Andalucía',
+    distrito: 'Distrito Único Andaluz (10 universidades públicas)',
+    lenguaCooficial: null,
+    enlaces: {
+      pau: null,
+      examenes: null,
+      ponderaciones: { url: 'https://webacceso.uca.es/wp-content/uploads/2025/10/Parametros_ponderacion_2026_27_BOJA.pdf', texto: 'Parámetros de ponderación 2026-27 (BOJA n.º 192, 6 oct. 2025)' },
+      notasCorte: { url: 'https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=grados&d=g_not_cor_anteriores_top.php', texto: 'Notas de corte de años anteriores (Junta de Andalucía)' },
+    },
+    fechas2027: { ordinaria: '1 al 4 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'prensa', fuente: { url: 'https://www.elespanol.com/observatorio-educacion/20261010/publican-fechas-pau-comunidades-modelos-examen-selectividad-curso/1003744415416_0.html', texto: 'El Español, 10 oct. 2026' } },
+    reglas: { grupos: [['Matemáticas II', 'Matemáticas Aplicadas a las Ciencias Sociales II']], nota: 'Desde la admisión de 2027-28, Matemáticas II y Matemáticas Aplicadas a las CCSS II no pueden ponderar las dos a la vez: cuenta solo la mejor.' },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'aragon', nombre: 'Aragón', distrito: 'Universidad de Zaragoza', lenguaCooficial: null,
+    enlaces: { pau: { url: 'https://academico.unizar.es/sites/academico/files/archivos/acceso/accescomis/reuni/20251128convo.pdf', texto: 'Comisión de la PAU, Universidad de Zaragoza (28 nov. 2025)' }, examenes: null, ponderaciones: null, notasCorte: null },
+    fechas2027: { ordinaria: '2 al 4 de junio', extraordinaria: '30 de junio al 2 de julio', estado: 'prensa', fuente: { url: 'https://www.elespanol.com/observatorio-educacion/20261010/publican-fechas-pau-comunidades-modelos-examen-selectividad-curso/1003744415416_0.html', texto: 'El Español, 10 oct. 2026 (otras webs dicen 1 al 3 de junio: pendiente de confirmar)' } },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'asturias', nombre: 'Asturias', distrito: 'Universidad de Oviedo', lenguaCooficial: null,
+    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '5 al 7 de julio', estado: 'prensa', fuente: { url: 'https://www.elespanol.com/observatorio-educacion/20261010/publican-fechas-pau-comunidades-modelos-examen-selectividad-curso/1003744415416_0.html', texto: 'El Español, 10 oct. 2026' } },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'baleares', nombre: 'Illes Balears', distrito: 'Universitat de les Illes Balears', lenguaCooficial: 'Lengua Catalana y Literatura II',
+    enlaces: { pau: { url: 'https://www.caib.es/sites/matriculapbau/ca/informacio_general/', texto: 'Matrícula de la PAU (Govern de les Illes Balears)' }, examenes: null, ponderaciones: null, notasCorte: null },
+    fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'prensa', fuente: { url: 'https://redbachiller.com/blog/fechas-pau-2027/', texto: 'redbachiller, 11 nov. 2026' } },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'canarias', nombre: 'Canarias', distrito: 'Universidad de La Laguna y Universidad de Las Palmas de Gran Canaria', lenguaCooficial: null,
+    enlaces: {
+      pau: { url: 'https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/', texto: 'PAU (Gobierno de Canarias)' },
+      examenes: { url: 'https://www.gobiernodecanarias.org/educacion/web/bachillerato/pau/pau/examenes-recursos-coordin-materias/materias-pau/biologia/', texto: 'Exámenes y recursos por materia (Gobierno de Canarias)' },
+      ponderaciones: null, notasCorte: null,
+    },
+    fechas2027: { ordinaria: '1 al 4 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'prensa', fuente: { url: 'https://www.elespanol.com/observatorio-educacion/20261010/publican-fechas-pau-comunidades-modelos-examen-selectividad-curso/1003744415416_0.html', texto: 'El Español, 10 oct. 2026' } },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'cantabria', nombre: 'Cantabria', distrito: 'Universidad de Cantabria', lenguaCooficial: null,
+    enlaces: { pau: { url: 'https://web.unican.es/admision/Documents/Documentos%20EBAU/Orientaciones_PAU2025.pdf', texto: 'Orientaciones PAU (Universidad de Cantabria)' }, examenes: null, ponderaciones: null, notasCorte: null },
+    fechas2027: { ordinaria: null, extraordinaria: null, estado: 'pendiente', fuente: null },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'castilla-la-mancha', nombre: 'Castilla-La Mancha', distrito: 'Universidad de Castilla-La Mancha (y Universidad de Alcalá en Guadalajara)', lenguaCooficial: null,
+    enlaces: { pau: { url: 'https://educacion.castillalamancha.es/sites/default/files/2025-10/1.%20UNIV%20-%20FAQ%20curso%202025-26%20octubre%202026.pdf', texto: 'Preguntas frecuentes de la Consejería de Educación' }, examenes: null, ponderaciones: null, notasCorte: null },
+    fechas2027: { ordinaria: null, extraordinaria: null, estado: 'pendiente', fuente: null },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'castilla-y-leon', nombre: 'Castilla y León', distrito: '4 universidades públicas (Burgos, León, Salamanca, Valladolid)', lenguaCooficial: null,
+    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    fechas2027: { ordinaria: null, extraordinaria: null, estado: 'pendiente', fuente: null },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'cataluna', nombre: 'Cataluña', distrito: 'Preinscripción universitaria única (Generalitat)', lenguaCooficial: 'Lengua Catalana y Literatura II',
+    enlaces: {
+      pau: null, examenes: null,
+      ponderaciones: { url: 'https://www.upc.edu/ca/graus/acces-i-admissio/ponderacions/@@download/file/Ponderacions-2026_v7.pdf', texto: 'Ponderaciones 2026 (tabla publicada por la UPC)' },
+      notasCorte: null,
+    },
+    fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '6 al 8 de julio', estado: 'prensa', fuente: { url: 'https://es.ara.cat/sociedad/educacion/adios-selectividad-septiembre-partir-2027-repesca-realizara-julio_1_5597453.html', texto: 'Ara' } },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'comunidad-valenciana', nombre: 'Comunitat Valenciana', distrito: '5 universidades públicas', lenguaCooficial: 'Valenciano: Lengua y Literatura II',
+    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '30 de junio al 2 de julio', estado: 'prensa', fuente: { url: 'https://www.elespanol.com/observatorio-educacion/20261010/publican-fechas-pau-comunidades-modelos-examen-selectividad-curso/1003744415416_0.html', texto: 'El Español, 10 oct. 2026' } },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'extremadura', nombre: 'Extremadura', distrito: 'Universidad de Extremadura', lenguaCooficial: null,
+    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    fechas2027: { ordinaria: null, extraordinaria: null, estado: 'pendiente', fuente: null },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'galicia', nombre: 'Galicia', distrito: 'CiUG (A Coruña, Santiago y Vigo)', lenguaCooficial: 'Lengua Gallega y Literatura II',
+    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    fechas2027: { ordinaria: null, extraordinaria: null, estado: 'pendiente', fuente: null },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'la-rioja', nombre: 'La Rioja', distrito: 'Universidad de La Rioja', lenguaCooficial: null,
+    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    fechas2027: { ordinaria: null, extraordinaria: null, estado: 'pendiente', fuente: null },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'madrid', nombre: 'Comunidad de Madrid', distrito: 'Distrito único (6 universidades públicas)', lenguaCooficial: null,
+    enlaces: {
+      pau: { url: 'https://www.comunidad.madrid/node/76133', texto: 'PAU en la Comunidad de Madrid' },
+      examenes: { url: 'https://www.comunidad.madrid/node/74087', texto: 'Exámenes PAU y estadísticas (Comunidad de Madrid)' },
+      modelos: [
+        { url: 'https://uc3m.es/ss/Satellite/evau/es/TextoMixta/1371318815066/Modelos_de_examenes_2026-2027', texto: 'Modelos 2026-27 (UC3M)' },
+        { url: 'https://www.ucm.es/pau-2026-cam-criterios-modelos-modificaciones', texto: 'Criterios y modelos (UCM)' },
+      ],
+      ponderaciones: { url: 'https://uah.es/export/sites/uah/es/admision-y-ayudas/.galleries/Descargas-Acceso/Que_debo_saber_de_la_PAU.pdf', texto: 'Ejemplo: tabla de la Universidad de Alcalá (cada universidad publica la suya)' },
+      notasCorte: null,
+    },
+    fechas2027: { ordinaria: null, extraordinaria: null, estado: 'pendiente', fuente: null, nota: 'En 2026 fue del 1 al 4 de junio.' },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'murcia', nombre: 'Región de Murcia', distrito: 'Universidad de Murcia y Universidad Politécnica de Cartagena', lenguaCooficial: null,
+    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    fechas2027: { ordinaria: '1 al 4 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'prensa', fuente: { url: 'https://www.elespanol.com/observatorio-educacion/20261010/publican-fechas-pau-comunidades-modelos-examen-selectividad-curso/1003744415416_0.html', texto: 'El Español, 10 oct. 2026' } },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'navarra', nombre: 'Navarra', distrito: 'Universidad Pública de Navarra', lenguaCooficial: 'Euskera y Literatura II (solo modelo D)',
+    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    fechas2027: { ordinaria: 'empieza el 1 de junio', extraordinaria: 'empieza el 23 de junio', estado: 'prensa', fuente: { url: 'https://redbachiller.com/blog/fechas-pau-2027/', texto: 'redbachiller, 11 nov. 2026' } },
+    revisado: '2026-12-05',
+  },
+  {
+    id: 'pais-vasco', nombre: 'País Vasco', distrito: 'Universidad del País Vasco (UPV/EHU)', lenguaCooficial: 'Euskera y Literatura II',
+    enlaces: {
+      pau: { url: 'https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/vias-de-acceso/bachillerato-y-ciclos-formativos-de-grado-superior/pau/nuevos-modelos-examenes', texto: 'PAU y modelos de examen (UPV/EHU)' },
+      examenes: null, ponderaciones: null, notasCorte: null,
+    },
+    fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'prensa', fuente: { url: 'https://redbachiller.com/blog/fechas-pau-2027/', texto: 'redbachiller, 11 nov. 2026' } },
+    revisado: '2026-12-05',
+  },
+];
+
+export const comunidad = (id) => COMUNIDADES.find((c) => c.id === id);

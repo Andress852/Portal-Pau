@@ -1,0 +1,48 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Enlace from '../../../components/Enlace.astro';
+import { COMUNIDADES } from '../../../data/comunidades.js';
+import { datosComunidad, slug } from '../../../lib/datos.js';
+import { formato } from '../../../lib/nota.js';
+export function getStaticPaths() { return COMUNIDADES.map((c) => ({ params: { id: c.id }, props: { c } })); }
+const { c } = Astro.props;
+const d = datosComunidad(c.id);
+const grados = [...(d?.grados ?? [])].sort((a, b) => a.grado.localeCompare(b.grado, 'es') || a.universidad.localeCompare(b.universidad, 'es'));
+const anio = d?.notasCorte?.anio ?? 2026;
+---
+<Base titulo={`Notas de corte ${anio} en ${c.nombre}`} descripcion={`Notas de corte de ${anio} de todos los grados de las universidades públicas de ${c.nombre}, con las ponderaciones de cada uno.`}>
+  <p class="ayuda"><a href="/comunidades/">Comunidades</a> › <a href={`/comunidades/${c.id}/`}>{c.nombre}</a> › Notas de corte</p>
+  <h1>Notas de corte {anio} en {c.nombre}</h1>
+  <p>La nota de corte es la nota del <strong>último estudiante que entró</strong> en la primera adjudicación de la convocatoria ordinaria. No es un examen que haya que aprobar: cambia cada año según cuánta gente pide la carrera, y suele bajar con las listas de espera.</p>
+  {d?.demo && <div class="aviso">⚠️ Datos de EJEMPLO, no reales. Solo para probar la web.</div>}
+  {grados.length === 0
+    ? <div class="aviso">Estamos cargando las notas de corte de {c.nombre}. Mientras, puedes consultarlas en la fuente oficial: <Enlace e={c.enlaces.notasCorte} pendiente="la web de tu universidad" />.</div>
+    : <>
+        <label for="filtro">Busca tu grado o universidad</label>
+        <input type="search" id="filtro" placeholder="Por ejemplo: Psicología" />
+        <div class="tabla-scroll" style="margin-top:12px">
+          <table id="tabla-cortes">
+            <thead><tr><th>Grado</th><th>Universidad</th><th class="num">Nota de corte {anio}</th></tr></thead>
+            <tbody>
+              {grados.map((g) => <tr data-busca={`${g.grado} ${g.universidad}`.toLowerCase()}>
+                <td><a href={`/comunidades/${c.id}/grados/${g.id ?? slug(g.grado + '-' + g.universidad)}/`}>{g.grado}</a></td>
+                <td>{g.universidad}</td>
+                <td class="num">{typeof g.notaCorte === 'number' ? formato(g.notaCorte, 3) : 'Sin corte'}</td>
+              </tr>)}
+            </tbody>
+          </table>
+        </div>
+        <p class="nota-fuente">Fuente: <Enlace e={d.notasCorte?.fuente} />. {d.notasCorte?.convocatoria}. Revisado el {d.notasCorte?.revisado}. "Sin corte" quiere decir que entró todo el que lo pidió.</p>
+      </>}
+  <p class="nota-fuente">Las notas de corte cambian cada año. Comprueba siempre la información oficial antes de hacer la preinscripción.</p>
+</Base>
+<script>
+  const f = document.getElementById('filtro');
+  f?.addEventListener('input', () => {
+    const q = f.value.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+    document.querySelectorAll('#tabla-cortes tbody tr').forEach((tr) => {
+      const t = tr.dataset.busca.normalize('NFD').replace(/[̀-ͯ]/g, '');
+      tr.style.display = t.includes(q) ? '' : 'none';
+    });
+  });
+</script>

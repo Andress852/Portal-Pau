@@ -1,0 +1,6 @@
+---
+// Enlace a una fuente oficial, o "pendiente" si todavía no está verificado.
+interface Props { e?: { url: string; texto: string } | null; pendiente?: string }
+const { e, pendiente = 'Pendiente de cargar' } = Astro.props;
+---
+{e ? <a href={e.url} rel="noopener" target="_blank">{e.texto}</a> : <span class="ayuda">{pendiente}</span>}

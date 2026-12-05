@@ -1,0 +1,37 @@
+# Cada lunes revisa las fuentes oficiales y abre un aviso (issue) si alguna cambia o falla.
+# GitHub te manda un correo con cada aviso.
+name: Vigilar fuentes oficiales
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      descargar:
+        description: 'Guardar también una copia de los documentos (para cargar datos)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/vigilar-fuentes.mjs ${{ inputs.descargar && '--descargar fuentes' || '' }}
+      - uses: actions/upload-artifact@v4
+        if: inputs.descargar
+        with: { name: fuentes, path: fuentes, retention-days: 7 }
+      - name: Guardar huellas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/huellas-fuentes.json
+          git diff --cached --quiet || git commit -m "Actualizar huellas de las fuentes oficiales" && git push
+      - name: Abrir aviso
+        if: hashFiles('cambios.md') != ''
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          if [ -s cambios.md ]; then gh issue create --title "Fuentes oficiales: cambios $(date +%F)" --body-file cambios.md; fi

@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { FAQ } from '../data/faq.js';
+const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQ.map((x) => ({ '@type': 'Question', name: x.p, acceptedAnswer: { '@type': 'Answer', text: x.r } })) };
+---
+<Base titulo="Preguntas frecuentes sobre la PAU" descripcion="¿Filosofía o Historia? ¿A cuántas asignaturas me presento? ¿Qué pasa si suspendo una? Respuestas cortas a las dudas típicas de la PAU 2027." estrecho>
+  <h1>Dudas típicas de la PAU</h1>
+  <p class="lead">Las preguntas que todo el mundo se hace en 2.º de Bachillerato, con respuestas cortas.</p>
+  {FAQ.map((x, i) => <details open={i === 0}><summary>{x.p}</summary><p>{x.r}</p></details>)}
+  <p class="nota-fuente">¿Echas de menos alguna pregunta? <a href="/sobre/#errores">Escríbenos</a>.</p>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>

@@ -1,0 +1,340 @@
+---
+import { COMUNIDADES } from '../data/comunidades.js';
+import { TRONCALES, MATERIAS_ADMISION } from '../data/asignaturas.js';
+interface Props { comunidad?: string }
+const { comunidad = '' } = Astro.props;
+---
+<section class="calculadora" data-comunidad={comunidad}>
+  <div class="tarjeta">
+    <h2>Antes de calcular: cómo funciona, en 30 segundos</h2>
+    <p>
+      Tu nota tiene <strong>dos partes</strong>. La primera va de 0 a 10: el <strong>60 %</strong> es tu media de Bachillerato
+      y el <strong>40 %</strong>, la media de los exámenes obligatorios. La segunda es un <strong>extra de hasta 4 puntos</strong>:
+      cada asignatura que apruebes y que tu carrera valore suma 1 o 2 puntos por cada 10 que saques. Por eso hay notas de corte por encima de 10.
+    </p>
+    <details>
+      <summary>Ver un ejemplo resuelto</summary>
+      <p>Tienes un 8 de media en Bachillerato y en los cuatro exámenes obligatorios sacas 7, 6, 8 y 7 (media 7).</p>
+      <p>Primera parte: 0,6 × 8 + 0,4 × 7 = 4,8 + 2,8 = <strong>7,6</strong>.</p>
+      <p>Quieres Enfermería, que valora Biología y Química con 0,2. Sacas un 8 en Biología y un 6 en Química:
+        0,2 × 8 + 0,2 × 6 = 1,6 + 1,2 = <strong>2,8</strong>.</p>
+      <p>Tu nota de admisión para Enfermería sería 7,6 + 2,8 = <strong>10,4</strong>.</p>
+      <p><a href="/como-funciona/">Explicación completa, con dibujos y casos raros</a></p>
+    </details>
+  </div>
+
+  <div class="tarjeta">
+    <label for="calc-comunidad">¿Dónde quieres estudiar?{" "}
+      <span class="ayuda">Cuentan las ponderaciones de la comunidad de la universidad, no la tuya.</span></label>
+    <select id="calc-comunidad">
+      <option value="">Elige comunidad…</option>
+      {COMUNIDADES.map((c) => <option value={c.id} selected={c.id === comunidad}>{c.nombre}</option>)}
+    </select>
+    <p class="nota-fuente" id="calc-estado-datos"></p>
+
+    <div class="pestanas" role="tablist">
+      <button role="tab" aria-selected="true" data-modo="esperas">¿Qué nota esperas sacar?</button>
+      <button role="tab" aria-selected="false" data-modo="necesito">¿Qué necesito para entrar?</button>
+      <button role="tab" aria-selected="false" data-modo="opciones">Mis opciones</button>
+    </div>
+  </div>
+
+  <!-- Tus notas: comunes a los tres modos -->
+  <div class="tarjeta" id="bloque-notas">
+    <fieldset>
+      <legend>Tu media de Bachillerato</legend>
+      <div class="campo-nota">
+        <input type="range" id="bach" min="5" max="10" step="0.01" value="7.5" aria-label="Media de Bachillerato" />
+        <output for="bach" id="bach-out">7,50</output>
+      </div>
+    </fieldset>
+
+    <fieldset id="examenes-acceso" style="margin-top:18px">
+      <legend>¿Qué nota esperas sacar en los exámenes obligatorios?</legend>
+      <p class="ayuda">No hace falta acertar: pon lo que te parezca razonable. Abajo verás qué pasa si sale peor o mejor.</p>
+      <div data-examen="Lengua Castellana y Literatura II"><label>Lengua Castellana y Literatura II</label><div class="campo-nota"><input type="range" min="0" max="10" step="0.1" value="6.5" /><output>6,5</output></div></div>
+      <div data-examen="historia"><label>Historia de España o Historia de la Filosofía <span class="ayuda">(la que elijas)</span></label><div class="campo-nota"><input type="range" min="0" max="10" step="0.1" value="6.5" /><output>6,5</output></div></div>
+      <div data-examen="Lengua Extranjera II"><label>Lengua Extranjera II</label><div class="campo-nota"><input type="range" min="0" max="10" step="0.1" value="7" /><output>7,0</output></div></div>
+      <div data-examen="cooficial" class="oculto"><label class="nombre-cooficial">Lengua cooficial</label><div class="campo-nota"><input type="range" min="0" max="10" step="0.1" value="6.5" /><output>6,5</output></div></div>
+      <div data-examen="troncal">
+        <label for="troncal-sel">Troncal de tu modalidad</label>
+        <select id="troncal-sel">{TRONCALES.map((t) => <option>{t}</option>)}</select>
+        <div class="campo-nota"><input type="range" min="0" max="10" step="0.1" value="6.5" aria-label="Nota de la troncal" /><output>6,5</output></div>
+        <p class="ayuda">Esta también puede sumar como extra si tu carrera la valora.</p>
+      </div>
+    </fieldset>
+
+    <fieldset id="materias-admision" style="margin-top:18px">
+      <legend>Exámenes voluntarios para subir nota <span class="ayuda">(fase de admisión, hasta 4)</span></legend>
+      <div id="lista-materias"></div>
+      <button type="button" class="boton secundario" id="anadir-materia">+ Añadir materia</button>
+      <template id="tpl-materia">
+        <div class="materia" style="margin:10px 0">
+          <select class="mat-nombre" aria-label="Materia">{MATERIAS_ADMISION.map((m) => <option>{m}</option>)}</select>
+          <div class="campo-nota"><input type="range" min="0" max="10" step="0.1" value="7" aria-label="Nota esperada" /><output>7,0</output></div>
+          <button type="button" class="quitar" style="font-size:.85rem;background:none;border:0;color:var(--suave);cursor:pointer;padding:0">Quitar</button>
+        </div>
+      </template>
+    </fieldset>
+  </div>
+
+  <!-- Elegir grado (modos 1 y 2) -->
+  <div class="tarjeta" id="bloque-grado">
+    <label for="buscar-grado">¿Qué te gustaría estudiar? <span class="ayuda">Escribe el grado o la universidad</span></label>
+    <input type="search" id="buscar-grado" list="lista-grados" placeholder="Por ejemplo: Enfermería" autocomplete="off" />
+    <datalist id="lista-grados"></datalist>
+    <p class="ayuda" id="grado-elegido"></p>
+  </div>
+
+  <!-- Resultado modo 1 -->
+  <div class="tarjeta" id="res-esperas" aria-live="polite">
+    <h2>Tu nota de admisión con estas notas</h2>
+    <div class="escenarios" id="escenarios"></div>
+    <div id="esperas-detalle"></div>
+  </div>
+
+  <!-- Resultado modo 2 -->
+  <div class="tarjeta oculto" id="res-necesito" aria-live="polite">
+    <h2>Qué necesitas para entrar</h2>
+    <div id="necesito-cuerpo"><p>Elige arriba un grado y una universidad.</p></div>
+  </div>
+
+  <!-- Resultado modo 3 -->
+  <div class="tarjeta oculto" id="res-opciones" aria-live="polite">
+    <h2>Mis opciones</h2>
+    <p class="ayuda">Añade los grados que te interesan. Los ordenamos por margen con tus notas de "como esperas". Nada de semáforos: la nota de corte cambia cada año.</p>
+    <button type="button" class="boton secundario" id="anadir-opcion">+ Añadir el grado elegido</button>
+    <div id="opciones-cuerpo"></div>
+  </div>
+
+  <div class="aviso oculto" id="aviso-calma">
+    Ya tienes tu cuenta hecha, y volver a calcularla no cambia el examen. 🙂
+    ¿Te ayudamos con algo más útil? <a href="/bienestar/">Cómo organizarte estas semanas</a> o <a href="/examenes/">practicar con exámenes de otros años</a>.
+  </div>
+
+  <p class="nota-fuente">Todo se calcula en tu navegador. No guardamos ninguna nota ni ningún dato tuyo.</p>
+</section>
+
+<script>
+  import { notaAcceso, escenarios, queNecesito, notaAdmision, margen, formato } from '../lib/nota.js';
+  import { corto } from '../data/asignaturas.js';
+
+  const raiz = document.querySelector('.calculadora');
+  const $ = (s) => raiz.querySelector(s);
+  const f = (x, d = 2) => formato(x, d);
+  let datos = null;
+  let gradoSel = null;
+  let modo = 'esperas';
+  const opciones = [];
+
+  // ---------- Deslizadores ----------
+  function enlazarSlider(cont, dec = 1) {
+    const r = cont.querySelector('input[type=range]');
+    const o = cont.querySelector('output');
+    const pintar = () => { o.textContent = Number(r.value).toLocaleString('es-ES', { minimumFractionDigits: dec, maximumFractionDigits: dec }); };
+    r.addEventListener('input', () => { pintar(); recalcular(); });
+    pintar();
+  }
+  enlazarSlider($('#bloque-notas fieldset'), 2);
+  raiz.querySelectorAll('#examenes-acceso [data-examen]').forEach((d) => enlazarSlider(d));
+  $('#troncal-sel').addEventListener('change', recalcular);
+
+  function anadirMateria(nombre) {
+    const lista = $('#lista-materias');
+    if (lista.children.length >= 4) return;
+    const nodo = $('#tpl-materia').content.firstElementChild.cloneNode(true);
+    if (nombre) nodo.querySelector('select').value = nombre;
+    nodo.querySelector('select').addEventListener('change', recalcular);
+    nodo.querySelector('.quitar').addEventListener('click', () => { nodo.remove(); recalcular(); });
+    lista.appendChild(nodo);
+    enlazarSlider(nodo);
+    recalcular();
+  }
+  $('#anadir-materia').addEventListener('click', () => anadirMateria());
+
+  // ---------- Leer el formulario ----------
+  function leer() {
+    const bach = Number($('#bach').value);
+    const acceso = [];
+    raiz.querySelectorAll('#examenes-acceso [data-examen]').forEach((d) => {
+      if (d.classList.contains('oculto')) return;
+      acceso.push(Number(d.querySelector('input[type=range]').value));
+    });
+    const troncalNombre = $('#troncal-sel').value;
+    const troncalNota = Number($('[data-examen=troncal] input[type=range]').value);
+    const materias = [{ asignatura: troncalNombre, nota: troncalNota }];
+    raiz.querySelectorAll('#lista-materias .materia').forEach((m) => {
+      materias.push({ asignatura: m.querySelector('select').value, nota: Number(m.querySelector('input[type=range]').value) });
+    });
+    // Si una materia aparece dos veces, cuenta la mejor nota.
+    const mejor = new Map();
+    for (const m of materias) if (!mejor.has(m.asignatura) || mejor.get(m.asignatura).nota < m.nota) mejor.set(m.asignatura, m);
+    return { bach, acceso, materias: [...mejor.values()] };
+  }
+
+  // ---------- Datos de la comunidad ----------
+  async function cargarComunidad(id) {
+    datos = null; gradoSel = null; opciones.length = 0;
+    $('#buscar-grado').value = '';
+    $('#grado-elegido').textContent = '';
+    const estado = $('#calc-estado-datos');
+    if (!id) { estado.textContent = ''; recalcular(); return; }
+    estado.textContent = 'Cargando datos…';
+    const r = await fetch(`/datos/${id}.json`);
+    datos = await r.json();
+    const coof = raiz.querySelector('[data-examen=cooficial]');
+    coof.classList.toggle('oculto', !datos.comunidad.lenguaCooficial);
+    if (datos.comunidad.lenguaCooficial) coof.querySelector('.nombre-cooficial').textContent = datos.comunidad.lenguaCooficial;
+    const dl = $('#lista-grados');
+    dl.innerHTML = '';
+    for (const g of datos.grados) {
+      const o = document.createElement('option');
+      o.value = `${g.grado} — ${g.universidad}`;
+      dl.appendChild(o);
+    }
+    const partes = [];
+    if (datos.demo) partes.push('⚠️ Datos de EJEMPLO (solo para probar la web).');
+    if (!datos.grados.length) partes.push('Todavía estamos cargando los grados de esta comunidad. La primera parte de la nota (0–10) ya la puedes calcular.');
+    if (datos.ponderaciones) partes.push(`Ponderaciones del curso ${datos.ponderaciones.curso}${datos.ponderaciones.orientativas ? ' (orientativas: cuando salgan las nuevas, las actualizamos)' : ''}. Fuente: ${datos.ponderaciones.fuente.texto}, revisado el ${new Date(datos.ponderaciones.revisado).toLocaleDateString('es-ES')}.`);
+    if (datos.notasCorte) partes.push(`Notas de corte de ${datos.notasCorte.anio} (${datos.notasCorte.convocatoria}). Fuente: ${datos.notasCorte.fuente.texto}.`);
+    estado.textContent = partes.join(' ');
+    recalcular();
+  }
+  $('#calc-comunidad').addEventListener('change', (e) => {
+    cargarComunidad(e.target.value);
+  });
+
+  $('#buscar-grado').addEventListener('change', (e) => {
+    const v = e.target.value;
+    gradoSel = datos?.grados.find((g) => `${g.grado} — ${g.universidad}` === v) ?? null;
+    $('#grado-elegido').textContent = gradoSel
+      ? `Nota de corte ${datos.notasCorte?.anio ?? ''}: ${gradoSel.notaCorte != null ? f(gradoSel.notaCorte, 3) : 'sin dato'} · Valora: ${Object.entries(gradoSel.ponderaciones).map(([m, p]) => `${corto(m)} (${String(p).replace('.', ',')})`).join(', ') || '—'}`
+      : '';
+    recalcular();
+  });
+
+  // ---------- Pestañas ----------
+  raiz.querySelectorAll('.pestanas button').forEach((b) => b.addEventListener('click', () => {
+    modo = b.dataset.modo;
+    raiz.querySelectorAll('.pestanas button').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+    $('#res-esperas').classList.toggle('oculto', modo !== 'esperas');
+    $('#res-necesito').classList.toggle('oculto', modo !== 'necesito');
+    $('#res-opciones').classList.toggle('oculto', modo !== 'opciones');
+    // En "qué necesito" no hacen falta las notas de los exámenes, solo la media.
+    $('#examenes-acceso').classList.toggle('oculto', modo === 'necesito');
+    $('#materias-admision').classList.toggle('oculto', modo === 'necesito');
+    recalcular();
+  }));
+
+  // ---------- Pintar resultados ----------
+  const reglas = () => datos?.comunidad?.reglas ?? {};
+
+  function pintarEsperas(v) {
+    const pond = gradoSel?.ponderaciones ?? null;
+    const e = escenarios({ bachillerato: v.bach, examenesAcceso: v.acceso, materias: v.materias, ponderaciones: pond, reglas: reglas() });
+    const tarjeta = (titulo, r, clase = '') => {
+      const cifra = pond ? r.admision.nota : r.cau;
+      return `<div class="escenario ${clase}"><div class="titulo">${titulo}</div><div class="cifra">${f(cifra)}</div>
+        <div class="detalle">Acceso ${f(r.cau)}${pond ? ` + extra ${f(r.admision.extra)}` : ''}</div></div>`;
+    };
+    $('#escenarios').innerHTML = tarjeta('Si sale regular (−1)', e.regular) + tarjeta('Si sale como esperas', e.esperas, 'centro') + tarjeta('Si sale muy bien (+1)', e.muyBien);
+    const r = e.esperas;
+    let html = '';
+    if (!r.apruebaFase) html += `<p class="aviso">Para aprobar, la media de los exámenes obligatorios tiene que llegar a 4 (ahora: ${f(r.faseAcceso)}). Mira qué examen te cuesta menos subir.</p>`;
+    if (!pond) {
+      html += `<p>Esta es tu <strong>nota de acceso</strong> (de 0 a 10). Elige arriba un grado para sumar el extra de las asignaturas que valora.</p>`;
+    } else {
+      const el = r.admision.elegidas;
+      html += `<p>Para <strong>${gradoSel.grado}</strong> en ${gradoSel.universidad} te cuentan: ${el.length ? el.map((x) => `${x.asignatura} (${f(x.nota, 1)} × ${String(x.peso).replace('.', ',')} = ${f(x.puntos)})`).join(' y ') : 'ninguna materia todavía (tienen que estar aprobadas y valorarse en este grado)'}.</p>`;
+      if (gradoSel.notaCorte != null) {
+        const m = margen(r.admision.nota, gradoSel.notaCorte);
+        const txt = m.diferencia >= 0
+          ? `Con estas notas quedarías ${f(m.diferencia)} puntos por encima de la nota de corte de ${datos.notasCorte?.anio ?? 'el año pasado'} (${f(gradoSel.notaCorte, 3)}).`
+          : `Te faltarían ${f(-m.diferencia)} puntos para la nota de corte de ${datos.notasCorte?.anio ?? 'el año pasado'} (${f(gradoSel.notaCorte, 3)}). Mira en "¿Qué necesito para entrar?" qué puede cambiarlo.`;
+        html += `<p class="margen-${m.tipo}">${txt}</p>`;
+        html += `<p class="nota-fuente">La nota de corte es la del último admitido en la convocatoria ordinaria del año pasado. Cambia cada año y suele bajar con las listas de espera.</p>`;
+      }
+    }
+    $('#esperas-detalle').innerHTML = html;
+  }
+
+  function alternativas(g, notaReferencia) {
+    if (!datos) return '';
+    const mismas = datos.grados.filter((x) => x.grado === g.grado && x.id !== g.id && x.notaCorte != null && x.notaCorte < g.notaCorte)
+      .sort((a, b) => a.notaCorte - b.notaCorte).slice(0, 5);
+    const parecidos = datos.grados.filter((x) => x.rama && x.rama === g.rama && x.grado !== g.grado && x.notaCorte != null && x.notaCorte <= (notaReferencia ?? g.notaCorte))
+      .sort((a, b) => b.notaCorte - a.notaCorte).slice(0, 5);
+    let html = '<h3>Otros caminos que también llevan a algo parecido</h3><ul>';
+    for (const x of mismas) html += `<li>${x.grado} en <strong>${x.universidad}</strong>: nota de corte ${f(x.notaCorte, 3)}</li>`;
+    for (const x of parecidos) html += `<li>${x.grado} (${x.universidad}): ${f(x.notaCorte, 3)}</li>`;
+    html += `<li>Las <strong>listas de espera</strong>: la nota de corte final suele bajar respecto a la primera lista.</li>`;
+    html += `<li>La <strong>convocatoria extraordinaria</strong> y la opción de <strong>subir nota</strong> otro año (la fase de acceso no caduca; la de admisión vale dos cursos más).</li>`;
+    html += `<li>Un <strong>ciclo de FP de grado superior</strong> también da acceso a la universidad. <a href="/plan-b/">Ver el plan B completo</a></li></ul>`;
+    return html;
+  }
+
+  function pintarNecesito(v) {
+    const cuerpo = $('#necesito-cuerpo');
+    if (!gradoSel) { cuerpo.innerHTML = '<p>Elige arriba una comunidad y un grado.</p>'; return; }
+    if (gradoSel.notaCorte == null) { cuerpo.innerHTML = '<p>Este grado no tiene nota de corte del año pasado (normalmente porque entró todo el mundo que lo pidió). Con aprobar la PAU, vas bien.</p>'; return; }
+    const r = queNecesito({ bachillerato: v.bach, notaCorte: gradoSel.notaCorte, ponderaciones: gradoSel.ponderaciones, reglas: reglas() });
+    let html = `<p>Nota de corte de ${datos.notasCorte?.anio ?? 'el año pasado'} para <strong>${gradoSel.grado}</strong> en ${gradoSel.universidad}: <strong>${f(gradoSel.notaCorte, 3)}</strong>. Con tu media de ${f(v.bach)}, lo máximo que se puede sacar es ${f(r.maximo)}.</p>`;
+    html += '<div class="tabla-scroll"><table><thead><tr><th>Si en los exámenes obligatorios sacas de media…</th><th class="num">Nota de acceso</th><th>Con esto te vale…</th></tr></thead><tbody>';
+    for (const fila of r.filas) {
+      let txt;
+      if (fila.estado === 'acceso') txt = 'Con esta media no llegas al 5 de acceso; prueba con una media un poco más alta en los exámenes.';
+      else if (fila.estado === 'llega') txt = 'Ya llegas solo con la nota de acceso. Lo que saques en los voluntarios es margen extra.';
+      else if (fila.estado === 'lejos') txt = `Faltan ${f(fila.falta)} puntos, más de lo que pueden sumar dos materias. Mira las alternativas de abajo.`;
+      else {
+        const partes = [];
+        if (fila.dos) partes.push(`un <strong>${f(fila.dos.nota, 1)}</strong> en ${corto(fila.dos.asignaturas[0])} y en ${corto(fila.dos.asignaturas[1])}`);
+        if (fila.una) partes.push(`o solo un <strong>${f(fila.una.nota, 1)}</strong> en ${corto(fila.una.asignatura)}`);
+        txt = partes.join(', ') || `Faltan ${f(fila.falta)} puntos.`;
+      }
+      html += `<tr><td>${f(fila.fase, 0)}</td><td class="num">${f(fila.cau)}</td><td>${txt}</td></tr>`;
+    }
+    html += '</tbody></table></div>';
+    html += '<p class="nota-fuente">Son combinaciones de ejemplo: puedes repartir los puntos como quieras entre las materias que valora este grado. Las notas de examen van de 0,1 en 0,1.</p>';
+    const algunaLejos = r.filas.some((x) => x.estado === 'lejos' || x.estado === 'acceso');
+    html += alternativas(gradoSel, algunaLejos ? r.maximo : null);
+    cuerpo.innerHTML = html;
+  }
+
+  function pintarOpciones(v) {
+    const cuerpo = $('#opciones-cuerpo');
+    if (!opciones.length) { cuerpo.innerHTML = '<p class="ayuda">Todavía no has añadido ningún grado.</p>'; return; }
+    const a = notaAcceso(v.bach, v.acceso);
+    const filas = opciones.map((g) => {
+      const adm = notaAdmision(a.cau, v.materias, g.ponderaciones, reglas());
+      const m = g.notaCorte != null ? margen(adm.nota, g.notaCorte) : null;
+      return { g, adm, m };
+    }).sort((x, y) => (y.m?.diferencia ?? 99) - (x.m?.diferencia ?? 99));
+    const nombre = { holgado: 'Holgado', justo: 'Justo', depende: 'Depende del año' };
+    cuerpo.innerHTML = '<div class="tabla-scroll"><table><thead><tr><th>Grado</th><th class="num">Tu nota</th><th class="num">Corte</th><th>Margen</th></tr></thead><tbody>' +
+      filas.map(({ g, adm, m }) => `<tr><td>${g.grado}<br><span class="ayuda">${g.universidad}</span></td><td class="num">${f(adm.nota)}</td><td class="num">${g.notaCorte != null ? f(g.notaCorte, 3) : '—'}</td><td>${m ? `<span class="margen-${m.tipo}">${nombre[m.tipo]}</span> <span class="ayuda">(${m.diferencia >= 0 ? '+' : ''}${f(m.diferencia)})</span>` : 'Sin nota de corte'}</td></tr>`).join('') +
+      '</tbody></table></div>';
+  }
+  $('#anadir-opcion').addEventListener('click', () => {
+    if (gradoSel && !opciones.includes(gradoSel)) opciones.push(gradoSel);
+    recalcular();
+  });
+
+  // ---------- Recalcular ----------
+  let calculos = 0;
+  let temporizador;
+  function recalcular() {
+    const v = leer();
+    if (modo === 'esperas') pintarEsperas(v);
+    if (modo === 'necesito') pintarNecesito(v);
+    if (modo === 'opciones') pintarOpciones(v);
+    // Mensaje amable si se recalcula muchas veces seguidas (no se guarda nada).
+    clearTimeout(temporizador);
+    temporizador = setTimeout(() => {
+      calculos += 1;
+      if (calculos >= 15) $('#aviso-calma').classList.remove('oculto');
+    }, 1500);
+  }
+
+  if (raiz.dataset.comunidad) cargarComunidad(raiz.dataset.comunidad);
+  else recalcular();
+</script>

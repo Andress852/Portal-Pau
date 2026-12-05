@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import Enlace from '../components/Enlace.astro';
+import { COMUNIDADES } from '../data/comunidades.js';
+import { datosComunidad } from '../lib/datos.js';
+---
+<Base titulo="Fuentes de los datos">
+  <h1>Fuentes de los datos</h1>
+  <p>Cada dato de esta web sale de una fuente oficial. Aquí están todas, con la fecha de la última revisión.</p>
+  <div class="tabla-scroll"><table>
+    <thead><tr><th>Comunidad</th><th>Ponderaciones</th><th>Notas de corte</th><th>Revisado</th></tr></thead>
+    <tbody>
+      {COMUNIDADES.map((c) => { const d = datosComunidad(c.id); return <tr>
+        <td><a href={`/comunidades/${c.id}/`}>{c.nombre}</a></td>
+        <td><Enlace e={d?.ponderaciones?.fuente ?? c.enlaces.ponderaciones} />{d?.ponderaciones && <> · curso {d.ponderaciones.curso}{d.ponderaciones.orientativas && ' (orientativas)'}</>}</td>
+        <td><Enlace e={d?.notasCorte?.fuente ?? c.enlaces.notasCorte} />{d?.notasCorte && <> · {d.notasCorte.anio}</>}</td>
+        <td>{d?.ponderaciones?.revisado ?? c.revisado}</td>
+      </tr>; })}
+    </tbody>
+  </table></div>
+</Base>

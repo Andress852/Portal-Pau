@@ -1,0 +1,12 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Calculadora from '../../../components/Calculadora.astro';
+import { COMUNIDADES } from '../../../data/comunidades.js';
+export function getStaticPaths() { return COMUNIDADES.map((c) => ({ params: { id: c.id }, props: { c } })); }
+const { c } = Astro.props;
+---
+<Base titulo={`Calculadora de nota PAU 2027 en ${c.nombre}`} descripcion={`Calcula tu nota de admisión de la PAU 2027 con las ponderaciones de ${c.nombre} y mira qué necesitas para entrar en cada grado.`}>
+  <p class="ayuda"><a href="/comunidades/">Comunidades</a> › <a href={`/comunidades/${c.id}/`}>{c.nombre}</a> › Calculadora</p>
+  <h1>¿Qué nota esperas sacar? ({c.nombre})</h1>
+  <Calculadora comunidad={c.id} />
+</Base>

@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import Enlace from '../../components/Enlace.astro';
+import { COMUNIDADES } from '../../data/comunidades.js';
+---
+<Base titulo="Exámenes de la PAU de otros años por comunidad" descripcion="Exámenes oficiales de la PAU de años anteriores y modelos 2027 de las 17 comunidades, con enlace a la fuente oficial.">
+  <h1>Exámenes de otros años</h1>
+  <p class="lead">La mejor forma de perderle el miedo al examen es haberlo visto antes. Aquí tienes los exámenes oficiales de cada comunidad.</p>
+  <div class="aviso">Enlazamos siempre a la web oficial: así ves la versión correcta, con sus criterios de corrección, y nunca un PDF desactualizado.</div>
+  <p><strong>Truco:</strong> haz uno con cronómetro (90 minutos), sin apuntes, y corrígelo con los criterios oficiales. Vale más uno así que cinco leídos por encima.</p>
+  {COMUNIDADES.map((c) => <section id={c.id} class="tarjeta">
+    <h2>{c.nombre}</h2>
+    <ul>
+      <li>Exámenes: <Enlace e={c.enlaces.examenes} pendiente="Lo estamos cargando" /></li>
+      {c.enlaces.modelos?.map((m) => <li>Modelos 2027: <Enlace e={m} /></li>)}
+    </ul>
+  </section>)}
+</Base>

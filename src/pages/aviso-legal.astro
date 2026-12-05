@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITIO } from '../config.js';
+---
+<Base titulo="Aviso legal" estrecho>
+  <h1>Aviso legal</h1>
+  <p>En cumplimiento de la Ley 34/2002 de Servicios de la Sociedad de la Información (LSSI):</p>
+  <ul>
+    <li>Responsable: {SITIO.responsable}</li>
+    <li>Contacto: <a href={`mailto:${SITIO.contacto}`}>{SITIO.contacto}</a></li>
+  </ul>
+  <p>Esta web es informativa y gratuita. Los cálculos son orientativos y no tienen validez oficial. Las notas de corte cambian cada año y las ponderaciones pueden cambiar: comprueba siempre la información oficial de cada universidad antes de hacer la preinscripción.</p>
+  <p>Los exámenes y documentos oficiales se enlazan en su web de origen y pertenecen a sus autores.</p>
+</Base>

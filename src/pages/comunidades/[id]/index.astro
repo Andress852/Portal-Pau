@@ -1,0 +1,42 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Enlace from '../../../components/Enlace.astro';
+import { COMUNIDADES } from '../../../data/comunidades.js';
+import { datosComunidad } from '../../../lib/datos.js';
+export function getStaticPaths() { return COMUNIDADES.map((c) => ({ params: { id: c.id }, props: { c } })); }
+const { c } = Astro.props;
+const d = datosComunidad(c.id);
+const fecha = (s) => new Date(s).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base titulo={`PAU 2027 en ${c.nombre}: ponderaciones, notas de corte y exámenes`} descripcion={`Todo sobre la PAU 2027 en ${c.nombre}: calculadora con sus ponderaciones, notas de corte, exámenes de otros años y fechas.`}>
+  <p class="ayuda"><a href="/comunidades/">Comunidades</a> › {c.nombre}</p>
+  <h1>La PAU en {c.nombre}</h1>
+  <p>{c.distrito}.{c.lenguaCooficial && ` Aquí la fase de acceso tiene un examen más: ${c.lenguaCooficial}, así que la media es de cinco exámenes.`}</p>
+
+  <div class="rejilla">
+    <a class="tarjeta" href={`/comunidades/${c.id}/calculadora/`}><h3>Calculadora</h3><p>Con las ponderaciones de {c.nombre}.</p></a>
+    <a class="tarjeta" href={`/comunidades/${c.id}/notas-de-corte/`}><h3>Notas de corte</h3><p>{d?.grados?.length ? `${d.grados.length} grados` : 'Las estamos cargando'}.</p></a>
+    <a class="tarjeta" href={`/examenes/#${c.id}`}><h3>Exámenes</h3><p>De otros años y modelos 2027.</p></a>
+  </div>
+
+  <h2>Fechas de la PAU 2027</h2>
+  {c.fechas2027.estado === 'pendiente'
+    ? <p>Todavía no se han publicado. {c.fechas2027.nota} Las añadiremos en cuanto salgan.</p>
+    : <ul>
+        <li>Convocatoria ordinaria: <strong>{c.fechas2027.ordinaria}</strong></li>
+        <li>Convocatoria extraordinaria: <strong>{c.fechas2027.extraordinaria}</strong></li>
+      </ul>}
+  {c.fechas2027.fuente && <p class="nota-fuente">Fuente: <Enlace e={c.fechas2027.fuente} />{c.fechas2027.estado === 'prensa' && '. Publicado en prensa; lo confirmaremos con la fuente oficial.'}</p>}
+
+  {c.reglas?.nota && <div class="aviso"><strong>Ojo, cambio para 2027:</strong> {c.reglas.nota}</div>}
+
+  <h2>Fuentes oficiales</h2>
+  <ul>
+    <li>Información de la PAU: <Enlace e={c.enlaces.pau} /></li>
+    <li>Exámenes de otros años: <Enlace e={c.enlaces.examenes} /></li>
+    {c.enlaces.modelos?.map((m) => <li>Modelos: <Enlace e={m} /></li>)}
+    <li>Ponderaciones: <Enlace e={c.enlaces.ponderaciones} /></li>
+    <li>Notas de corte: <Enlace e={c.enlaces.notasCorte} /></li>
+  </ul>
+  <p class="nota-fuente">Revisado el {fecha(c.revisado)}.</p>
+</Base>

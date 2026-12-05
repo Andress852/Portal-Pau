@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base titulo="Cómo funciona la nota de la PAU (y las ponderaciones)" descripcion="Explicación sencilla de la nota de acceso y de admisión de la PAU: el 60/40, las ponderaciones de 0,1 y 0,2, por qué hay notas de corte de 13 y qué asignaturas te conviene elegir." estrecho>
+  <h1>Cómo funciona la nota de la PAU</h1>
+  <p class="lead">Si "ponderaciones" te suena a chino, tranquilo/a: a casi todo el mundo le pasaba. Aquí va, paso a paso.</p>
+
+  <h2>1. Hay dos notas distintas</h2>
+  <p><strong>La nota de acceso</strong> va de 0 a 10 y es la que dice si apruebas la PAU. <strong>La nota de admisión</strong> va de 0 a 14 y es la que se compara con la nota de corte de cada carrera. La segunda es la primera más un extra.</p>
+
+  <h2>2. La nota de acceso: 60 % Bachillerato, 40 % exámenes</h2>
+  <p>Haces cuatro exámenes obligatorios (cinco si en tu comunidad hay lengua cooficial):</p>
+  <ul>
+    <li>Lengua Castellana y Literatura II</li>
+    <li>Lengua Extranjera II (normalmente inglés)</li>
+    <li>Historia de España <em>o</em> Historia de la Filosofía, la que elijas</li>
+    <li>La asignatura troncal de tu modalidad (Matemáticas II, Matemáticas Aplicadas a las CCSS II, Latín II, Ciencias Generales o Fundamentos Artísticos)</li>
+  </ul>
+  <p>La media de esos exámenes tiene que ser <strong>4 o más</strong>. Luego:</p>
+  <div class="tarjeta"><p style="margin:0;font-size:1.15rem;text-align:center">Nota de acceso = <strong>0,6 × media de Bachillerato</strong> + <strong>0,4 × media de los exámenes</strong></p></div>
+  <p>Si sale 5 o más, has aprobado la PAU. Esta nota no caduca nunca.</p>
+
+  <h2>3. El extra: hasta 4 puntos</h2>
+  <p>Aquí entran las <strong>ponderaciones</strong>. Cada carrera dice qué asignaturas le importan y cuánto: 0,1 (poco) o 0,2 (mucho). Si apruebas una de esas asignaturas, su nota se multiplica por ese número y se suma.</p>
+  <ul>
+    <li>Un 8 en una asignatura que pondera 0,2 → suma <strong>1,6 puntos</strong>.</li>
+    <li>El mismo 8 en una que pondera 0,1 → suma <strong>0,8 puntos</strong>.</li>
+    <li>Un 4,9 no suma nada: hay que sacar 5 o más.</li>
+  </ul>
+  <p>Solo cuentan <strong>las dos que más te sumen</strong>. Como cada una da como mucho 2 puntos (un 10 × 0,2), el extra máximo es 4. Por eso la nota de admisión llega hasta 14 y hay carreras con notas de corte por encima de 13.</p>
+  <p>¿De dónde salen esas asignaturas? De los exámenes voluntarios (la "fase de admisión"), en los que puedes presentarte a varias materias, incluso alguna que no hayas cursado. Y la troncal de tu modalidad, la del examen obligatorio, también cuenta si tu carrera la valora: no hace falta repetirla.</p>
+
+  <h2>4. Un ejemplo completo</h2>
+  <div class="tarjeta">
+    <p>Lucía tiene un <strong>8</strong> de media en Bachillerato. En los obligatorios saca 7 (Lengua), 6 (Historia), 8 (Inglés) y 7 (Matemáticas II): media <strong>7</strong>.</p>
+    <p>Nota de acceso: 0,6 × 8 + 0,4 × 7 = <strong>7,6</strong>.</p>
+    <p>Quiere Enfermería, que valora Biología y Química con 0,2 y Matemáticas II con 0,1. Se presenta a Biología (8) y Química (6).</p>
+    <ul>
+      <li>Biología: 8 × 0,2 = 1,6</li>
+      <li>Química: 6 × 0,2 = 1,2</li>
+      <li>Matemáticas II: 7 × 0,1 = 0,7 (no entra: las dos primeras suman más)</li>
+    </ul>
+    <p>Nota de admisión para Enfermería: 7,6 + 1,6 + 1,2 = <strong>10,4</strong>.</p>
+    <p>Para Ingeniería Informática, que valora Matemáticas II y Física, su nota sería distinta: cada carrera tiene la suya.</p>
+  </div>
+
+  <h2>5. Lo que suele confundir</h2>
+  <details><summary>¿Las ponderaciones son las de mi comunidad o las de la universidad?</summary><p>Las de la universidad a la que pides plaza. Si estudias en Madrid y pides plaza en Valencia, cuentan las de Valencia.</p></details>
+  <details><summary>¿Cambian cada año?</summary><p>Pueden cambiar. Por eso en esta web cada ponderación lleva el curso al que se aplica y su fuente. Si una comunidad aún no ha publicado las de 2027, mostramos las del año anterior marcadas como <span class="etiqueta orientativa">orientativas</span>.</p></details>
+  <details><summary>¿Cuánto tiempo valen las notas?</summary><p>La nota de acceso no caduca. Las asignaturas de la fase de admisión valen para el curso que empieza justo después de aprobarlas y los dos siguientes.</p></details>
+  <details><summary>¿Y si quiero subir nota?</summary><p>Puedes volver a presentarte en otra convocatoria. En la fase de acceso hay que repetir todos los exámenes y se queda la nota más alta.</p></details>
+  <details><summary>¿Con cuántos decimales se calcula?</summary><p>Cada examen se puntúa de 0,1 en 0,1. La media de los exámenes y la nota de acceso se expresan con tres decimales.</p></details>
+
+  <p style="margin-top:24px"><a class="boton" href="/calculadora/">Probar con mis notas</a></p>
+  <p class="nota-fuente">Basado en el Real Decreto 534/2024 y en la guía <a href="https://uah.es/export/sites/uah/es/admision-y-ayudas/.galleries/Descargas-Acceso/Que_debo_saber_de_la_PAU.pdf" target="_blank" rel="noopener">"Qué debo saber de la PAU" de la Universidad de Alcalá</a>. Revisado el 5 de diciembre de 2026.</p>
+</Base>
