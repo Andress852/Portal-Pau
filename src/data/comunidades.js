@@ -34,7 +34,13 @@ export const COMUNIDADES = [
   },
   {
     id: 'asturias', nombre: 'Asturias', distrito: 'Universidad de Oviedo', lenguaCooficial: null,
-    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    enlaces: {
+      pau: { url: 'https://www.uniovi.es/estudia/grados/sobrelosgrados/pau', texto: 'Prueba de Acceso a la Universidad (Universidad de Oviedo)' },
+      examenes: { url: 'https://www.uniovi.es/estudia/grados/sobrelosgrados/ebau/examenes', texto: 'Exámenes de años anteriores (Universidad de Oviedo)' },
+      modelos: [{ url: 'https://www.uniovi.es/estudia/grados/sobrelosgrados/ebau/asignaturas-pau-2026-2027', texto: 'Asignaturas PAU 2026-2027: ficha de cada materia (Universidad de Oviedo)' }],
+      ponderaciones: { url: 'https://www.uniovi.es/documents/39158/11285156/D%C3%ADptico+Ponderaciones+PAU.pdf/b4c79df3-6fd2-215f-daad-0f776d5fa57b', texto: 'Parámetros de ponderación (Universidad de Oviedo)' },
+      notasCorte: { url: 'https://www.uniovi.es/documents/39158/15138455/NOTAS+DE+CORTE+1%C2%AA+ADJUDICACI%C3%93N+15-7-2026.pdf/748d3502-22ec-5631-6d8c-cb7d102c535f', texto: 'Notas de corte 2026-27, primera adjudicación (Universidad de Oviedo)' },
+    },
     fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '5 al 7 de julio', estado: 'prensa', fuente: { url: 'https://www.elespanol.com/observatorio-educacion/20261010/publican-fechas-pau-comunidades-modelos-examen-selectividad-curso/1003744415416_0.html', texto: 'El Español, 10 oct. 2026' } },
     revisado: '2026-12-05',
   },

@@ -1,0 +1,1375 @@
+{
+ "comunidad": "asturias",
+ "ponderaciones": {
+  "curso": "tabla vigente de la Universidad de Oviedo (aprobada en 2023 y 2024, sin cambios publicados para 2027)",
+  "orientativas": false,
+  "fuente": {
+   "url": "https://www.uniovi.es/documents/39158/11285156/D%C3%ADptico+Ponderaciones+PAU.pdf/b4c79df3-6fd2-215f-daad-0f776d5fa57b",
+   "texto": "Parámetros de ponderación de materias para la admisión a grado, Universidad de Oviedo (PAU)"
+  },
+  "revisado": "2026-12-05"
+ },
+ "notasCorte": {
+  "anio": 2026,
+  "convocatoria": "cupo general (PAU, junio), primera adjudicación del 15 de julio de 2026: en listas posteriores la nota suele bajar algo",
+  "fuente": {
+   "url": "https://www.uniovi.es/documents/39158/15138455/NOTAS+DE+CORTE+1%C2%AA+ADJUDICACI%C3%93N+15-7-2026.pdf/748d3502-22ec-5631-6d8c-cb7d102c535f",
+   "texto": "Calificaciones de corte 2026-27, 1.ª adjudicación (Universidad de Oviedo, 15 jul. 2026)"
+  },
+  "revisado": "2026-12-05"
+ },
+ "grados": [
+  {
+   "id": "administracion-y-direccion-de-empresas-gademp01",
+   "codigo": "GADEMP01",
+   "grado": "Administración y Dirección de Empresas",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Economía y Empresa",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 6.931,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Geografía": 0.1
+   }
+  },
+  {
+   "id": "biologia-gbiolo01",
+   "codigo": "GBIOLO01",
+   "grado": "Biología",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Biología",
+   "rama": "Ciencias",
+   "notaCorte": 11.609,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1
+   }
+  },
+  {
+   "id": "biotecnologia-gbiote01",
+   "codigo": "GBIOTE01",
+   "grado": "Biotecnología",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Biología",
+   "rama": "Ciencias",
+   "notaCorte": 12.765,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "ciencia-e-ingenieria-de-datos-gcingd01",
+   "codigo": "GCINGD01",
+   "grado": "Ciencia e Ingeniería de Datos",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Ingeniería de Gijón",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 10.214,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "ciencias-de-la-actividad-fisica-y-del-deporte-facultad-de-fo-gcayde01",
+   "codigo": "GCAYDE01",
+   "grado": "Ciencias de la Actividad Física y del Deporte (Facultad de Formación del Profesorado y Educación)",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Formación del Profesorado y Educación",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 11.532,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   }
+  },
+  {
+   "id": "ciencias-de-la-actividad-fisica-y-del-deporte-facultad-padre-acafyd01",
+   "codigo": "ACAFYD01",
+   "grado": "Ciencias de la Actividad Física y del Deporte (Facultad Padre Ossó)",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad \"Padre Ossó\"",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 10.42,
+   "notaCorteNota": "Centro adscrito privado: además de la matrícula se paga la cuota del centro",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   }
+  },
+  {
+   "id": "comercio-y-marketing-gcomar01",
+   "codigo": "GCOMAR01",
+   "grado": "Comercio y Marketing",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Comercio, Turismo y CCSS \"Jovellanos\"",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 7.402,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "contabilidad-y-finanzas-gconfi01",
+   "codigo": "GCONFI01",
+   "grado": "Contabilidad y Finanzas",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Economía y Empresa",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 5.152,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Geografía": 0.1
+   }
+  },
+  {
+   "id": "criminologia-gcrimi01",
+   "codigo": "GCRIMI01",
+   "grado": "Criminología",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Derecho",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 11.734,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Latín II": 0.1,
+    "Matemáticas II": 0.1,
+    "Química": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "derecho-gderec01",
+   "codigo": "GDEREC01",
+   "grado": "Derecho",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Derecho",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 7.392,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2
+   }
+  },
+  {
+   "id": "economia-gecono01",
+   "codigo": "GECONO01",
+   "grado": "Economía",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Economía y Empresa",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 5.45,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Geografía": 0.1
+   }
+  },
+  {
+   "id": "educacion-social-facultad-padre-osso-aedsoc01",
+   "codigo": "AEDSOC01",
+   "grado": "Educación Social (Facultad Padre Ossó)",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad \"Padre Ossó\"",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 5.434,
+   "notaCorteNota": "Centro adscrito privado: además de la matrícula se paga la cuota del centro",
+   "ponderaciones": {
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1
+   }
+  },
+  {
+   "id": "enfermeria-genfer01",
+   "codigo": "GENFER01",
+   "grado": "Enfermería",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Medicina y Ciencias de la Salud",
+   "rama": "Ciencias de la Salud",
+   "notaCorte": 12.526,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "enfermeria-facultad-de-enfermeria-gijon-genfca01",
+   "codigo": "GENFCA01",
+   "grado": "Enfermería (Facultad de Enfermería Gijón)",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Enfermería de Gijón",
+   "rama": "Ciencias de la Salud",
+   "notaCorte": 12.27,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "estudios-clasicos-y-romanicos-gesclr01",
+   "codigo": "GESCLR01",
+   "grado": "Estudios Clásicos y Románicos",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": "Artes y Humanidades",
+   "notaCorte": 5.8,
+   "ponderaciones": {
+    "Griego II": 0.2,
+    "Latín II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia del Arte": 0.1,
+    "Literatura Dramática": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "estudios-ingleses-gestin01",
+   "codigo": "GESTIN01",
+   "grado": "Estudios Ingleses",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": "Artes y Humanidades",
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Griego II": 0.2,
+    "Latín II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia del Arte": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "filosofia-gfilos01",
+   "codigo": "GFILOS01",
+   "grado": "Filosofía",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": "Artes y Humanidades",
+   "notaCorte": 7.566,
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Historia del Arte": 0.1
+   }
+  },
+  {
+   "id": "fisica-gfisic01",
+   "codigo": "GFISIC01",
+   "grado": "Física",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Ciencias",
+   "rama": "Ciencias",
+   "notaCorte": 11.853,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "fisioterapia-gfisio01",
+   "codigo": "GFISIO01",
+   "grado": "Fisioterapia",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Medicina y Ciencias de la Salud",
+   "rama": "Ciencias de la Salud",
+   "notaCorte": 12.186,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "geografia-y-ordenacion-del-territorio-ggeort01",
+   "codigo": "GGEORT01",
+   "grado": "Geografía y Ordenación del Territorio",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": "Artes y Humanidades",
+   "notaCorte": 5.484,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "geologia-ggeolo01",
+   "codigo": "GGEOLO01",
+   "grado": "Geología",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Geología",
+   "rama": "Ciencias",
+   "notaCorte": 6.668,
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Geografía": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "gestion-y-administracion-publica-on-line-ggeadp02",
+   "codigo": "GGEADP02",
+   "grado": "Gestión y Administración Pública (On line)",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Comercio, Turismo y CCSS \"Jovellanos\"",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 5.55,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "historia-ghisto01",
+   "codigo": "GHISTO01",
+   "grado": "Historia",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": "Artes y Humanidades",
+   "notaCorte": 6.418,
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "historia-del-arte-ghisar01",
+   "codigo": "GHISAR01",
+   "grado": "Historia del Arte",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": "Artes y Humanidades",
+   "notaCorte": 6.15,
+   "ponderaciones": {
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "historia-y-ciencias-de-la-musica-ghiscm01",
+   "codigo": "GHISCM01",
+   "grado": "Historia y Ciencias de la Música",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": "Artes y Humanidades",
+   "notaCorte": 5.27,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Griego II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-civil-gingci01",
+   "codigo": "GINGCI01",
+   "grado": "Ingeniería Civil",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Mieres",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 8.828,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-de-los-recursos-mineros-y-energeticos-gimina01",
+   "codigo": "GIMINA01",
+   "grado": "Ingeniería de los Recursos Mineros y Energéticos",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Mieres",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 5.14,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-de-organizacion-industrial-giorgi01",
+   "codigo": "GIORGI01",
+   "grado": "Ingeniería de Organización Industrial",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Ingeniería de Gijón",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 11.312,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-de-tecnologias-industriales-giteci01",
+   "codigo": "GITECI01",
+   "grado": "Ingeniería de Tecnologías Industriales",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Ingeniería de Gijón",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 8.486,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-de-tecnologias-mineras-gitemi01",
+   "codigo": "GITEMI01",
+   "grado": "Ingeniería de Tecnologías Mineras",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Mieres",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entró todo el que lo pidió",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-electrica-gielec01",
+   "codigo": "GIELEC01",
+   "grado": "Ingeniería Eléctrica",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Ingeniería de Gijón",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 6.802,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-electronica-industrial-y-automatica-gielia01",
+   "codigo": "GIELIA01",
+   "grado": "Ingeniería Electrónica Industrial y Automática",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Ingeniería de Gijón",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 6.45,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-en-tecnologias-y-servicios-de-telecomunicacion-gitele01",
+   "codigo": "GITELE01",
+   "grado": "Ingeniería en Tecnologías y Servicios de Telecomunicación",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Ingeniería de Gijón",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 5.9,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-forestal-y-del-medio-natural-gifomn02",
+   "codigo": "GIFOMN02",
+   "grado": "Ingeniería Forestal y del Medio Natural",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Mieres",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 5.632,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-geomatica-gigeom01",
+   "codigo": "GIGEOM01",
+   "grado": "Ingeniería Geomática",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Mieres",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 5.75,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-informatica-del-software-giisof01",
+   "codigo": "GIISOF01",
+   "grado": "Ingeniería Informática del Software",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela de Ingeniería Informática",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 9.866,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-informatica-en-tecnologias-de-la-informacion-giitin01",
+   "codigo": "GIITIN01",
+   "grado": "Ingeniería Informática en Tecnologías de la Información",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Ingeniería de Gijón",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 8.366,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-mecanica-gimeca01",
+   "codigo": "GIMECA01",
+   "grado": "Ingeniería Mecánica",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Ingeniería de Gijón",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 7.511,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-quimica-giquim02",
+   "codigo": "GIQUIM02",
+   "grado": "Ingeniería Química",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Química",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 10.456,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-quimica-industrial-giiqui01",
+   "codigo": "GIIQUI01",
+   "grado": "Ingeniería Química Industrial",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Ingeniería de Gijón",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 6.688,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "lengua-espanola-y-sus-literaturas-gleesl01",
+   "codigo": "GLEESL01",
+   "grado": "Lengua Española y sus Literaturas",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": "Artes y Humanidades",
+   "notaCorte": 5.2,
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "lenguas-modernas-y-sus-literaturas-glemol01",
+   "codigo": "GLEMOL01",
+   "grado": "Lenguas Modernas y sus Literaturas",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": "Artes y Humanidades",
+   "notaCorte": 6.002,
+   "ponderaciones": {
+    "Griego II": 0.2,
+    "Latín II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia del Arte": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "logopedia-glogop01",
+   "codigo": "GLOGOP01",
+   "grado": "Logopedia",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Psicología",
+   "rama": "Ciencias de la Salud",
+   "notaCorte": 11.336,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Física": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "maestro-en-educacion-infantil-facultad-de-formacion-del-prof-gmedin01",
+   "codigo": "GMEDIN01",
+   "grado": "Maestro en Educación Infantil (Facultad de Formación del Profesorado y Educación)",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Formación del Profesorado y Educación",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 9.932,
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia de España": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "maestro-en-educacion-infantil-facultad-padre-osso-amedin01",
+   "codigo": "AMEDIN01",
+   "grado": "Maestro en Educación Infantil (Facultad Padre Ossó)",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad \"Padre Ossó\"",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 8.402,
+   "notaCorteNota": "Centro adscrito privado: además de la matrícula se paga la cuota del centro",
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia de España": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "maestro-en-educacion-primaria-facultad-de-formacion-del-prof-gmedpr01",
+   "codigo": "GMEDPR01",
+   "grado": "Maestro en Educación Primaria (Facultad de Formación del Profesorado y Educación)",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Formación del Profesorado y Educación",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 10.252,
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia de España": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "maestro-en-educacion-primaria-facultad-padre-osso-amedpr01",
+   "codigo": "AMEDPR01",
+   "grado": "Maestro en Educación Primaria (Facultad Padre Ossó)",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad \"Padre Ossó\"",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 8.65,
+   "notaCorteNota": "Centro adscrito privado: además de la matrícula se paga la cuota del centro",
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia de España": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "marina-gimari01",
+   "codigo": "GIMARI01",
+   "grado": "Marina",
+   "universidad": "Universidad de Oviedo",
+   "centro": "E.S. de la Marina Civil",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 6.818,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "matematicas-gmatem01",
+   "codigo": "GMATEM01",
+   "grado": "Matemáticas",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Ciencias",
+   "rama": "Ciencias",
+   "notaCorte": 12.168,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "medicina-gmedic02",
+   "codigo": "GMEDIC02",
+   "grado": "Medicina",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Medicina y Ciencias de la Salud",
+   "rama": "Ciencias de la Salud",
+   "notaCorte": 13.05,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "nautica-y-transporte-maritimo-ginatr01",
+   "codigo": "GINATR01",
+   "grado": "Náutica y Transporte Marítimo",
+   "universidad": "Universidad de Oviedo",
+   "centro": "E.S. de la Marina Civil",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 7.84,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "odontologia-godont01",
+   "codigo": "GODONT01",
+   "grado": "Odontología",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Medicina y Ciencias de la Salud",
+   "rama": "Ciencias de la Salud",
+   "notaCorte": 12.948,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "pedagogia-gpedag01",
+   "codigo": "GPEDAG01",
+   "grado": "Pedagogía",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Formación del Profesorado y Educación",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 9.44,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Latín II": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "psicologia-gpsico01",
+   "codigo": "GPSICO01",
+   "grado": "Psicología",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Psicología",
+   "rama": "Ciencias de la Salud",
+   "notaCorte": 11.95,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Física": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "quimica-gquimi01",
+   "codigo": "GQUIMI01",
+   "grado": "Química",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Química",
+   "rama": "Ciencias",
+   "notaCorte": 10.868,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "relaciones-laborales-y-recursos-humanos-grlyrh01",
+   "codigo": "GRLYRH01",
+   "grado": "Relaciones Laborales y Recursos Humanos",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Economía y Empresa",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 5.482,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Geografía": 0.1
+   }
+  },
+  {
+   "id": "terapia-ocupacional-facultad-padre-osso-ateroc01",
+   "codigo": "ATEROC01",
+   "grado": "Terapia Ocupacional (Facultad Padre Ossó)",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad \"Padre Ossó\"",
+   "rama": "Ciencias de la Salud",
+   "notaCorte": 9.52,
+   "notaCorteNota": "Centro adscrito privado: además de la matrícula se paga la cuota del centro",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "trabajo-social-gtraso01",
+   "codigo": "GTRASO01",
+   "grado": "Trabajo Social",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Comercio, Turismo y CCSS \"Jovellanos\"",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 5.39,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2
+   }
+  },
+  {
+   "id": "turismo-facultad-de-comercio-turismo-y-ciencias-sociales-jov-gturis02",
+   "codigo": "GTURIS02",
+   "grado": "Turismo (Facultad de Comercio, Turismo y Ciencias Sociales \"Jovellanos\")",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Comercio, Turismo y CCSS \"Jovellanos\"",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 5.41,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia del Arte": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-administracion-y-direccion-de-empresas-derecho-2gaded01",
+   "codigo": "2GADED01",
+   "grado": "Doble grado: Administración y Dirección de Empresas + Derecho",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Derecho",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 10.916,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Geografía": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-criminologia-derecho-2gcrimde",
+   "codigo": "2GCRIMDE",
+   "grado": "Doble grado: Criminología + Derecho",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Derecho",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 11.668,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas II": 0.1,
+    "Química": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-ingenieria-civil-ingenieria-de-los-recursos-mine-2gcivmin",
+   "codigo": "2GCIVMIN",
+   "grado": "Doble grado: Ingeniería Civil + Ingeniería de los Recursos Mineros y Energéticos",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Mieres",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 10.632,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-ingenieria-en-tecnologias-y-servicios-de-telecom-2gitstig",
+   "codigo": "2GITSTIG",
+   "grado": "Doble grado: Ingeniería en Tecnologías y Servicios de Telecomunicación + Ciencia e Ingeniería de Datos",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Ingeniería de Gijón",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 13.556,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-ingenieria-informatica-del-software-matematicas-2giismat",
+   "codigo": "2GIISMAT",
+   "grado": "Doble grado: Ingeniería Informática del Software + Matemáticas",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela de Ingeniería Informática",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 13.3,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-ingenieria-informatica-en-tecnologias-de-la-info-2giticid",
+   "codigo": "2GITICID",
+   "grado": "Doble grado: Ingeniería Informática en Tecnologías de la Información + Ciencia e Ingeniería de Datos",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Escuela Politécnica de Ingeniería de Gijón",
+   "rama": "Ingeniería y Arquitectura",
+   "notaCorte": 13.228,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-maestro-en-educacion-infantil-maestro-en-educaci-2ginpr01",
+   "codigo": "2GINPR01",
+   "grado": "Doble grado: Maestro en Educación Infantil + Maestro en Educación Primaria (Facultad de Formación del Profesorado y Educación)",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Formación del Profesorado y Educación",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 11.705,
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia de España": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-maestro-en-educacion-primaria-maestro-en-educaci-2gprin01",
+   "codigo": "2GPRIN01",
+   "grado": "Doble grado: Maestro en Educación Primaria + Maestro en Educación Infantil (Facultad de Formación del Profesorado y Educación)",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Formación del Profesorado y Educación",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 12.268,
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Geografía": 0.1,
+    "Historia de España": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-matematicas-fisica-opcion-a-2gmafi2a",
+   "codigo": "2GMAFI2A",
+   "grado": "Doble grado: Matemáticas + Física. Opción A",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Ciencias",
+   "rama": "Ciencias",
+   "notaCorte": 12.2,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-matematicas-fisica-opcion-b-2gmafi2b",
+   "codigo": "2GMAFI2B",
+   "grado": "Doble grado: Matemáticas + Física. Opción B",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Ciencias",
+   "rama": "Ciencias",
+   "notaCorte": 12.478,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-pedagogia-educacion-social-2gedsope",
+   "codigo": "2GEDSOPE",
+   "grado": "Doble grado: Pedagogía + Educación Social",
+   "universidad": "Universidad de Oviedo",
+   "centro": "Facultad de Formación del Profesorado y Educación",
+   "rama": "Ciencias Sociales y Jurídicas",
+   "notaCorte": 9.478,
+   "ponderacionesNota": "La Universidad no publica una tabla propia para este doble grado: mostramos, para cada materia, el valor más alto entre Pedagogía y Educación Social",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Latín II": 0.1,
+    "Química": 0.1
+   }
+  }
+ ]
+}
