@@ -14,7 +14,7 @@ export function GET({ params }) {
     ponderaciones: d?.ponderaciones ?? null,
     notasCorte: d?.notasCorte ?? null,
     demo: Boolean(d?.demo),
-    grados: (d?.grados ?? []).map((g) => ({ id: g.id, grado: g.grado, universidad: g.universidad, rama: g.rama, notaCorte: g.notaCorte ?? null, ponderaciones: g.ponderaciones ?? {} })),
+    grados: (d?.grados ?? []).map((g) => ({ id: g.id, grado: g.grado, universidad: g.universidad, centro: g.centro, notaCorteNota: g.notaCorteNota, rama: g.rama, notaCorte: g.notaCorte ?? null, ponderaciones: g.ponderaciones ?? {} })),
   };
   return new Response(JSON.stringify(cuerpo), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
 }

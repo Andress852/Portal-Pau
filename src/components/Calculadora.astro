@@ -123,6 +123,7 @@ const { comunidad = '' } = Astro.props;
   const $ = (s) => raiz.querySelector(s);
   const f = (x, d = 2) => formato(x, d);
   let datos = null;
+  const etiqueta = (g) => `${g.grado} — ${g.universidad}${g.centro ? ` (${g.centro})` : ''}`;
   let gradoSel = null;
   let modo = 'esperas';
   const opciones = [];
@@ -189,7 +190,7 @@ const { comunidad = '' } = Astro.props;
     dl.innerHTML = '';
     for (const g of datos.grados) {
       const o = document.createElement('option');
-      o.value = `${g.grado} — ${g.universidad}`;
+      o.value = etiqueta(g);
       dl.appendChild(o);
     }
     const partes = [];
@@ -206,9 +207,9 @@ const { comunidad = '' } = Astro.props;
 
   $('#buscar-grado').addEventListener('change', (e) => {
     const v = e.target.value;
-    gradoSel = datos?.grados.find((g) => `${g.grado} — ${g.universidad}` === v) ?? null;
+    gradoSel = datos?.grados.find((g) => etiqueta(g) === v) ?? null;
     $('#grado-elegido').textContent = gradoSel
-      ? `Nota de corte ${datos.notasCorte?.anio ?? ''}: ${gradoSel.notaCorte != null ? f(gradoSel.notaCorte, 3) : 'sin dato'} · Valora: ${Object.entries(gradoSel.ponderaciones).map(([m, p]) => `${corto(m)} (${String(p).replace('.', ',')})`).join(', ') || '—'}`
+      ? `Nota de corte ${datos.notasCorte?.anio ?? ''}: ${gradoSel.notaCorte != null ? f(gradoSel.notaCorte, 3) : 'sin dato'}${gradoSel.notaCorteNota ? ` (${gradoSel.notaCorteNota})` : ''} · Valora: ${Object.entries(gradoSel.ponderaciones).map(([m, p]) => `${corto(m)} (${String(p).replace('.', ',')})`).join(', ') || '—'}`
       : '';
     recalcular();
   });
@@ -276,7 +277,7 @@ const { comunidad = '' } = Astro.props;
   function pintarNecesito(v) {
     const cuerpo = $('#necesito-cuerpo');
     if (!gradoSel) { cuerpo.innerHTML = '<p>Elige arriba una comunidad y un grado.</p>'; return; }
-    if (gradoSel.notaCorte == null) { cuerpo.innerHTML = '<p>Este grado no tiene nota de corte del año pasado (normalmente porque entró todo el mundo que lo pidió). Con aprobar la PAU, vas bien.</p>'; return; }
+    if (gradoSel.notaCorte == null) { cuerpo.innerHTML = '<p>No hay nota de corte publicada del año pasado para este grado, así que no podemos calcular cuánto te falta. Consulta la web de la universidad.</p>'; return; }
     const r = queNecesito({ bachillerato: v.bach, notaCorte: gradoSel.notaCorte, ponderaciones: gradoSel.ponderaciones, reglas: reglas() });
     let html = `<p>Nota de corte de ${datos.notasCorte?.anio ?? 'el año pasado'} para <strong>${gradoSel.grado}</strong> en ${gradoSel.universidad}: <strong>${f(gradoSel.notaCorte, 3)}</strong>. Con tu media de ${f(v.bach)}, lo máximo que se puede sacar es ${f(r.maximo)}.</p>`;
     html += '<div class="tabla-scroll"><table><thead><tr><th>Si en los exámenes obligatorios sacas de media…</th><th class="num">Nota de acceso</th><th>Con esto te vale…</th></tr></thead><tbody>';
@@ -287,13 +288,22 @@ const { comunidad = '' } = Astro.props;
       else if (fila.estado === 'lejos') txt = `Faltan ${f(fila.falta)} puntos, más de lo que pueden sumar dos materias. Mira las alternativas de abajo.`;
       else {
         const partes = [];
-        if (fila.dos) partes.push(`un <strong>${f(fila.dos.nota, 1)}</strong> en ${corto(fila.dos.asignaturas[0])} y en ${corto(fila.dos.asignaturas[1])}`);
-        if (fila.una) partes.push(`o solo un <strong>${f(fila.una.nota, 1)}</strong> en ${corto(fila.una.asignatura)}`);
+        if (fila.dos) {
+          const pesoTop = r.top[0].peso;
+          const iguales = r.top[0].peso === r.top[1].peso
+            ? Object.entries(gradoSel.ponderaciones).filter(([, p]) => p === pesoTop).map(([m]) => corto(m))
+            : [];
+          partes.push(iguales.length > 2
+            ? `un <strong>${f(fila.dos.nota, 1)}</strong> en dos de estas: ${iguales.join(', ')}`
+            : `un <strong>${f(fila.dos.nota, 1)}</strong> en ${corto(fila.dos.asignaturas[0])} y en ${corto(fila.dos.asignaturas[1])}`);
+        }
+        if (fila.una) partes.push(`o solo un <strong>${f(fila.una.nota, 1)}</strong> en una de ellas`);
         txt = partes.join(', ') || `Faltan ${f(fila.falta)} puntos.`;
       }
       html += `<tr><td>${f(fila.fase, 0)}</td><td class="num">${f(fila.cau)}</td><td>${txt}</td></tr>`;
     }
     html += '</tbody></table></div>';
+    if (reglas().nota) html += `<p class="nota-fuente"><strong>Ojo:</strong> ${reglas().nota}</p>`;
     html += '<p class="nota-fuente">Son combinaciones de ejemplo: puedes repartir los puntos como quieras entre las materias que valora este grado. Las notas de examen van de 0,1 en 0,1.</p>';
     const algunaLejos = r.filas.some((x) => x.estado === 'lejos' || x.estado === 'acceso');
     html += alternativas(gradoSel, algunaLejos ? r.maximo : null);

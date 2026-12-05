@@ -11,20 +11,21 @@ const c = g.comunidad;
 const d = g.datos;
 const pond = Object.entries(g.ponderaciones ?? {}).sort((a, b) => b[1] - a[1]);
 const a02 = pond.filter(([, p]) => p === 0.2).map(([m]) => m);
-const ejemplo = typeof g.notaCorte === 'number' ? queNecesito({ bachillerato: 7.5, notaCorte: g.notaCorte, ponderaciones: g.ponderaciones, reglas: c.reglas ?? {}, notasFase: [6, 7, 8] }) : null;
-const mismos = d.grados.filter((x) => x.grado === g.grado && x.universidad !== g.universidad);
+const bachEj = (g.notaCorte ?? 0) >= 12.5 ? 9.5 : (g.notaCorte ?? 0) >= 11 ? 8.5 : 7.5;
+const ejemplo = typeof g.notaCorte === 'number' ? queNecesito({ bachillerato: bachEj, notaCorte: g.notaCorte, ponderaciones: g.ponderaciones, reglas: c.reglas ?? {}, notasFase: bachEj > 9 ? [7, 8, 9] : [6, 7, 8] }) : null;
+const mismos = d.grados.filter((x) => x.grado === g.grado && x.id !== g.id);
 const anio = d.notasCorte?.anio ?? 2026;
 const coma = (x) => String(x).replace('.', ',');
 ---
-<Base titulo={`${g.grado} en ${g.universidad}: nota de corte y qué necesitas`} descripcion={`Nota de corte ${anio} de ${g.grado} en ${g.universidad}, asignaturas que ponderan y qué nota necesitas en la PAU 2027 para entrar.`} estrecho>
+<Base titulo={`${g.grado} en ${g.universidad}${g.centro ? ` (${g.centro})` : ''}: nota de corte y qué necesitas`} descripcion={`Nota de corte ${anio} de ${g.grado} en ${g.universidad}, asignaturas que ponderan y qué nota necesitas en la PAU 2027 para entrar.`} estrecho>
   <p class="ayuda"><a href={`/comunidades/${c.id}/`}>{c.nombre}</a> › <a href={`/comunidades/${c.id}/notas-de-corte/`}>Notas de corte</a></p>
   <h1>{g.grado}</h1>
   <p class="lead">{g.universidad}{g.centro && ` · ${g.centro}`}</p>
   {d.demo && <div class="aviso">⚠️ Datos de EJEMPLO, no reales.</div>}
 
   <div class="tarjeta">
-    <p style="margin:0">Nota de corte {anio}: <strong style="font-size:1.6rem">{typeof g.notaCorte === 'number' ? formato(g.notaCorte, 3) : 'sin corte'}</strong></p>
-    <p class="nota-fuente">Último admitido en la primera adjudicación de la convocatoria ordinaria, cupo general. Fuente: <Enlace e={d.notasCorte?.fuente} />.</p>
+    <p style="margin:0">Nota de corte {anio}: <strong style="font-size:1.6rem">{typeof g.notaCorte === 'number' ? formato(g.notaCorte, 3) : 'sin dato'}</strong>{g.notaCorteNota && <span class="ayuda"> ({g.notaCorteNota})</span>}</p>
+    <p class="nota-fuente">Nota del último admitido: {d.notasCorte?.convocatoria}. Fuente: <Enlace e={d.notasCorte?.fuente} />.</p>
   </div>
 
   <h2>Qué asignaturas te suben la nota</h2>
@@ -37,20 +38,20 @@ const coma = (x) => String(x).replace('.', ',');
 
   {ejemplo && <>
     <h2>Qué necesitarías para entrar</h2>
-    <p>Un ejemplo con una media de Bachillerato de 7,5 (en la <a href={`/comunidades/${c.id}/calculadora/`}>calculadora</a> puedes poner la tuya):</p>
+    <p>Un ejemplo con una media de Bachillerato de {String(bachEj).replace('.', ',')} (en la <a href={`/comunidades/${c.id}/calculadora/`}>calculadora</a> puedes poner la tuya):</p>
     <ul>
       {ejemplo.filas.map((f) => <li>Con un {f.fase} de media en los exámenes obligatorios (acceso {formato(f.cau)}):{' '}
         {f.estado === 'llega' && 'ya llegarías sin exámenes voluntarios.'}
         {f.estado === 'lejos' && `faltarían ${formato(f.falta)} puntos, más de lo que pueden sumar dos materias.`}
         {f.estado === 'acceso' && 'no llegarías al 5 de acceso.'}
-        {f.estado === 'posible' && (f.dos ? `te valdría un ${formato(f.dos.nota, 1)} en ${f.dos.asignaturas.join(' y en ')}.` : f.una ? `te valdría un ${formato(f.una.nota, 1)} en ${f.una.asignatura}.` : '')}
+        {f.estado === 'posible' && (f.dos ? `te valdría un ${formato(f.dos.nota, 1)} en dos de las asignaturas que ponderan 0,2.` : f.una ? `te valdría un ${formato(f.una.nota, 1)} en ${f.una.asignatura}.` : '')}
       </li>)}
     </ul>
   </>}
 
   {mismos.length > 0 && <>
-    <h2>El mismo grado en otras universidades de {c.nombre}</h2>
-    <ul>{mismos.map((x) => <li><a href={`/comunidades/${c.id}/grados/${x.id}/`}>{x.universidad}</a>: {typeof x.notaCorte === 'number' ? formato(x.notaCorte, 3) : 'sin corte'}</li>)}</ul>
+    <h2>El mismo grado en otros centros de {c.nombre}</h2>
+    <ul>{mismos.map((x) => <li><a href={`/comunidades/${c.id}/grados/${x.id}/`}>{x.universidad}</a>: {x.centro && `${x.centro}, `}{typeof x.notaCorte === 'number' ? formato(x.notaCorte, 3) : 'sin dato'}</li>)}</ul>
   </>}
 
   <p class="nota-fuente">Las notas de corte cambian cada año. Comprueba siempre la información oficial antes de hacer la preinscripción. ¿Ves un error? <a href="/sobre/#errores">Avísanos</a>.</p>

@@ -22,17 +22,17 @@ const anio = d?.notasCorte?.anio ?? 2026;
         <input type="search" id="filtro" placeholder="Por ejemplo: Psicología" />
         <div class="tabla-scroll" style="margin-top:12px">
           <table id="tabla-cortes">
-            <thead><tr><th>Grado</th><th>Universidad</th><th class="num">Nota de corte {anio}</th></tr></thead>
+            <thead><tr><th>Grado</th><th>Universidad y centro</th><th class="num">Nota de corte {anio}</th></tr></thead>
             <tbody>
-              {grados.map((g) => <tr data-busca={`${g.grado} ${g.universidad}`.toLowerCase()}>
+              {grados.map((g) => <tr data-busca={`${g.grado} ${g.universidad} ${g.centro ?? ''}`.toLowerCase()}>
                 <td><a href={`/comunidades/${c.id}/grados/${g.id ?? slug(g.grado + '-' + g.universidad)}/`}>{g.grado}</a></td>
-                <td>{g.universidad}</td>
-                <td class="num">{typeof g.notaCorte === 'number' ? formato(g.notaCorte, 3) : 'Sin corte'}</td>
+                <td>{g.universidad}{g.centro && <><br /><span class="ayuda">{g.centro}</span></>}</td>
+                <td class="num">{typeof g.notaCorte === 'number' ? formato(g.notaCorte, 3) : 'Sin dato'}{g.notaCorteNota && <><br /><span class="ayuda">{g.notaCorteNota}</span></>}</td>
               </tr>)}
             </tbody>
           </table>
         </div>
-        <p class="nota-fuente">Fuente: <Enlace e={d.notasCorte?.fuente} />. {d.notasCorte?.convocatoria}. Revisado el {d.notasCorte?.revisado}. "Sin corte" quiere decir que entró todo el que lo pidió.</p>
+        <p class="nota-fuente">Fuente: <Enlace e={d.notasCorte?.fuente} />. {d.notasCorte?.convocatoria}. Revisado el {d.notasCorte?.revisado}. Un 5,000 quiere decir que entró todo el que lo pidió.</p>
       </>}
   <p class="nota-fuente">Las notas de corte cambian cada año. Comprueba siempre la información oficial antes de hacer la preinscripción.</p>
 </Base>
