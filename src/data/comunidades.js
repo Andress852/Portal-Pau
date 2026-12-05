@@ -109,7 +109,13 @@ export const COMUNIDADES = [
   },
   {
     id: 'galicia', nombre: 'Galicia', distrito: 'CiUG (A Coruña, Santiago y Vigo)', lenguaCooficial: 'Lengua Gallega y Literatura II',
-    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    enlaces: {
+      pau: { url: 'https://www.ciug.gal/pau', texto: 'PAU en Galicia (CiUG)' },
+      examenes: { url: 'https://www.ciug.gal/pau/exames', texto: 'Exames de anos anteriores (CiUG)' },
+      modelos: [{ url: 'https://ciug.gal/modelos-exame-pau-2027-11092026', texto: 'Modelos de exame PAU 2027 (CiUG)' }],
+      ponderaciones: { url: 'https://www.ciug.gal/link/rd6FHHnF3QTLFWxJ', texto: 'Ponderacións 2027 (CiUG)' },
+      notasCorte: { url: 'https://www.ciug.gal/link/ikGQdeoAhRyqWwqR', texto: 'Notas de corte 2026 (CiUG)' },
+    },
     fechas2027: { ordinaria: null, extraordinaria: null, estado: 'pendiente', fuente: null },
     revisado: '2026-12-05',
   },
