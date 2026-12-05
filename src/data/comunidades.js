@@ -62,8 +62,14 @@ export const COMUNIDADES = [
   },
   {
     id: 'cantabria', nombre: 'Cantabria', distrito: 'Universidad de Cantabria', lenguaCooficial: null,
-    enlaces: { pau: { url: 'https://web.unican.es/admision/Documents/Documentos%20EBAU/Orientaciones_PAU2025.pdf', texto: 'Orientaciones PAU (Universidad de Cantabria)' }, examenes: null, ponderaciones: null, notasCorte: null },
-    fechas2027: { ordinaria: null, extraordinaria: null, estado: 'pendiente', fuente: null },
+    enlaces: {
+      pau: { url: 'https://web.unican.es/admision/acceso-a-estudios-de-grado/pruebas-de-acceso-a-la-universidad', texto: 'Prueba de Acceso a la Universidad (Universidad de Cantabria)' },
+      examenes: { url: 'https://web.unican.es/admision/acceso-a-estudios-de-grado/pruebas-de-acceso-a-la-universidad', texto: 'Exámenes y criterios de corrección de 2026, en la página de la PAU (Universidad de Cantabria)' },
+      modelos: [{ url: 'https://web.unican.es/admision/Documents/Documentos%20EBAU/CriteriosCorrecci%c3%b3n_junio_2026.pdf', texto: 'Exámenes y criterios de corrección, junio 2026 (PDF)' }, { url: 'https://web.unican.es/admision/Documents/Documentos%20EBAU/CriteriosCorrecci%c3%b3n_julio_2026.pdf', texto: 'Exámenes y criterios de corrección, julio 2026 (PDF)' }],
+      ponderaciones: { url: 'https://web.unican.es/admision/Documents/Acceso/Estudios%20de%20Grado%20y%20Ponderaciones%202026-27.pdf', texto: 'Estudios de grado y parámetros de ponderación (Universidad de Cantabria)' },
+      notasCorte: { url: 'https://web.unican.es/admision/procedimiento-de-ingreso-en-estudios-de-grado/admision', texto: 'Notas de corte 2026/27 (Universidad de Cantabria)' },
+    },
+    fechas2027: { ordinaria: '1 al 3 de junio', extraordinaria: '29 de junio al 1 de julio', estado: 'oficial', fuente: { url: 'https://web.unican.es/admision/acceso-a-estudios-de-grado/pruebas-de-acceso-a-la-universidad', texto: 'Calendario de la PAU 2027, Universidad de Cantabria' } },
     revisado: '2026-12-05',
   },
   {

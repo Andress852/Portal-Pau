@@ -1,0 +1,870 @@
+{
+ "comunidad": "cantabria",
+ "ponderaciones": {
+  "curso": "2026-27 y siguientes",
+  "orientativas": false,
+  "fuente": {
+   "url": "https://web.unican.es/admision/Documents/Acceso/Estudios%20de%20Grado%20y%20Ponderaciones%202026-27.pdf",
+   "texto": "Estudios de Grado ofertados y parámetros de ponderación (Universidad de Cantabria, a partir de 2026-27)"
+  },
+  "revisado": "2026-12-05"
+ },
+ "notasCorte": {
+  "anio": 2026,
+  "convocatoria": "cupo general, convocatoria de junio (nota del último admitido)",
+  "fuente": {
+   "url": "https://web.unican.es/admision/procedimiento-de-ingreso-en-estudios-de-grado/admision",
+   "texto": "Notas de corte 2026/27, Universidad de Cantabria"
+  },
+  "revisado": "2026-12-05"
+ },
+ "grados": [
+  {
+   "id": "doble-grado-fisica-y-matematicas",
+   "grado": "Doble grado: Física y Matemáticas",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 12.408,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-ingenieria-civil-y-en-gestion-de-proyectos-internacionales",
+   "grado": "Doble grado: Ingeniería Civil y en Gestión de Proyectos Internacionales de Ingeniería Civil",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.525,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "medicina",
+   "grado": "Medicina",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 12.328,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "ciencias-biomedicas",
+   "grado": "Ciencias Biomédicas",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 12.004,
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "enfermeria",
+   "grado": "Enfermería",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.38,
+   "ponderaciones": {
+    "Química": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-administracion-y-direccion-de-empresas-y-economia",
+   "grado": "Doble grado: Administración y Dirección de Empresas y Economía",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.653,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-magisterio-en-educacion-infantil-y-en-educacion-primaria",
+   "grado": "Doble grado: Magisterio en Educación Infantil y en Educación Primaria",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 11.17,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Historia de la Música y de la Danza": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-civil-itinerario-bilingue",
+   "grado": "Ingeniería Civil (Itinerario Bilingüe)",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.392,
+   "notaCorteNota": "Sus plazas están incluidas en las del grado sin itinerario bilingüe",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-derecho-y-administracion-y-direccion-de-empresas",
+   "grado": "Doble grado: Derecho y Administración y Dirección de Empresas",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.03,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "fisica",
+   "grado": "Física",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.97,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Dibujo Técnico II": 0.1
+   }
+  },
+  {
+   "id": "doble-grado-administracion-y-direccion-de-empresas-y-relaciones-labora",
+   "grado": "Doble grado: Administración y Dirección de Empresas y Relaciones Laborales",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.31,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "magisterio-en-educacion-primaria",
+   "grado": "Magisterio en Educación Primaria",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.55,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Historia de la Música y de la Danza": 0.1
+   }
+  },
+  {
+   "id": "matematicas",
+   "grado": "Matemáticas",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 10.36,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "magisterio-en-educacion-infantil",
+   "grado": "Magisterio en Educación Infantil",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.395,
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Historia de la Música y de la Danza": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-informatica",
+   "grado": "Ingeniería Informática",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.095,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-en-tecnologias-industriales",
+   "grado": "Ingeniería en Tecnologías Industriales",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.759,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   }
+  },
+  {
+   "id": "economia-itinerario-bilingue",
+   "grado": "Economía (Itinerario Bilingüe)",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.664,
+   "notaCorteNota": "Sus plazas están incluidas en las del grado sin itinerario bilingüe",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "derecho",
+   "grado": "Derecho",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 8.078,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-de-tecnologias-de-telecomunicacion",
+   "grado": "Ingeniería de Tecnologías de Telecomunicación",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.483,
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-civil",
+   "grado": "Ingeniería Civil",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.583,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "fisioterapia",
+   "grado": "Fisioterapia",
+   "universidad": "Universidad de Cantabria",
+   "centro": "Centro adscrito privado",
+   "rama": null,
+   "notaCorte": 6.89,
+   "notaCorteNota": "Centro adscrito privado: además de la matrícula se paga la cuota del centro",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "ingenieria-quimica",
+   "grado": "Ingeniería Química",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 7.975,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-electronica-industrial-y-automatica",
+   "grado": "Ingeniería Electrónica Industrial y Automática",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.437,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   }
+  },
+  {
+   "id": "inteligencia-de-negocios-y-analitica-de-datos",
+   "grado": "Inteligencia de Negocios y Analítica de Datos",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 9.504,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Geografía": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-mecanica",
+   "grado": "Ingeniería Mecánica",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.426,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   }
+  },
+  {
+   "id": "administracion-y-direccion-de-empresas",
+   "grado": "Administración y Dirección de Empresas",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.026,
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "economia",
+   "grado": "Economía",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en junio (luego también hubo plazas en julio o septiembre)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "geografia-y-ordenacion-del-territorio",
+   "grado": "Geografía y Ordenación del Territorio",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en junio (luego también hubo plazas en julio o septiembre)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "gestion-de-proyectos-internacionales-de-ingenieria-civil",
+   "grado": "Gestión de Proyectos Internacionales de Ingeniería Civil",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en junio (luego también hubo plazas en julio o septiembre)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Lengua Extranjera II": 0.1
+   }
+  },
+  {
+   "id": "historia",
+   "grado": "Historia",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en junio (luego también hubo plazas en julio o septiembre)",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-de-los-recursos-mineros",
+   "grado": "Ingeniería de los Recursos Mineros",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en junio (luego también hubo plazas en julio o septiembre)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-de-los-recursos-energeticos",
+   "grado": "Ingeniería de los Recursos Energéticos",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en junio (luego también hubo plazas en julio o septiembre)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-electrica",
+   "grado": "Ingeniería Eléctrica",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en junio (luego también hubo plazas en julio o septiembre)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   }
+  },
+  {
+   "id": "logopedia",
+   "grado": "Logopedia",
+   "universidad": "Universidad de Cantabria",
+   "centro": "Centro adscrito privado",
+   "rama": null,
+   "notaCorte": 5.329,
+   "notaCorteNota": "Centro adscrito privado: además de la matrícula se paga la cuota del centro",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   }
+  },
+  {
+   "id": "estudios-hispanicos",
+   "grado": "Estudios Hispánicos",
+   "universidad": "Universidad de Cantabria",
+   "centro": "Centro adscrito privado",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en junio (luego también hubo plazas en julio o septiembre). Centro adscrito privado: además de la matrícula se paga la cuota del centro",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   }
+  },
+  {
+   "id": "gestion-hotelera-y-turistica",
+   "grado": "Gestión Hotelera y Turística",
+   "universidad": "Universidad de Cantabria",
+   "centro": "Centro adscrito privado",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en junio (luego también hubo plazas en julio o septiembre). Centro adscrito privado: además de la matrícula se paga la cuota del centro",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia del Arte": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Física": 0.1,
+    "Latín II": 0.1,
+    "Química": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-marina",
+   "grado": "Ingeniería Marina",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en junio (luego también hubo plazas en julio o septiembre)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-maritima-y-arquitectura-naval",
+   "grado": "Ingeniería Marítima y Arquitectura Naval",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 6.15,
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   }
+  },
+  {
+   "id": "ingenieria-nautica-y-transporte-maritimo",
+   "grado": "Ingeniería Náutica y Transporte Marítimo",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en junio (luego también hubo plazas en julio o septiembre)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   }
+  },
+  {
+   "id": "relaciones-laborales",
+   "grado": "Relaciones Laborales",
+   "universidad": "Universidad de Cantabria",
+   "centro": null,
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Entraron todos los que lo pidieron en junio (luego también hubo plazas en julio o septiembre)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1,
+    "Química": 0.1
+   }
+  }
+ ]
+}
