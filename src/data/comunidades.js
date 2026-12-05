@@ -138,7 +138,12 @@ export const COMUNIDADES = [
   },
   {
     id: 'la-rioja', nombre: 'La Rioja', distrito: 'Universidad de La Rioja', lenguaCooficial: null,
-    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    enlaces: {
+      pau: { url: 'https://www.unirioja.es/administracion-y-servicios/oficina-del-estudiante/pau/', texto: 'PAU (Universidad de La Rioja)' },
+      examenes: { url: 'https://www.unirioja.es/administracion-y-servicios/oficina-de-estudiantes/pau/examenes-y-criterios/', texto: 'Exámenes y criterios (Universidad de La Rioja)' },
+      ponderaciones: { url: 'https://unirioja.sharepoint.com/sites/academica_publico/OE/Grado/Parametros_ponderacion_2026-27.pdf', texto: 'Parámetros de ponderación a partir de 2026-27 (Universidad de La Rioja)' },
+      notasCorte: { url: 'https://www.unirioja.es/administracion-y-servicios/oficina-de-estudiantes/calculo-de-la-nota-de-admision/', texto: 'Cálculo de la nota de admisión y notas de corte 2026-27 (Universidad de La Rioja)' },
+    },
     fechas2027: { ordinaria: null, extraordinaria: null, estado: 'pendiente', fuente: null },
     revisado: '2026-12-05',
   },
