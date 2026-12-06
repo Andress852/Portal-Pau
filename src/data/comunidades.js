@@ -80,9 +80,15 @@ export const COMUNIDADES = [
   },
   {
     id: 'castilla-la-mancha', nombre: 'Castilla-La Mancha', distrito: 'Universidad de Castilla-La Mancha (y Universidad de Alcalá en Guadalajara)', lenguaCooficial: null,
-    enlaces: { pau: { url: 'https://educacion.castillalamancha.es/sites/default/files/2025-10/1.%20UNIV%20-%20FAQ%20curso%202025-26%20octubre%202026.pdf', texto: 'Preguntas frecuentes de la Consejería de Educación' }, examenes: null, ponderaciones: null, notasCorte: null },
+    enlaces: {
+      pau: { url: 'https://www.uclm.es/perfiles/preuniversitario/acceso/pau/informaciondelaprueba', texto: 'PAU: información de la prueba (UCLM)' },
+      examenes: { url: 'https://www.uclm.es/perfiles/preuniversitario/acceso/pau/modelosycriteriosdecorreccion/modelospropuestos', texto: 'Exámenes propuestos en convocatorias anteriores (UCLM)' },
+      ponderaciones: { url: 'https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es', texto: 'Parámetros de ponderación 2027-28 y 2028-29 (UCLM)' },
+      notasCorte: { url: 'https://www.uclm.es/perfiles/preuniversitario/acceso/preinscripcion/ponderacionesynotascorte', texto: 'Ponderaciones y notas de corte (UCLM)' },
+    },
+    reglas: { nota: 'Los grados del campus de Guadalajara son de la Universidad de Alcalá: aparecen con las universidades de Madrid.' },
     fechas2027: { ordinaria: null, extraordinaria: null, estado: 'pendiente', fuente: null },
-    revisado: '2026-12-05',
+    revisado: '2026-12-06',
   },
   {
     id: 'castilla-y-leon', nombre: 'Castilla y León', distrito: '4 universidades públicas (Burgos, León, Salamanca, Valladolid)', lenguaCooficial: null,

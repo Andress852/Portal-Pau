@@ -1,0 +1,3049 @@
+{
+ "comunidad": "castilla-la-mancha",
+ "ponderaciones": {
+  "curso": "2027-28 y 2028-29",
+  "orientativas": false,
+  "fuente": {
+   "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+   "texto": "Parámetros de ponderación para la admisión 2027-28 y 2028-29 (UCLM, Consejo de Gobierno 7 jul. 2026)"
+  },
+  "revisado": "2026-12-06"
+ },
+ "notasCorte": {
+  "anio": 2026,
+  "convocatoria": "cupo general; datos recogidos por educaweb (la UCLM los publica solo en un panel interactivo)",
+  "fuente": {
+   "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+   "texto": "Notas de corte 2026 de la UCLM (educaweb, fuente no oficial)"
+  },
+  "revisado": "2026-12-06"
+ },
+ "fuentesExtra": [
+  {
+   "url": "https://www.uclm.es/perfiles/preuniversitario/acceso/preinscripcion/ponderacionesynotascorte",
+   "texto": "Ponderaciones y notas de corte (página oficial de la UCLM, con el panel de notas de corte)"
+  }
+ ],
+ "grados": [
+  {
+   "id": "uclm-medicina-ciudad-real",
+   "grado": "Medicina (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Medicina (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 12.948,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-medicina-albacete",
+   "grado": "Medicina (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Medicina (Albacete)",
+   "rama": null,
+   "notaCorte": 12.889,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-doble-grado-derecho-y-estudios-internacionales-toledo",
+   "grado": "Doble grado: Derecho y Estudios Internacionales (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Jurídicas y Sociales, Campus Toledo",
+   "rama": null,
+   "notaCorte": 11.968,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-aeroespacial-toledo",
+   "grado": "Ingeniería Aeroespacial (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela de Ingeniería Industrial y Aeroespacial de Toledo",
+   "rama": null,
+   "notaCorte": 11.937,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-doble-grado-administracion-y-direccion-de-empresas-y-estudios-internacionales-to",
+   "grado": "Doble grado: Administración y Dirección de Empresas y Estudios Internacionales (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Jurídicas y Sociales, Campus Toledo",
+   "rama": null,
+   "notaCorte": 11.675,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-enfermeria-albacete",
+   "grado": "Enfermería (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Enfermería (Albacete)",
+   "rama": null,
+   "notaCorte": 11.526,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-enfermeria-ciudad-real",
+   "grado": "Enfermería (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Enfermería (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 11.466,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-enfermeria-toledo",
+   "grado": "Enfermería (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Fisioterapia y Enfermería, Campus Toledo",
+   "rama": null,
+   "notaCorte": 11.253,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-enfermeria-cuenca",
+   "grado": "Enfermería (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Enfermería (Cuenca)",
+   "rama": null,
+   "notaCorte": 10.946,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-psicologia-albacete",
+   "grado": "Psicología (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Medicina (Albacete)",
+   "rama": null,
+   "notaCorte": 10.94,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Física": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-enfermeria-talavera-de-la-reina",
+   "grado": "Enfermería (Talavera de la Reina)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias de la Salud Talavera de la Reina",
+   "rama": null,
+   "notaCorte": 10.93,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-doble-grado-maestro-en-educacion-primaria-y-maestro-en-educacion-infantil-ciudad",
+   "grado": "Doble grado: Maestro en Educación Primaria y Maestro en Educación Infantil (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Educación (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 10.901,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-matematicas-ciudad-real",
+   "grado": "Matemáticas (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Técnica Superior de Ingeniería de Caminos, Canales y Puertos, Campus Ciudad Real",
+   "rama": null,
+   "notaCorte": 10.862,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-farmacia-albacete",
+   "grado": "Farmacia (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Farmacia (Albacete)",
+   "rama": null,
+   "notaCorte": 10.684,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-fisioterapia-toledo",
+   "grado": "Fisioterapia (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Fisioterapia y Enfermería, Campus Toledo",
+   "rama": null,
+   "notaCorte": 10.638,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-doble-grado-maestro-en-educacion-primaria-y-maestro-en-educacion-infantil-albace",
+   "grado": "Doble grado: Maestro en Educación Primaria y Maestro en Educación Infantil (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Educación (Albacete)",
+   "rama": null,
+   "notaCorte": 10.586,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-bioquimica-toledo",
+   "grado": "Bioquímica (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Ambientales y Bioquímica de Toledo",
+   "rama": null,
+   "notaCorte": 10.504,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-biotecnologia-albacete",
+   "grado": "Biotecnología (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Técnica Superior de Ingenieros Agrónomos y de Montes, Campus Albacete",
+   "rama": null,
+   "notaCorte": 10.387,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-fisica-toledo",
+   "grado": "Física (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Ambientales y Bioquímica de Toledo",
+   "rama": null,
+   "notaCorte": 10.063,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-fundamentos-de-arquitectura-toledo",
+   "grado": "Fundamentos de Arquitectura (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela de Arquitectura",
+   "rama": null,
+   "notaCorte": 9.766,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Dibujo Artístico II": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Diseño": 0.1,
+    "Geografía": 0.1,
+    "Historia del Arte": 0.1,
+    "Tecnología e Ingeniería II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-maestro-en-educacion-primaria-albacete",
+   "grado": "Maestro en Educación Primaria (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Educación (Albacete)",
+   "rama": null,
+   "notaCorte": 9.7,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ciencias-de-la-actividad-fisica-y-del-deporte-toledo",
+   "grado": "Ciencias de la Actividad Física y del Deporte (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias del Deporte de Toledo",
+   "rama": null,
+   "notaCorte": 9.614,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Análisis Musical II": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-mecanica-ciudad-real",
+   "grado": "Ingeniería Mecánica (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Técnica Superior de Ingeniería Industrial de Ciudad Real",
+   "rama": null,
+   "notaCorte": 9.6,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-electronica-industrial-y-automatica-toledo",
+   "grado": "Ingeniería Electrónica Industrial y Automática (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela de Ingeniería Industrial y Aeroespacial de Toledo",
+   "rama": null,
+   "notaCorte": 9.268,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-doble-grado-maestro-en-educacion-primaria-y-maestro-en-educacion-infantil-cuenca",
+   "grado": "Doble grado: Maestro en Educación Primaria y Maestro en Educación Infantil (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Educación (Cuenca)",
+   "rama": null,
+   "notaCorte": 9.214,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-maestro-en-educacion-primaria-toledo",
+   "grado": "Maestro en Educación Primaria (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Educación (Toledo)",
+   "rama": null,
+   "notaCorte": 9.136,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-mecanica-albacete",
+   "grado": "Ingeniería Mecánica (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Técnica Superior de Ingenieros Industriales de Albacete",
+   "rama": null,
+   "notaCorte": 9.104,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-maestro-en-educacion-primaria-ciudad-real",
+   "grado": "Maestro en Educación Primaria (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Educación (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 8.889,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-maestro-en-educacion-infantil-albacete",
+   "grado": "Maestro en Educación Infantil (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Educación (Albacete)",
+   "rama": null,
+   "notaCorte": 8.81,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-maestro-en-educacion-infantil-toledo",
+   "grado": "Maestro en Educación Infantil (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Educación (Toledo)",
+   "rama": null,
+   "notaCorte": 8.539,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-criminologia-albacete",
+   "grado": "Criminología (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Derecho (Albacete)",
+   "rama": null,
+   "notaCorte": 8.375,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-podologia-talavera-de-la-reina",
+   "grado": "Podología (Talavera de la Reina)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias de la Salud Talavera de la Reina",
+   "rama": null,
+   "notaCorte": 8.07,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-maestro-en-educacion-infantil-ciudad-real",
+   "grado": "Maestro en Educación Infantil (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Educación (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 8.0,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-doble-grado-derecho-y-administracion-y-direccion-de-empresas-toledo",
+   "grado": "Doble grado: Derecho y Administración y Dirección de Empresas (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Jurídicas y Sociales, Campus Toledo",
+   "rama": null,
+   "notaCorte": 7.833,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-maestro-en-educacion-primaria-cuenca",
+   "grado": "Maestro en Educación Primaria (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Educación (Cuenca)",
+   "rama": null,
+   "notaCorte": 7.62,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-maestro-en-educacion-infantil-cuenca",
+   "grado": "Maestro en Educación Infantil (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Educación (Cuenca)",
+   "rama": null,
+   "notaCorte": 7.586,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-terapia-ocupacional-talavera-de-la-reina",
+   "grado": "Terapia Ocupacional (Talavera de la Reina)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias de la Salud Talavera de la Reina",
+   "rama": null,
+   "notaCorte": 7.528,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-biomedica-cuenca",
+   "grado": "Ingeniería Biomédica (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Politécnica Superior, Campus Cuenca",
+   "rama": null,
+   "notaCorte": 7.5,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-electronica-industrial-y-automatica-ciudad-real",
+   "grado": "Ingeniería Electrónica Industrial y Automática (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Técnica Superior de Ingeniería Industrial de Ciudad Real",
+   "rama": null,
+   "notaCorte": 7.136,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-informatica-ciudad-real",
+   "grado": "Ingeniería Informática (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Superior de Informática, Campus Ciudad Real",
+   "rama": null,
+   "notaCorte": 6.92,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-electrica-toledo",
+   "grado": "Ingeniería Eléctrica (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela de Ingeniería Industrial y Aeroespacial de Toledo",
+   "rama": null,
+   "notaCorte": 6.88,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-estudios-internacionales-toledo",
+   "grado": "Estudios Internacionales (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Jurídicas y Sociales, Campus Toledo",
+   "rama": null,
+   "notaCorte": 6.503,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-logopedia-talavera-de-la-reina",
+   "grado": "Logopedia (Talavera de la Reina)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias de la Salud Talavera de la Reina",
+   "rama": null,
+   "notaCorte": 6.31,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-informatica-talavera-de-la-reina",
+   "grado": "Ingeniería Informática (Talavera de la Reina)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Sociales (Talavera de la Reina)",
+   "rama": null,
+   "notaCorte": 6.07,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-de-edificacion-cuenca",
+   "grado": "Ingeniería de Edificación (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Politécnica Superior, Campus Cuenca",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-electrica-albacete",
+   "grado": "Ingeniería Eléctrica (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Técnica Superior de Ingenieros Industriales de Albacete",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-electrica-ciudad-real",
+   "grado": "Ingeniería Eléctrica (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Técnica Superior de Ingeniería Industrial de Ciudad Real",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-informatica-albacete",
+   "grado": "Ingeniería Informática (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Superior de Ingeniería Informática de Albacete",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-geografia-desarrollo-territorial-y-sostenibilidad-ciudad-real",
+   "grado": "Geografía, Desarrollo Territorial y Sostenibilidad (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Letras (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-doble-grado-derecho-y-administracion-y-direccion-de-empresas-ciudad-real",
+   "grado": "Doble grado: Derecho y Administración y Dirección de Empresas (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Derecho y Ciencias Sociales (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-doble-grado-derecho-y-administracion-y-direccion-de-empresas-cuenca",
+   "grado": "Doble grado: Derecho y Administración y Dirección de Empresas (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Sociales (Cuenca)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-doble-grado-administracion-y-direccion-de-empresas-y-turismo-cuenca",
+   "grado": "Doble grado: Administración y Dirección de Empresas y Turismo (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Sociales (Cuenca)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-minera-y-energetica-almaden",
+   "grado": "Ingeniería Minera y Energética (Almadén)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela de Ingeniería Minera e Industrial de Almadén",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-lenguas-y-literaturas-modernas-frances-e-ingles-ciudad-real",
+   "grado": "Lenguas y Literaturas Modernas, Francés e Inglés (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Letras (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-educacion-social-cuenca",
+   "grado": "Educación Social (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias de la Educación y Humanidades de Cuenca",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-educacion-social-talavera-de-la-reina",
+   "grado": "Educación Social (Talavera de la Reina)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Sociales (Talavera de la Reina)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Análisis Musical II": 0.2,
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Coro y Técnica Vocal II": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-quimica-ciudad-real",
+   "grado": "Ingeniería Química (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias y Tecnologías Químicas, Campus Ciudad Real",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-agricola-y-agroalimentaria-ciudad-real",
+   "grado": "Ingeniería Agrícola y Agroalimentaria (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Técnica Superior de Ingenieros Agrónomos de Ciudad Real",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-agricola-y-agroalimentaria-albacete",
+   "grado": "Ingeniería Agrícola y Agroalimentaria (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Técnica Superior de Ingenieros Agrónomos y de Montes, Campus Albacete",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-forestal-y-del-medio-natural-albacete",
+   "grado": "Ingeniería Forestal y del Medio Natural (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Técnica Superior de Ingenieros Agrónomos y de Montes, Campus Albacete",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-relaciones-laborales-y-recursos-humanos-cuenca",
+   "grado": "Relaciones Laborales y Recursos Humanos (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Sociales (Cuenca)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Física": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-relaciones-laborales-y-desarrollo-de-recursos-humanos-albacete",
+   "grado": "Relaciones Laborales y Desarrollo de Recursos Humanos (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Relaciones Laborales y Recursos Humanos (Albacete)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Física": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-relaciones-laborales-y-recursos-humanos-ciudad-real",
+   "grado": "Relaciones Laborales y Recursos Humanos (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Derecho y Ciencias Sociales (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Física": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-espanol-lengua-y-literatura-ciudad-real",
+   "grado": "Español, Lengua y Literatura (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Letras (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-administracion-y-direccion-de-empresas-albacete",
+   "grado": "Administración y Dirección de Empresas (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Económicas y Empresariales (Albacete)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-administracion-y-direccion-de-empresas-toledo",
+   "grado": "Administración y Dirección de Empresas (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Jurídicas y Sociales, Campus Toledo",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-administracion-y-direccion-de-empresas-cuenca",
+   "grado": "Administración y Dirección de Empresas (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Sociales (Cuenca)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-administracion-y-direccion-de-empresas-talavera-de-la-reina",
+   "grado": "Administración y Dirección de Empresas (Talavera de la Reina)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Sociales (Talavera de la Reina)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-administracion-y-direccion-de-empresas-ciudad-real",
+   "grado": "Administración y Dirección de Empresas (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Derecho y Ciencias Sociales (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-estudios-ingleses-ciudad-real",
+   "grado": "Estudios Ingleses (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Letras (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-bellas-artes-cuenca",
+   "grado": "Bellas Artes (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Bellas Artes, Campus Cuenca",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Artístico II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ciencias-ambientales-toledo",
+   "grado": "Ciencias Ambientales (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Ambientales y Bioquímica de Toledo",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Dibujo Técnico II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ciencia-y-tecnologia-de-los-alimentos-ciudad-real",
+   "grado": "Ciencia y Tecnología de los Alimentos (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias y Tecnologías Químicas, Campus Ciudad Real",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-comunicacion-audiovisual-cuenca",
+   "grado": "Comunicación Audiovisual (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Comunicación (Cuenca)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-derecho-toledo",
+   "grado": "Derecho (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Jurídicas y Sociales, Campus Toledo",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Matemáticas II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-derecho-cuenca",
+   "grado": "Derecho (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Sociales (Cuenca)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Matemáticas II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-derecho-ciudad-real",
+   "grado": "Derecho (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Derecho y Ciencias Sociales (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Matemáticas II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-derecho-albacete",
+   "grado": "Derecho (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Derecho (Albacete)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Matemáticas II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-historia-ciudad-real",
+   "grado": "Historia (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Letras (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-historia-del-arte-ciudad-real",
+   "grado": "Historia del Arte (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Letras (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-humanidades-y-estudios-sociales-albacete",
+   "grado": "Humanidades y Estudios Sociales (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Humanidades, Campus Albacete",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Literatura Dramática": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-humanidades-y-patrimonio-toledo",
+   "grado": "Humanidades y Patrimonio (Toledo)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Humanidades de Toledo",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Literatura Dramática": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-periodismo-cuenca",
+   "grado": "Periodismo (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Comunicación (Cuenca)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-economia-albacete",
+   "grado": "Economía (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Económicas y Empresariales (Albacete)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Segunda Lengua Extranjera II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-quimica-ciudad-real",
+   "grado": "Química (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias y Tecnologías Químicas, Campus Ciudad Real",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-trabajo-social-talavera-de-la-reina",
+   "grado": "Trabajo Social (Talavera de la Reina)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Sociales (Talavera de la Reina)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Física": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-trabajo-social-cuenca",
+   "grado": "Trabajo Social (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Trabajo Social (Cuenca)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Física": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Segunda Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-turismo-cuenca",
+   "grado": "Turismo (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Sociales (Cuenca)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-electronica-industrial-y-automatica-albacete",
+   "grado": "Ingeniería Electrónica Industrial y Automática (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Técnica Superior de Ingenieros Industriales de Albacete",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-enologia-ciudad-real",
+   "grado": "Enología (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Técnica Superior de Ingenieros Agrónomos de Ciudad Real",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-en-tecnologias-de-la-telecomunicacion-cuenca",
+   "grado": "Ingeniería en Tecnologías de la Telecomunicación (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Politécnica Superior, Campus Cuenca",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-doble-grado-comunicacion-audiovisual-y-periodismo-cuenca",
+   "grado": "Doble grado: Comunicación Audiovisual y Periodismo (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Comunicación (Cuenca)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Ciencias Generales": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-doble-grado-economia-y-derecho-albacete",
+   "grado": "Doble grado: Economía y Derecho (Albacete)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias Económicas y Empresariales (Albacete)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-mecanica-almaden",
+   "grado": "Ingeniería Mecánica (Almadén)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela de Ingeniería Minera e Industrial de Almadén",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-electrica-almaden",
+   "grado": "Ingeniería Eléctrica (Almadén)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela de Ingeniería Minera e Industrial de Almadén",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-doble-grado-historia-y-historia-del-arte-ciudad-real",
+   "grado": "Doble grado: Historia y Historia del Arte (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Letras (Ciudad Real)",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-humanidades-historia-cultural-cuenca",
+   "grado": "Humanidades: Historia Cultural (Cuenca)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Facultad de Ciencias de la Educación y Humanidades de Cuenca",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Segunda Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Literatura Dramática": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  },
+  {
+   "id": "uclm-ingenieria-civil-y-territorial-ciudad-real",
+   "grado": "Ingeniería Civil y Territorial (Ciudad Real)",
+   "universidad": "Universidad de Castilla-La Mancha",
+   "centro": "Escuela Técnica Superior de Ingeniería de Caminos, Canales y Puertos, Campus Ciudad Real",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la UCLM (la UCLM solo lo publica en un panel interactivo)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Geología y Ciencias Ambientales": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11339",
+    "texto": "Notas de corte 2026, UCLM (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+    "texto": "Parámetros de ponderación UCLM, cursos 2027-28 y 2028-29"
+   }
+  }
+ ]
+}
