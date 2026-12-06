@@ -132,9 +132,15 @@ export const COMUNIDADES = [
   },
   {
     id: 'extremadura', nombre: 'Extremadura', distrito: 'Universidad de Extremadura', lenguaCooficial: null,
-    enlaces: { pau: null, examenes: null, ponderaciones: null, notasCorte: null },
+    enlaces: {
+      pau: { url: 'https://alumnado.unex.es/pau/pau/', texto: 'PAU en la Universidad de Extremadura' },
+      examenes: { url: 'https://www.unex.es/bachiller', texto: 'Modelos y exámenes de la PAU por materia (UEx)' },
+      ponderaciones: { url: 'https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf', texto: 'Tabla de ponderaciones 2026-27 y 2027-28 (UEx)' },
+      notasCorte: { url: 'https://alumnado.unex.es/preinscripcion/', texto: 'Preinscripción y notas de corte (UEx)' },
+    },
+    reglas: { nota: 'En la UEx también ponderan algunos exámenes obligatorios (Historia de España, Historia de la Filosofía, Lengua o Lengua Extranjera), según el grado.' },
     fechas2027: { ordinaria: null, extraordinaria: null, estado: 'pendiente', fuente: null },
-    revisado: '2026-12-05',
+    revisado: '2026-12-06',
   },
   {
     id: 'galicia', nombre: 'Galicia', distrito: 'CiUG (A Coruña, Santiago y Vigo)', lenguaCooficial: 'Lengua Gallega y Literatura II',

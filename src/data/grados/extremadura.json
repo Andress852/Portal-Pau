@@ -1,0 +1,2269 @@
+{
+ "comunidad": "extremadura",
+ "ponderaciones": {
+  "curso": "2026-27 y 2027-28",
+  "orientativas": false,
+  "fuente": {
+   "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+   "texto": "Tabla de ponderaciones para la admisión 2026-27 y 2027-28 (Universidad de Extremadura, Consejo de Gobierno 21 mayo 2026)"
+  },
+  "revisado": "2026-12-06"
+ },
+ "notasCorte": {
+  "anio": 2026,
+  "convocatoria": "cupo general; datos recogidos por educaweb (la web de la UEx no permite consultarlos de forma automática)",
+  "fuente": {
+   "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+   "texto": "Notas de corte 2026 de la UEx (educaweb, fuente no oficial)"
+  },
+  "revisado": "2026-12-06"
+ },
+ "fuentesExtra": [
+  {
+   "url": "https://alumnado.unex.es/preinscripcion/",
+   "texto": "Preinscripción y notas de corte oficiales (Universidad de Extremadura)"
+  }
+ ],
+ "grados": [
+  {
+   "id": "uex-medicina-badajoz",
+   "grado": "Medicina (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Medicina y Ciencias de la Salud",
+   "rama": null,
+   "notaCorte": 12.876,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-enfermeria-badajoz",
+   "grado": "Enfermería (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Medicina y Ciencias de la Salud",
+   "rama": null,
+   "notaCorte": 11.686,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-psicologia-badajoz",
+   "grado": "Psicología (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Educación y Psicología",
+   "rama": null,
+   "notaCorte": 11.678,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Latín II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-veterinaria-caceres",
+   "grado": "Veterinaria (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Veterinaria",
+   "rama": null,
+   "notaCorte": 11.525,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-enfermeria-caceres",
+   "grado": "Enfermería (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Enfermería y Terapia Ocupacional",
+   "rama": null,
+   "notaCorte": 11.17,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ciencias-de-la-actividad-fisica-y-del-deporte-caceres",
+   "grado": "Ciencias de la Actividad Física y del Deporte (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias del Deporte",
+   "rama": null,
+   "notaCorte": 11.128,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Análisis Musical II": 0.1,
+    "Griego II": 0.1,
+    "Historia de España": 0.1,
+    "Historia de la Filosofía": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-enfermeria-merida",
+   "grado": "Enfermería (Mérida)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Centro Universitario de Mérida",
+   "rama": null,
+   "notaCorte": 11.095,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-fisioterapia-badajoz",
+   "grado": "Fisioterapia (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Medicina y Ciencias de la Salud",
+   "rama": null,
+   "notaCorte": 11.078,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-matematicas-badajoz",
+   "grado": "Matemáticas (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias",
+   "rama": null,
+   "notaCorte": 10.95,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-biotecnologia-badajoz",
+   "grado": "Biotecnología (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias",
+   "rama": null,
+   "notaCorte": 10.865,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-enfermeria-plasencia",
+   "grado": "Enfermería (Plasencia)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Centro Universitario de Plasencia",
+   "rama": null,
+   "notaCorte": 10.8,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-criminologia-caceres",
+   "grado": "Criminología (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Derecho",
+   "rama": null,
+   "notaCorte": 10.775,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-doble-grado-criminologia-y-derecho-caceres",
+   "grado": "Doble grado: Criminología y Derecho (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Derecho",
+   "rama": null,
+   "notaCorte": 10.336,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-bioquimica-caceres",
+   "grado": "Bioquímica (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Veterinaria",
+   "rama": null,
+   "notaCorte": 10.228,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-de-tecnologias-industriales-badajoz",
+   "grado": "Ingeniería de Tecnologías Industriales (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Escuela de Ingenierías Industriales",
+   "rama": null,
+   "notaCorte": 10.15,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-mecanica-badajoz",
+   "grado": "Ingeniería Mecánica (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Escuela de Ingenierías Industriales",
+   "rama": null,
+   "notaCorte": 10.077,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-terapia-ocupacional-caceres",
+   "grado": "Terapia Ocupacional (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Enfermería y Terapia Ocupacional",
+   "rama": null,
+   "notaCorte": 9.28,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-derecho-caceres",
+   "grado": "Derecho (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Derecho",
+   "rama": null,
+   "notaCorte": 8.989,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Matemáticas II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-doble-grado-administracion-y-direccion-de-empresas-y-economia-badajoz",
+   "grado": "Doble grado: Administración y Dirección de Empresas y Economía (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias Económicas y Empresariales",
+   "rama": null,
+   "notaCorte": 8.989,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-fisica-badajoz",
+   "grado": "Física (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias",
+   "rama": null,
+   "notaCorte": 8.109,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-podologia-plasencia",
+   "grado": "Podología (Plasencia)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Centro Universitario de Plasencia",
+   "rama": null,
+   "notaCorte": 7.947,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Química": 0.2,
+    "Física": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Matemáticas II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-educacion-primaria-caceres",
+   "grado": "Educación Primaria (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Formación del Profesorado de Cáceres",
+   "rama": null,
+   "notaCorte": 7.94,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Análisis Musical II": 0.1,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Coro y Técnica Vocal II": 0.1,
+    "Dibujo Artístico II": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1,
+    "Tecnología e Ingeniería II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-quimica-badajoz",
+   "grado": "Química (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias",
+   "rama": null,
+   "notaCorte": 7.9,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-educacion-primaria-badajoz",
+   "grado": "Educación Primaria (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Educación y Psicología",
+   "rama": null,
+   "notaCorte": 7.889,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Análisis Musical II": 0.1,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Coro y Técnica Vocal II": 0.1,
+    "Dibujo Artístico II": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1,
+    "Tecnología e Ingeniería II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-educacion-infantil-badajoz",
+   "grado": "Educación Infantil (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Educación y Psicología",
+   "rama": null,
+   "notaCorte": 7.06,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Análisis Musical II": 0.1,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Coro y Técnica Vocal II": 0.1,
+    "Dibujo Artístico II": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1,
+    "Tecnología e Ingeniería II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-biologia-badajoz",
+   "grado": "Biología (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias",
+   "rama": null,
+   "notaCorte": 6.917,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-informatica-caceres",
+   "grado": "Ingeniería Informática (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Escuela Politécnica",
+   "rama": null,
+   "notaCorte": 6.336,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-educacion-social-caceres",
+   "grado": "Educación Social (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Formación del Profesorado de Cáceres",
+   "rama": null,
+   "notaCorte": 6.13,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Análisis Musical II": 0.1,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Coro y Técnica Vocal II": 0.1,
+    "Dibujo Artístico II": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Latín II": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1,
+    "Tecnología e Ingeniería II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-doble-grado-derecho-y-administracion-y-direccion-de-empresas-caceres",
+   "grado": "Doble grado: Derecho y Administración y Dirección de Empresas (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Derecho",
+   "rama": null,
+   "notaCorte": 5.949,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-edificacion-caceres",
+   "grado": "Edificación (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Escuela Politécnica",
+   "rama": null,
+   "notaCorte": 5.82,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-doble-grado-periodismo-y-comunicacion-audiovisual-badajoz",
+   "grado": "Doble grado: Periodismo y Comunicación Audiovisual (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias de la Documentación y la Comunicación",
+   "rama": null,
+   "notaCorte": 5.8,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-estudios-ingleses-caceres",
+   "grado": "Estudios Ingleses (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": null,
+   "notaCorte": 5.522,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-informatica-merida",
+   "grado": "Ingeniería Informática (Mérida)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Centro Universitario de Mérida",
+   "rama": null,
+   "notaCorte": 5.449,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-administracion-y-direccion-de-empresas-badajoz",
+   "grado": "Administración y Dirección de Empresas (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias Económicas y Empresariales",
+   "rama": null,
+   "notaCorte": 5.22,
+   "notaCorteNota": "Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-administracion-y-direccion-de-empresas-plasencia",
+   "grado": "Administración y Dirección de Empresas (Plasencia)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Centro Universitario de Plasencia",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-administracion-y-direccion-de-empresas-caceres",
+   "grado": "Administración y Dirección de Empresas (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Empresa, Finanzas y Turismo",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ciencias-ambientales-badajoz",
+   "grado": "Ciencias Ambientales (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Lengua Castellana y Literatura II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ciencia-y-tecnologia-de-los-alimentos-badajoz",
+   "grado": "Ciencia y Tecnología de los Alimentos (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Escuela de Ingenierías Agrarias",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Ciencias Generales": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Tecnología e Ingeniería II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-comunicacion-audiovisual-badajoz",
+   "grado": "Comunicación Audiovisual (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias de la Documentación y la Comunicación",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Técnicas de Expresión Gráfico-Plástica": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-periodismo-badajoz",
+   "grado": "Periodismo (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias de la Documentación y la Comunicación",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Diseño": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-educacion-infantil-caceres",
+   "grado": "Educación Infantil (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Formación del Profesorado de Cáceres",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Análisis Musical II": 0.1,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Coro y Técnica Vocal II": 0.1,
+    "Dibujo Artístico II": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1,
+    "Tecnología e Ingeniería II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-economia-badajoz",
+   "grado": "Economía (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias Económicas y Empresariales",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-turismo-caceres",
+   "grado": "Turismo (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Empresa, Finanzas y Turismo",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-electronica-y-automatica-badajoz",
+   "grado": "Ingeniería Electrónica y Automática (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Escuela de Ingenierías Industriales",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-finanzas-y-contabilidad-caceres",
+   "grado": "Finanzas y Contabilidad (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Empresa, Finanzas y Turismo",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Biología": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-educacion-primaria-bilingue-ingles-caceres",
+   "grado": "Educación Primaria (bilingüe inglés) (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Formación del Profesorado de Cáceres",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Ciencias Generales": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Análisis Musical II": 0.1,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Coro y Técnica Vocal II": 0.1,
+    "Dibujo Artístico II": 0.1,
+    "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Física": 0.1,
+    "Geografía": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia de la Música y de la Danza": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1,
+    "Química": 0.1,
+    "Tecnología e Ingeniería II": 0.1,
+    "Técnicas de Expresión Gráfico-Plástica": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-electrica-badajoz",
+   "grado": "Ingeniería Eléctrica (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Escuela de Ingenierías Industriales",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-en-diseno-industrial-y-desarrollo-del-producto-merida",
+   "grado": "Ingeniería en Diseño Industrial y Desarrollo del Producto (Mérida)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Centro Universitario de Mérida",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Diseño": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-civil-caceres",
+   "grado": "Ingeniería Civil (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Escuela Politécnica",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-administracion-y-gestion-publica-caceres",
+   "grado": "Administración y Gestión Pública (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Derecho",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Biología": 0.1,
+    "Física": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-historia-del-arte-y-patrimonio-historico-artistico-caceres",
+   "grado": "Historia del Arte y Patrimonio Histórico-Artístico (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Diseño": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia de la Música y de la Danza": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Movimientos Culturales y Artísticos": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-documentacion-y-gestion-de-la-informacion-digital-badajoz",
+   "grado": "Documentación y Gestión de la Información Digital (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias de la Documentación y la Comunicación",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Ciencias Generales": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Física": 0.1,
+    "Historia del Arte": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Matemáticas II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-de-tecnologias-de-telecomunicacion-merida",
+   "grado": "Ingeniería de Tecnologías de Telecomunicación (Mérida)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Centro Universitario de Mérida",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-de-tecnologias-de-telecomunicacion-caceres",
+   "grado": "Ingeniería de Tecnologías de Telecomunicación (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Escuela Politécnica",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-estadistica-badajoz",
+   "grado": "Estadística (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-geografia-y-ordenacion-del-territorio-caceres",
+   "grado": "Geografía y Ordenación del Territorio (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Artes Escénicas II": 0.1,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Fundamentos Artísticos": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-enologia-badajoz",
+   "grado": "Enología (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Ciencias Generales": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-filologia-clasica-caceres",
+   "grado": "Filología Clásica (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-forestal-y-del-medio-natural-plasencia",
+   "grado": "Ingeniería Forestal y del Medio Natural (Plasencia)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Centro Universitario de Plasencia",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-relaciones-laborales-y-recursos-humanos-badajoz",
+   "grado": "Relaciones Laborales y Recursos Humanos (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias Económicas y Empresariales",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Física": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-filologia-hispanica-caceres",
+   "grado": "Filología Hispánica (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Literatura Dramática": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-quimica-industrial-badajoz",
+   "grado": "Ingeniería Química Industrial (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Ciencias Generales": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geología y Ciencias Ambientales": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-lenguas-y-literaturas-modernas-frances-caceres",
+   "grado": "Lenguas y Literaturas Modernas - Francés (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-de-las-industrias-agrarias-y-alimentarias-badajoz",
+   "grado": "Ingeniería de las Industrias Agrarias y Alimentarias (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Escuela de Ingenierías Agrarias",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-lenguas-y-literaturas-modernas-portugues-caceres",
+   "grado": "Lenguas y Literaturas Modernas, Portugués (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Literatura Dramática": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-hortofruticola-y-jardineria-badajoz",
+   "grado": "Ingeniería Hortofrutícola y Jardinería (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Escuela de Ingenierías Agrarias",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-historia-y-patrimonio-historico-caceres",
+   "grado": "Historia y Patrimonio Histórico (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Filosofía y Letras",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Artes Escénicas II": 0.2,
+    "Fundamentos Artísticos": 0.2,
+    "Geografía": 0.2,
+    "Griego II": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Historia del Arte": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Movimientos Culturales y Artísticos": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-de-las-explotaciones-agropecuarias-badajoz",
+   "grado": "Ingeniería de las Explotaciones Agropecuarias (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Escuela de Ingenierías Agrarias",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Biología": 0.2,
+    "Dibujo Técnico II": 0.2,
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Ciencias Generales": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-ingenieria-en-geoinformacion-y-geomatica-merida",
+   "grado": "Ingeniería en Geoinformación y Geomática (Mérida)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Centro Universitario de Mérida",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Física": 0.2,
+    "Geología y Ciencias Ambientales": 0.2,
+    "Matemáticas II": 0.2,
+    "Química": 0.2,
+    "Tecnología e Ingeniería II": 0.2,
+    "Biología": 0.1,
+    "Dibujo Técnico II": 0.1,
+    "Diseño": 0.1,
+    "Empresa y Diseño de Modelos de Negocio": 0.1,
+    "Geografía": 0.1,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-doble-grado-administracion-y-direccion-de-empresas-y-derecho-badajoz",
+   "grado": "Doble grado: Administración y Dirección de Empresas y Derecho (Badajoz)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Ciencias Económicas y Empresariales",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Latín II": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Lengua Extranjera II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  },
+  {
+   "id": "uex-doble-grado-administracion-y-direccion-de-empresas-y-turismo-caceres",
+   "grado": "Doble grado: Administración y Dirección de Empresas y Turismo (Cáceres)",
+   "universidad": "Universidad de Extremadura",
+   "centro": "Facultad de Empresa, Finanzas y Turismo",
+   "rama": null,
+   "notaCorte": 5.0,
+   "notaCorteNota": "Quedaron plazas libres: entraron todos los que lo pidieron. Dato recogido por educaweb a partir de la Universidad de Extremadura (fuente no oficial)",
+   "ponderaciones": {
+    "Empresa y Diseño de Modelos de Negocio": 0.2,
+    "Física": 0.2,
+    "Geografía": 0.2,
+    "Historia de España": 0.2,
+    "Historia de la Filosofía": 0.2,
+    "Lengua Castellana y Literatura II": 0.2,
+    "Matemáticas Aplicadas a las Ciencias Sociales II": 0.2,
+    "Matemáticas II": 0.2,
+    "Biología": 0.1,
+    "Geología y Ciencias Ambientales": 0.1,
+    "Griego II": 0.1,
+    "Historia del Arte": 0.1,
+    "Latín II": 0.1,
+    "Lengua Extranjera II": 0.1,
+    "Química": 0.1
+   },
+   "fuenteNotaCorte": {
+    "url": "https://www.educaweb.com/notas-corte/grados/?c=11342",
+    "texto": "Notas de corte 2026, UEx (recopiladas por educaweb; fuente no oficial)"
+   },
+   "fuentePonderaciones": {
+    "url": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+    "texto": "Tabla de ponderaciones UEx para la admisión 2026-27 y 2027-28 (Consejo de Gobierno 21 mayo 2026)"
+   }
+  }
+ ]
+}
