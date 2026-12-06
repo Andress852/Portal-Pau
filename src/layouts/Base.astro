@@ -1,4 +1,5 @@
 ---
+import '@fontsource-variable/nunito';
 import '../styles/global.css';
 import { SITIO } from '../config.js';
 interface Props { titulo: string; descripcion?: string; estrecho?: boolean }
@@ -30,13 +31,14 @@ const canonical = new URL(ruta, Astro.site);
 <body>
   <header class="cabecera">
     <div class="contenedor">
-      <a class="marca" href="/">PAU <span>con calma</span></a>
+      <a class="marca" href="/"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="15" r="7" fill="#ff9f5a"/><path d="M2 22c4-4 8-4 12 0s8 4 12 0v6H2z" fill="#1f7a74"/></svg><span style="color:var(--texto)">PAU</span> <span>con calma</span></a>
       <nav class="menu" aria-label="Principal">
         {menu.map(([href, texto]) => <a href={href} aria-current={ruta.startsWith(href) ? 'page' : undefined}>{texto}</a>)}
       </nav>
     </div>
   </header>
   <main>
+    <slot name="banda" />
     <div class:list={['contenedor', { estrecho }]}>
       <slot />
     </div>

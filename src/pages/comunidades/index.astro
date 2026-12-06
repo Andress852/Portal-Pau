@@ -5,7 +5,7 @@ import { COMUNIDADES } from '../../data/comunidades.js';
 <Base titulo="La PAU en cada comunidad" descripcion="Ponderaciones, notas de corte, exámenes y fechas de la PAU 2027 en las 17 comunidades autónomas.">
   <h1>La PAU en cada comunidad</h1>
   <p>La nota de acceso vale en toda España, pero cada comunidad tiene sus ponderaciones, sus fechas y sus exámenes. Cuando pidas plaza en otra comunidad, cuentan las ponderaciones de la universidad a la que vas.</p>
-  <div class="rejilla">
+  <div class="rejilla comunidades">
     {COMUNIDADES.map((c) => <a class="tarjeta" href={`/comunidades/${c.id}/`}><strong>{c.nombre}</strong><br /><span class="ayuda">{c.distrito}</span></a>)}
   </div>
 </Base>

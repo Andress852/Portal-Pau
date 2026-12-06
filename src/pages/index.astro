@@ -4,26 +4,46 @@ import { COMUNIDADES } from '../data/comunidades.js';
 import { SITIO } from '../config.js';
 ---
 <Base titulo={SITIO.nombre}>
-  <section class="portada">
-    <h1>La PAU, con calma.</h1>
-    <p class="lead">Calcula tu nota sin agobios, mira qué necesitas para la carrera que te gusta, practica con exámenes de otros años y resuelve las dudas típicas. Gratis y sin registrarte.</p>
-    <p><a class="boton" href="/calculadora/">¿Qué nota esperas sacar?</a> &nbsp; <a class="boton secundario" href="/como-funciona/">Cómo funciona la nota</a></p>
+  <section class="amanecer" slot="banda">
+    <div class="contenedor">
+      <div>
+        <h1>La PAU, <span>con calma.</span></h1>
+        <p class="lead">Calcula tu nota sin agobios, mira qué necesitas para la carrera que te gusta, practica con exámenes de otros años y resuelve las dudas típicas. Gratis y sin registrarte.</p>
+        <p style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px"><a class="boton" href="/calculadora/">¿Qué nota esperas sacar?</a><a class="boton secundario" href="/como-funciona/">Cómo funciona la nota</a></p>
+      </div>
+      <div class="dibujo">
+        <svg viewBox="0 0 400 260" role="img" aria-label="Amanecer tranquilo sobre unas colinas">
+          <defs>
+            <radialGradient id="g-sol" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#ffd29e"/><stop offset="1" stop-color="#ff9f5a"/></radialGradient>
+            <linearGradient id="g-c1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd0c3"/><stop offset="1" stop-color="#5fb3a6"/></linearGradient>
+            <linearGradient id="g-c2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8f87"/><stop offset="1" stop-color="#1f7a74"/></linearGradient>
+          </defs>
+          <circle cx="200" cy="130" r="120" fill="#fff" opacity=".45"/>
+          <g class="sol"><circle cx="232" cy="118" r="52" fill="url(#g-sol)"/><circle cx="232" cy="118" r="70" fill="#ffb873" opacity=".18"/></g>
+          <g fill="#fff" opacity=".9"><ellipse cx="96" cy="72" rx="34" ry="12"/><ellipse cx="118" cy="64" rx="22" ry="14"/><ellipse cx="318" cy="52" rx="28" ry="9"/><ellipse cx="336" cy="46" rx="16" ry="10"/></g>
+          <path d="M0 180 C70 140 140 150 210 172 S330 150 400 160 V260 H0 Z" fill="#b8a9ef" opacity=".55"/>
+          <path d="M0 200 C80 168 150 176 230 196 S340 182 400 190 V260 H0 Z" fill="url(#g-c1)"/>
+          <path d="M0 226 C90 204 170 210 250 226 S350 214 400 220 V260 H0 Z" fill="url(#g-c2)"/>
+          <path d="M150 260 C178 236 214 226 262 222" stroke="#fff3e6" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"/>
+        </svg>
+      </div>
+    </div>
   </section>
 
-  <div class="rejilla">
-    <a class="tarjeta" href="/calculadora/"><h3>Calculadora</h3><p>Con tres escenarios (si sale regular, como esperas o muy bien) y el cálculo al revés: qué necesitas para entrar.</p></a>
-    <a class="tarjeta" href="/como-funciona/"><h3>Las ponderaciones, explicadas</h3><p>Qué es eso del 0,1 y el 0,2, por qué hay notas de corte de 13 y qué asignaturas te suben más.</p></a>
-    <a class="tarjeta" href="/examenes/"><h3>Exámenes de otros años</h3><p>Los oficiales de tu comunidad, ordenados, con los modelos de 2027.</p></a>
-    <a class="tarjeta" href="/preguntas-frecuentes/"><h3>Dudas típicas</h3><p>¿Filosofía o Historia? ¿Cuántas asignaturas me presento? ¿Qué pasa si suspendo una?</p></a>
+  <div class="rejilla color" style="margin-top:24px">
+    <a class="tarjeta" href="/calculadora/"><div class="icono"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1f7a74" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h1M14 12h1M9 16h1M14 16h1"/></svg></div><h3>Calculadora</h3><p>Con tres escenarios (si sale regular, como esperas o muy bien) y el cálculo al revés: qué necesitas para entrar.</p></a>
+    <a class="tarjeta" href="/como-funciona/"><div class="icono"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c76a24" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Las ponderaciones, explicadas</h3><p>Qué es eso del 0,1 y el 0,2, por qué hay notas de corte de 13 y qué asignaturas te suben más.</p></a>
+    <a class="tarjeta" href="/examenes/"><div class="icono"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2b86b8" stroke-width="2" stroke-linecap="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></div><h3>Exámenes de otros años</h3><p>Los oficiales de tu comunidad, ordenados, con los modelos de 2027.</p></a>
+    <a class="tarjeta" href="/preguntas-frecuentes/"><div class="icono"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7a62d6" stroke-width="2" stroke-linecap="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M10 9.5a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6 1M12 14h.01"/></svg></div><h3>Dudas típicas</h3><p>¿Filosofía o Historia? ¿Cuántas asignaturas me presento? ¿Qué pasa si suspendo una?</p></a>
   </div>
 
   <h2>Elige tu comunidad</h2>
   <p>Cada comunidad tiene sus ponderaciones, sus fechas y sus exámenes. Si quieres estudiar fuera, elige la comunidad de la universidad.</p>
-  <div class="rejilla">
+  <div class="rejilla comunidades">
     {COMUNIDADES.map((c) => <a class="tarjeta" href={`/comunidades/${c.id}/`}><strong>{c.nombre}</strong><br /><span class="ayuda">{c.distrito}</span></a>)}
   </div>
 
-  <div class="tarjeta" style="margin-top:28px">
+  <div class="tarjeta tinte-lila" style="margin-top:28px">
     <h2>Una cosa antes de empezar</h2>
     <p>Calcular la nota una y otra vez no cambia el examen. Haz la cuenta una vez, mira qué opciones tienes (siempre hay más de una) y dedica el resto de la energía a estudiar y a descansar. <a href="/bienestar/">Algunas ideas para estas semanas</a>.</p>
   </div>
