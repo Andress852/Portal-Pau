@@ -6,9 +6,19 @@ import { writeFileSync } from 'node:fs';
 const out = process.argv[2] || 'salida';
 const KEY = '4fd34f85-ccfc-4ef0-9e3b-54281b86a8de', TENANT = 'c42cbae6-61f4-498c-9107-6a8cf5f01e56';
 const H = { 'X-PowerBI-ResourceKey': KEY, 'Content-Type': 'application/json;charset=UTF-8', 'User-Agent': 'Mozilla/5.0' };
-const r0 = await fetch(`https://api.powerbi.com/public/routing/cluster/${TENANT}`, { headers: H });
-const cl = await r0.json(); console.log('cluster', JSON.stringify(cl));
-const api = cl.FixedClusterUri.replace('-redirect', '-api').replace(/\/$/, '');
+let api = null;
+try {
+  const cl = await (await fetch(`https://api.powerbi.com/public/routing/cluster/${TENANT}`, { headers: H })).json();
+  api = cl.FixedClusterUri.replace('-redirect', '-api').replace(/\/$/, ''); console.log('cluster', api);
+} catch (e) { console.log('routing falla:', e.message); }
+const candidatos = [api, ...['west-europe', 'north-europe'].flatMap(r => 'abcdefghijklmnopq'.split('').map(l => `https://wabi-${r}-${l}-primary-api.analysis.windows.net`))].filter(Boolean);
+for (const c of candidatos) {
+  try {
+    const r = await fetch(`${c}/public/reports/${KEY}/modelsAndExploration?preferReadOnlySession=true`, { headers: H });
+    console.log(c, r.status);
+    if (r.ok) { api = c; break; }
+  } catch (e) { console.log(c, 'error', e.message); }
+}
 const me = await (await fetch(`${api}/public/reports/${KEY}/modelsAndExploration?preferReadOnlySession=true`, { headers: H })).json();
 writeFileSync(`${out}/modelo.json`, JSON.stringify(me, null, 1));
 const modelId = me.models[0].id, dsId = me.models[0].dbName, repId = me.exploration.report.objectId;
