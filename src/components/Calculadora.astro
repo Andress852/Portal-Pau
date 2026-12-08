@@ -34,6 +34,7 @@ const { comunidad = '' } = Astro.props;
 
     <div class="pestanas" role="tablist">
       <button role="tab" aria-selected="true" data-modo="esperas">¿Qué nota esperas sacar?</button>
+      <button role="tab" aria-selected="false" data-modo="llego">¿A qué carreras llego?</button>
       <button role="tab" aria-selected="false" data-modo="necesito">¿Qué necesito para entrar?</button>
       <button role="tab" aria-selected="false" data-modo="opciones">Mis opciones</button>
     </div>
@@ -93,6 +94,21 @@ const { comunidad = '' } = Astro.props;
     <div id="esperas-detalle"></div>
   </div>
 
+  <!-- Resultado: ¿a qué carreras llego? -->
+  <div class="tarjeta oculto" id="res-llego" aria-live="polite">
+    <h2>¿A qué carreras llegarías?</h2>
+    <div id="llego-resumen"><p>Elige arriba una comunidad.</p></div>
+    <div id="llego-filtros" class="oculto">
+      <div class="grupos-llego" role="group" aria-label="Qué carreras ver"></div>
+      <div class="chips" role="group" aria-label="Filtrar por área"></div>
+      <label for="llego-buscar" class="sr">Buscar grado o universidad</label>
+      <input type="search" id="llego-buscar" placeholder="Filtra por grado o universidad" autocomplete="off" />
+    </div>
+    <ul class="lista-llego" id="llego-lista"></ul>
+    <p style="text-align:center"><button type="button" class="boton secundario oculto" id="llego-mas">Ver más</button></p>
+    <p class="nota-fuente">Calculado con las ponderaciones de cada grado y las notas de corte del año pasado. Las notas de corte cambian cada año y suelen bajar con las listas de espera: tómalo como una orientación, no como una sentencia.</p>
+  </div>
+
   <!-- Resultado modo 2 -->
   <div class="tarjeta oculto" id="res-necesito" aria-live="polite">
     <h2>Qué necesitas para entrar</h2>
@@ -118,6 +134,38 @@ const { comunidad = '' } = Astro.props;
 <script>
   import { notaAcceso, escenarios, queNecesito, notaAdmision, margen, formato } from '../lib/nota.js';
   import { corto } from '../data/asignaturas.js';
+  import { AREAS } from '../lib/areas.js';
+
+  const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Anima un número de su valor anterior al nuevo (cuenta rápida, sin agobiar).
+  function animarCifras(cont) {
+    cont.querySelectorAll('[data-valor]').forEach((el) => {
+      const fin = Number(el.dataset.valor);
+      const ini = valoresPrevios.get(el.dataset.clave) ?? fin;
+      valoresPrevios.set(el.dataset.clave, fin);
+      if (sinMovimiento || ini === fin) { el.textContent = f(fin); return; }
+      const t0 = performance.now();
+      const paso = (t) => {
+        const k = Math.min(1, (t - t0) / 350);
+        const e = 1 - Math.pow(1 - k, 3);
+        el.textContent = f(ini + (fin - ini) * e);
+        if (k < 1) requestAnimationFrame(paso);
+      };
+      requestAnimationFrame(paso);
+    });
+  }
+  const valoresPrevios = new Map();
+
+  // Barra de 5 a 14 con tu nota y la nota de corte.
+  function pista(nota, corte, compacta = false) {
+    const pos = (x) => Math.max(0, Math.min(100, ((x - 5) / 9) * 100));
+    const llega = nota >= corte;
+    return `<div class="pista ${compacta ? 'compacta' : ''} ${llega ? 'llega' : ''}" role="img" aria-label="Tu nota ${f(nota)} frente a la nota de corte ${f(corte, 3)}">
+      <div class="pista-relleno" style="width:${pos(nota)}%"></div>
+      <div class="pista-corte" style="left:${pos(corte)}%">${compacta ? '' : `<span>Corte ${f(corte, 2)}</span>`}</div>
+      <div class="pista-tu" style="left:${pos(nota)}%">${compacta ? '' : `<span>Tú ${f(nota)}</span>`}</div>
+    </div>${compacta ? '' : '<div class="pista-escala"><span style="left:0">5</span><span style="left:55.6%">10</span><span style="left:100%">14</span></div>'}`;
+  }
 
   const raiz = document.querySelector('.calculadora');
   const $ = (s) => raiz.querySelector(s);
@@ -228,6 +276,8 @@ const { comunidad = '' } = Astro.props;
     raiz.querySelectorAll('.pestanas button').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
     $('#res-esperas').classList.toggle('oculto', modo !== 'esperas');
     $('#res-necesito').classList.toggle('oculto', modo !== 'necesito');
+    $('#res-llego').classList.toggle('oculto', modo !== 'llego');
+    $('#bloque-grado').classList.toggle('oculto', modo === 'llego');
     $('#res-opciones').classList.toggle('oculto', modo !== 'opciones');
     // En "qué necesito" no hacen falta las notas de los exámenes, solo la media.
     $('#examenes-acceso').classList.toggle('oculto', modo === 'necesito');
@@ -243,10 +293,11 @@ const { comunidad = '' } = Astro.props;
     const e = escenarios({ bachillerato: v.bach, examenesAcceso: v.acceso, materias: v.materias, ponderaciones: pond, reglas: reglas() });
     const tarjeta = (titulo, r, clase = '') => {
       const cifra = pond ? r.admision.nota : r.cau;
-      return `<div class="escenario ${clase}"><div class="titulo">${titulo}</div><div class="cifra">${f(cifra)}</div>
+      return `<div class="escenario ${clase}"><div class="titulo">${titulo}</div><div class="cifra" data-valor="${cifra}" data-clave="${clase || titulo}">${f(cifra)}</div>
         <div class="detalle">Acceso ${f(r.cau)}${pond ? ` + extra ${f(r.admision.extra)}` : ''}</div></div>`;
     };
     $('#escenarios').innerHTML = tarjeta('Si sale regular (−1)', e.regular) + tarjeta('Si sale como esperas', e.esperas, 'centro') + tarjeta('Si sale muy bien (+1)', e.muyBien);
+    animarCifras($('#escenarios'));
     const r = e.esperas;
     let html = '';
     if (!r.apruebaFase) html += `<p class="aviso">Para aprobar, la media de los exámenes obligatorios tiene que llegar a 4 (ahora: ${f(r.faseAcceso)}). Mira qué examen te cuesta menos subir.</p>`;
@@ -260,6 +311,7 @@ const { comunidad = '' } = Astro.props;
         const txt = m.diferencia >= 0
           ? `Con estas notas quedarías ${f(m.diferencia)} puntos por encima de la nota de corte de ${datos.notasCorte?.anio ?? 'el año pasado'} (${f(gradoSel.notaCorte, 3)}).`
           : `Te faltarían ${f(-m.diferencia)} puntos para la nota de corte de ${datos.notasCorte?.anio ?? 'el año pasado'} (${f(gradoSel.notaCorte, 3)}). Mira en "¿Qué necesito para entrar?" qué puede cambiarlo.`;
+        html += pista(r.admision.nota, gradoSel.notaCorte);
         html += `<p class="margen-${m.tipo}">${txt}</p>`;
         html += `<p class="nota-fuente">La nota de corte es la del último admitido en la convocatoria ordinaria del año pasado. Cambia cada año y suele bajar con las listas de espera.</p>`;
       }
@@ -337,6 +389,87 @@ const { comunidad = '' } = Astro.props;
     recalcular();
   });
 
+  // ---------- ¿A qué carreras llego? ----------
+  const llego = { grupo: 'holgado', areas: new Set(), q: '', limite: 30 };
+  const GRUPOS = [
+    { id: 'holgado', nombre: 'Entras con margen' },
+    { id: 'justo', nombre: 'Muy justo' },
+    { id: 'depende', nombre: 'Aún no (depende del año)' },
+  ];
+  const sinTildes = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  function filtrosLlego() {
+    const chips = $('#llego-filtros .chips');
+    chips.innerHTML = AREAS.map((a) => `<button type="button" class="chip" data-area="${a.id}" aria-pressed="${llego.areas.has(a.id)}">${a.emoji} ${a.nombre}</button>`).join('');
+    chips.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => {
+      const id = b.dataset.area;
+      llego.areas.has(id) ? llego.areas.delete(id) : llego.areas.add(id);
+      b.setAttribute('aria-pressed', String(llego.areas.has(id)));
+      llego.limite = 30;
+      recalcular();
+    }));
+  }
+  filtrosLlego();
+  $('#llego-buscar').addEventListener('input', (e) => { llego.q = sinTildes(e.target.value); llego.limite = 30; recalcular(); });
+  $('#llego-mas').addEventListener('click', () => { llego.limite += 30; recalcular(); });
+
+  function pintarLlego(v) {
+    const resumen = $('#llego-resumen');
+    const filtros = $('#llego-filtros');
+    const lista = $('#llego-lista');
+    const mas = $('#llego-mas');
+    const conCorte = (datos?.grados ?? []).filter((g) => g.notaCorte != null);
+    if (!conCorte.length) {
+      resumen.innerHTML = '<p>Elige arriba una comunidad para ver a qué carreras llegarías con estas notas.</p>';
+      filtros.classList.add('oculto'); lista.innerHTML = ''; mas.classList.add('oculto');
+      return;
+    }
+    const a = notaAcceso(v.bach, v.acceso);
+    const todos = conCorte.map((g) => {
+      const adm = notaAdmision(a.cau, v.materias, g.ponderaciones, reglas());
+      return { g, nota: adm.nota, m: margen(adm.nota, g.notaCorte) };
+    });
+    const cuenta = { holgado: 0, justo: 0, depende: 0 };
+    for (const x of todos) cuenta[x.m.tipo] += 1;
+    const llegas = cuenta.holgado + cuenta.justo;
+    const pct = (n) => (n / todos.length) * 100;
+    resumen.innerHTML = `<p class="llego-grande">Con estas notas llegarías a <strong data-valor="${llegas}" data-clave="llegas">${llegas}</strong> de ${todos.length} carreras de ${datos.comunidad.nombre}.</p>
+      <div class="barra-llego" aria-hidden="true"><span class="b-holgado" style="width:${pct(cuenta.holgado)}%"></span><span class="b-justo" style="width:${pct(cuenta.justo)}%"></span><span class="b-depende" style="width:${pct(cuenta.depende)}%"></span></div>
+      <p class="ayuda">Mueve las barras de tus notas y mira cómo cambia. Cada carrera valora asignaturas distintas, así que tu nota es diferente en cada una.</p>`;
+    const el = resumen.querySelector('[data-valor]');
+    const ini = valoresPrevios.get('llegas') ?? llegas;
+    valoresPrevios.set('llegas', llegas);
+    if (!sinMovimiento && ini !== llegas) {
+      const t0 = performance.now();
+      const paso = (t) => { const k = Math.min(1, (t - t0) / 350); el.textContent = String(Math.round(ini + (llegas - ini) * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(paso); };
+      requestAnimationFrame(paso);
+    }
+    filtros.classList.remove('oculto');
+    const grupos = filtros.querySelector('.grupos-llego');
+    grupos.innerHTML = GRUPOS.map((x) => `<button type="button" class="grupo g-${x.id}" data-grupo="${x.id}" aria-pressed="${llego.grupo === x.id}">${x.nombre} <b>${cuenta[x.id]}</b></button>`).join('');
+    grupos.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { llego.grupo = b.dataset.grupo; llego.limite = 30; recalcular(); }));
+    let filas = todos.filter((x) => x.m.tipo === llego.grupo);
+    if (llego.areas.size) filas = filas.filter((x) => llego.areas.has(x.g.area));
+    if (llego.q) filas = filas.filter((x) => sinTildes(`${x.g.grado} ${x.g.universidad} ${x.g.centro ?? ''}`).includes(llego.q));
+    filas.sort(llego.grupo === 'depende' ? (x, y) => y.m.diferencia - x.m.diferencia : (x, y) => y.g.notaCorte - x.g.notaCorte);
+    if (!filas.length) {
+      lista.innerHTML = `<li class="vacio">${llego.grupo === 'depende' ? '¡Ninguna! Con estas notas llegas a todas las de este filtro. 🎉' : 'Ninguna con este filtro. Prueba a quitar alguno o a mirar el resto de grupos.'}</li>`;
+    } else {
+      lista.innerHTML = filas.slice(0, llego.limite).map(({ g, nota, m }) => `<li>
+        <div class="llego-cab"><strong>${g.grado}</strong><span class="ayuda">${g.universidad}${g.centro ? ` · ${g.centro}` : ''}</span></div>
+        ${pista(nota, g.notaCorte, true)}
+        <div class="llego-pie"><span>Tu nota <b>${f(nota)}</b> · corte ${f(g.notaCorte, 3)} <span class="margen-${m.tipo}">(${m.diferencia >= 0 ? '+' : ''}${f(m.diferencia)})</span></span>
+        <button type="button" class="mini" data-id="${g.id}">${opciones.includes(g) ? '✓ En mis opciones' : '+ Mis opciones'}</button></div>
+      </li>`).join('');
+      lista.querySelectorAll('button.mini').forEach((b) => b.addEventListener('click', () => {
+        const g = datos.grados.find((x) => x.id === b.dataset.id);
+        if (g && !opciones.includes(g)) opciones.push(g);
+        b.textContent = '✓ En mis opciones';
+      }));
+    }
+    if (llego.grupo === 'depende' && filas.length) lista.insertAdjacentHTML('beforeend', '<li class="vacio">Que hoy no llegues no cierra la puerta: las notas de corte bajan con las listas de espera y hay más caminos. <a href="/plan-b/">Mira el plan B</a>.</li>');
+    mas.classList.toggle('oculto', filas.length <= llego.limite);
+  }
+
   // ---------- Recalcular ----------
   let calculos = 0;
   let temporizador;
@@ -344,6 +477,7 @@ const { comunidad = '' } = Astro.props;
     const v = leer();
     if (modo === 'esperas') pintarEsperas(v);
     if (modo === 'necesito') pintarNecesito(v);
+    if (modo === 'llego') pintarLlego(v);
     if (modo === 'opciones') pintarOpciones(v);
     // Mensaje amable si se recalcula muchas veces seguidas (no se guarda nada).
     clearTimeout(temporizador);
@@ -353,6 +487,18 @@ const { comunidad = '' } = Astro.props;
     }, 1500);
   }
 
-  if (raiz.dataset.comunidad) cargarComunidad(raiz.dataset.comunidad);
-  else recalcular();
+  const params = new URLSearchParams(location.search);
+  const modoInicial = params.get('modo');
+  if (modoInicial) raiz.querySelector(`.pestanas button[data-modo="${modoInicial}"]`)?.click();
+  if (raiz.dataset.comunidad) {
+    cargarComunidad(raiz.dataset.comunidad).then(() => {
+      const id = params.get('grado');
+      const g = id && datos?.grados.find((x) => x.id === id);
+      if (g) {
+        const input = $('#buscar-grado');
+        input.value = etiqueta(g);
+        input.dispatchEvent(new Event('change'));
+      }
+    });
+  } else recalcular();
 </script>

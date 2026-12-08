@@ -4,6 +4,7 @@ import Enlace from '../../../components/Enlace.astro';
 import { COMUNIDADES } from '../../../data/comunidades.js';
 import { datosComunidad, slug } from '../../../lib/datos.js';
 import { formato } from '../../../lib/nota.js';
+import { AREAS, areaDe } from '../../../lib/areas.js';
 export function getStaticPaths() { return COMUNIDADES.map((c) => ({ params: { id: c.id }, props: { c } })); }
 const { c } = Astro.props;
 const d = datosComunidad(c.id);
@@ -18,14 +19,22 @@ const anio = d?.notasCorte?.anio ?? 2026;
   {grados.length === 0
     ? <div class="aviso">Estamos cargando las notas de corte de {c.nombre}. Mientras, puedes consultarlas en la fuente oficial: <Enlace e={c.enlaces.notasCorte} pendiente="la web de tu universidad" />.</div>
     : <>
-        <label for="filtro">Busca tu grado o universidad</label>
-        <input type="search" id="filtro" placeholder="Por ejemplo: Psicología" />
+        <div class="tarjeta filtros-corte">
+          <label for="filtro">Busca tu grado o universidad</label>
+          <input type="search" id="filtro" placeholder="Por ejemplo: Psicología" />
+          <div class="chips" role="group" aria-label="Filtrar por área" style="margin-top:12px">
+            {AREAS.map((a) => <button type="button" class="chip" data-area={a.id} aria-pressed="false">{a.emoji} {a.nombre}</button>)}
+          </div>
+          <label for="orden">Ordenar</label>
+          <select id="orden"><option value="az">De la A a la Z</option><option value="alta">Nota de corte más alta primero</option><option value="baja">Nota de corte más baja primero</option></select>
+          <p class="ayuda" id="cuenta-cortes" aria-live="polite"></p>
+        </div>
         <div class="tabla-scroll" style="margin-top:12px">
           <table id="tabla-cortes">
             <thead><tr><th>Grado</th><th>Universidad y centro</th><th class="num">Nota de corte {anio}</th></tr></thead>
             <tbody>
-              {grados.map((g) => <tr data-busca={`${g.grado} ${g.universidad} ${g.centro ?? ''}`.toLowerCase()}>
-                <td><a href={`/comunidades/${c.id}/grados/${g.id ?? slug(g.grado + '-' + g.universidad)}/`}>{g.grado}</a></td>
+              {grados.map((g, i) => <tr data-i={i} data-area={areaDe(g.grado, g.rama)} data-corte={typeof g.notaCorte === 'number' ? g.notaCorte : ''} data-busca={`${g.grado} ${g.universidad} ${g.centro ?? ''}`.toLowerCase()}>
+                <td><a href={`/comunidades/${c.id}/grados/${g.id ?? slug(g.grado + '-' + g.universidad)}/`}>{g.grado}</a>{typeof g.notaCorte === 'number' && <><br /><a class="llego-enlace" href={`/comunidades/${c.id}/calculadora/?grado=${g.id}`}>¿Llego? Calcúlalo →</a></>}</td>
                 <td>{g.universidad}{g.centro && <><br /><span class="ayuda">{g.centro}</span></>}</td>
                 <td class="num">{typeof g.notaCorte === 'number' ? formato(g.notaCorte, 3) : 'Sin dato'}{g.notaCorteNota && <><br /><span class="ayuda">{g.notaCorteNota}</span></>}</td>
               </tr>)}
@@ -38,11 +47,38 @@ const anio = d?.notasCorte?.anio ?? 2026;
 </Base>
 <script>
   const f = document.getElementById('filtro');
-  f?.addEventListener('input', () => {
-    const q = f.value.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-    document.querySelectorAll('#tabla-cortes tbody tr').forEach((tr) => {
-      const t = tr.dataset.busca.normalize('NFD').replace(/[̀-ͯ]/g, '');
-      tr.style.display = t.includes(q) ? '' : 'none';
-    });
-  });
+  const orden = document.getElementById('orden');
+  const cuerpo = document.querySelector('#tabla-cortes tbody');
+  const cuenta = document.getElementById('cuenta-cortes');
+  const areas = new Set();
+  const norm = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  function aplicar() {
+    if (!cuerpo) return;
+    const q = norm((f?.value ?? '').toLowerCase());
+    const filas = [...cuerpo.rows];
+    let vistas = 0;
+    for (const tr of filas) {
+      const ok = norm(tr.dataset.busca).includes(q) && (!areas.size || areas.has(tr.dataset.area));
+      tr.style.display = ok ? '' : 'none';
+      if (ok) vistas += 1;
+    }
+    const v = orden?.value ?? 'az';
+    const num = (tr) => (tr.dataset.corte === '' ? null : Number(tr.dataset.corte));
+    filas.sort((a, b) => {
+      if (v === 'az') return Number(a.dataset.i) - Number(b.dataset.i);
+      const x = num(a), y = num(b);
+      if (x == null) return 1; if (y == null) return -1;
+      return v === 'alta' ? y - x : x - y;
+    }).forEach((tr) => cuerpo.appendChild(tr));
+    cuenta.textContent = `${vistas} ${vistas === 1 ? 'grado' : 'grados'}`;
+  }
+  f?.addEventListener('input', aplicar);
+  orden?.addEventListener('change', aplicar);
+  document.querySelectorAll('.filtros-corte .chip').forEach((b) => b.addEventListener('click', () => {
+    const id = b.dataset.area;
+    areas.has(id) ? areas.delete(id) : areas.add(id);
+    b.setAttribute('aria-pressed', String(areas.has(id)));
+    aplicar();
+  }));
+  aplicar();
 </script>

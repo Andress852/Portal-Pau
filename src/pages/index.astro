@@ -30,8 +30,25 @@ import { SITIO } from '../config.js';
     </div>
   </section>
 
+  <section class="tarjeta prueba" aria-labelledby="prueba-titulo">
+    <div>
+      <h2 id="prueba-titulo">Pruébalo en 10 segundos</h2>
+      <p class="ayuda">Mueve las barras. No hace falta registrarse ni escribir nada.</p>
+      <label for="p-bach">Tu media de Bachillerato</label>
+      <div class="campo-nota"><input type="range" id="p-bach" min="5" max="10" step="0.1" value="7.5" /><output id="p-bach-o">7,5</output></div>
+      <label for="p-exa">Lo que esperas sacar en los exámenes obligatorios (media)</label>
+      <div class="campo-nota"><input type="range" id="p-exa" min="4" max="10" step="0.1" value="6.5" /><output id="p-exa-o">6,5</output></div>
+    </div>
+    <div class="prueba-res" aria-live="polite">
+      <span class="ayuda">Tu nota de acceso</span>
+      <span class="prueba-cifra" id="p-res">7,10</span>
+      <span class="ayuda">de 10, y puedes sumar <strong>hasta 4 puntos más</strong> con las asignaturas que valora tu carrera.</span>
+      <a class="boton" href="/calculadora/?modo=llego">¿A qué carreras llego? →</a>
+    </div>
+  </section>
+
   <div class="rejilla color" style="margin-top:24px">
-    <a class="tarjeta" href="/calculadora/"><div class="icono"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1f7a74" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h1M14 12h1M9 16h1M14 16h1"/></svg></div><h3>Calculadora</h3><p>Con tres escenarios (si sale regular, como esperas o muy bien) y el cálculo al revés: qué necesitas para entrar.</p></a>
+    <a class="tarjeta" href="/calculadora/"><div class="icono"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1f7a74" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h1M14 12h1M9 16h1M14 16h1"/></svg></div><h3>Calculadora</h3><p>Tres escenarios, el cálculo al revés y, de un vistazo, a qué carreras llegas con tus notas.</p></a>
     <a class="tarjeta" href="/como-funciona/"><div class="icono"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c76a24" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Las ponderaciones, explicadas</h3><p>Qué es eso del 0,1 y el 0,2, por qué hay notas de corte de 13 y qué asignaturas te suben más.</p></a>
     <a class="tarjeta" href="/examenes/"><div class="icono"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2b86b8" stroke-width="2" stroke-linecap="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></div><h3>Exámenes de otros años</h3><p>Los oficiales de tu comunidad, ordenados, con los modelos de 2027.</p></a>
     <a class="tarjeta" href="/preguntas-frecuentes/"><div class="icono"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7a62d6" stroke-width="2" stroke-linecap="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M10 9.5a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6 1M12 14h.01"/></svg></div><h3>Dudas típicas</h3><p>¿Filosofía o Historia? ¿Cuántas asignaturas me presento? ¿Qué pasa si suspendo una?</p></a>
@@ -48,3 +65,16 @@ import { SITIO } from '../config.js';
     <p>Calcular la nota una y otra vez no cambia el examen. Haz la cuenta una vez, mira qué opciones tienes (siempre hay más de una) y dedica el resto de la energía a estudiar y a descansar. <a href="/bienestar/">Algunas ideas para estas semanas</a>.</p>
   </div>
 </Base>
+<script>
+  const b = document.getElementById('p-bach'), e = document.getElementById('p-exa');
+  const fmt = (x, d) => x.toLocaleString('es-ES', { minimumFractionDigits: d, maximumFractionDigits: d });
+  const res = document.getElementById('p-res');
+  function pintar() {
+    const nb = Number(b.value), ne = Number(e.value);
+    document.getElementById('p-bach-o').textContent = fmt(nb, 1);
+    document.getElementById('p-exa-o').textContent = fmt(ne, 1);
+    res.textContent = fmt(0.6 * nb + 0.4 * ne, 2);
+    res.classList.remove('pulso'); void res.offsetWidth; res.classList.add('pulso');
+  }
+  b.addEventListener('input', pintar); e.addEventListener('input', pintar); pintar();
+</script>
