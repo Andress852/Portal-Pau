@@ -1,7 +1,8 @@
 import { defineConfig } from 'astro/config';
+import { SITIO } from './src/config.js';
 
 export default defineConfig({
-  site: 'https://portal-pau-9f8.pages.dev',
+  site: SITIO.url,
   trailingSlash: 'ignore',
   build: { format: 'directory' },
 });
