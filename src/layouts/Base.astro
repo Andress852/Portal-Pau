@@ -2,8 +2,8 @@
 import '@fontsource-variable/nunito';
 import '../styles/global.css';
 import { SITIO } from '../config.js';
-interface Props { titulo: string; descripcion?: string; estrecho?: boolean }
-const { titulo, descripcion = 'Calculadora de la nota de admisión, notas de corte, exámenes de otros años y dudas de la PAU en las 17 comunidades. Gratis, sin registro y sin agobios.', estrecho = false } = Astro.props;
+interface Props { titulo: string; descripcion?: string; estrecho?: boolean; portada?: boolean; noindex?: boolean }
+const { titulo, descripcion = 'Calculadora de la nota de admisión, notas de corte, exámenes de otros años y dudas de la PAU en las 17 comunidades. Gratis, sin registro y sin agobios.', estrecho = false, portada = false, noindex = false } = Astro.props;
 const ruta = Astro.url.pathname;
 const menu = [
   ['/calculadora/', 'Calculadora'],
@@ -14,19 +14,58 @@ const menu = [
   ['/calendario/', 'Fechas'],
 ];
 const canonical = new URL(ruta, Astro.site);
+const tituloCompleto = titulo.startsWith(SITIO.nombre) ? titulo : `${titulo} · ${SITIO.nombre}`;
+const imagen = new URL('/og.png', Astro.site);
+// Datos estructurados: la marca "PAU con calma" como sitio web y organización (para el nombre del sitio en Google).
+const datos = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${SITIO.url}/#web`,
+    name: SITIO.nombre,
+    alternateName: ['PAU con Calma', 'pauconcalma'],
+    url: `${SITIO.url}/`,
+    inLanguage: 'es-ES',
+    description: 'Calculadora de la nota de admisión, notas de corte, exámenes de otros años y dudas de la PAU en las 17 comunidades.',
+    publisher: { '@id': `${SITIO.url}/#org` },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': `${SITIO.url}/#org`,
+    name: SITIO.nombre,
+    url: `${SITIO.url}/`,
+    logo: new URL('/icono-512.png', Astro.site).href,
+    email: SITIO.contacto,
+  },
+];
 ---
 <!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{titulo === SITIO.nombre ? titulo : `${titulo} · ${SITIO.nombre}`}</title>
+  <title>{tituloCompleto}</title>
   <meta name="description" content={descripcion} />
+  {noindex && <meta name="robots" content="noindex" />}
   <link rel="canonical" href={canonical} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <meta property="og:title" content={titulo} />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#1f7a74" />
+  <meta name="application-name" content={SITIO.nombre} />
+  <meta name="apple-mobile-web-app-title" content={SITIO.nombre} />
+  <meta property="og:type" content={portada ? 'website' : 'article'} />
+  <meta property="og:site_name" content={SITIO.nombre} />
+  <meta property="og:title" content={tituloCompleto} />
   <meta property="og:description" content={descripcion} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={imagen} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PAU con calma: tu nota de la PAU, sin agobios" />
   <meta property="og:locale" content="es_ES" />
+  <meta name="twitter:card" content="summary_large_image" />
+  {portada && <script type="application/ld+json" set:html={JSON.stringify(datos)} />}
 </head>
 <body>
   <header class="cabecera">
